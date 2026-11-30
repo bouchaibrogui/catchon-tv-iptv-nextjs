@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="86" viewBox="0 0 380 86" role="img" aria-label="CatchON TV IPTV logo">
+  <defs>
+    <linearGradient id="amber" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffd88a"/>
+      <stop offset="0.5" stop-color="#ffa51f"/>
+      <stop offset="1" stop-color="#e07b00"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="11" width="64" height="64" rx="16" fill="url(#amber)"/>
+  <path d="M32 28 L56 43 L32 58 Z" fill="#ffffff"/>
+  <path d="M60 30 A 26 26 0 0 1 66 43" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" opacity="0.85"/>
+  <text x="88" y="42" font-family="Georgia, 'Playfair Display', serif" font-size="30" font-weight="bold" fill="#111827" letter-spacing="0.5">CatchON TV</text>
+  <text x="88" y="70" font-family="Georgia, 'Playfair Display', serif" font-size="20" font-weight="bold" fill="#ffa51f" letter-spacing="6">IPTV</text>
+</svg>
