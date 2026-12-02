@@ -3611,5 +3611,658 @@
     "a": "Yes, with the usual regional caveat. Our testing found ABC, NBC, CBS and FOX present, plus the national sports and movie channels on Premium, and the local evening news came through cleanly on the trial account. Affiliates vary by area, so we cannot promise a specific small-market station by name — but for the major networks, the local channel was there in the guide and on screen, which is what this review counts as a pass."
    }
   ]
+ },
+ {
+  "blocks": [
+   {
+    "text": "Most people expect a catchon tv login to work like Netflix or YouTube: one email, one password, same details everywhere, done. CatchON TV is a little different, and that difference is where almost every login problem starts. Your subscription arrives with its own username and password, usually a short mix of letters and numbers, and those are the credentials the app wants. The email address you used to order is for billing and messages. It is not, on its own, a login. Type the email into the app and you will stare at an error message that tells you nothing useful, even though nothing is actually wrong with your subscription.",
+    "type": "p"
+   },
+   {
+    "text": "The second surprise is that the login screen does not look the same on every device. On a Firestick the CatchON TV app opens to a clean username and password form. On a Samsung Tizen TV or an LG webOS TV, the same app may open on an activation screen asking for a MAC address first. On TiviMate or IPTV Smarters, there is no CatchON-branded login at all — you paste in a playlist URL or Xtream Codes details instead. Same subscription, three different doors. Once you know which door your device uses, signing in takes about a minute. The rest of this article walks through each one, in the order a real person actually meets them.",
+    "type": "p"
+   },
+   {
+    "level": 2,
+    "text": "CatchON TV Login: What You Actually Sign In With",
+    "type": "h"
+   },
+   {
+    "text": "Your CatchON TV login is a pair of credentials created when your plan was activated: a username and a password. The username is often something like catchon4821 or a short string tied to your order, and the password is a separate string of letters and numbers. Both were sent to you in the activation message, usually by WhatsApp or email, right after payment. If you bought through WhatsApp, scroll back to that chat first — the message with the login details is almost always there, sitting above the payment confirmation. If you ordered by email, search your inbox for CatchON TV and look for the message with the subject line about activation or account details, and check the spam folder too, because activation emails land there more often than anyone admits.",
+    "type": "p"
+   },
+   {
+    "text": "Keep those two strings somewhere safe the moment you get them. A note on your phone works, a password manager works better. What does not work is trying to remember a random password from a message you deleted three weeks ago, or guessing at it on the TV with a remote control while the family waits for the football to start. If you have already lost the details, do not keep guessing — every failed attempt is wasted time, and some apps lock the form for a while after too many wrong tries. Ask support to resend the details instead. That is faster than a fifth guess, and it is the only way to be sure you are typing the right string.",
+    "type": "p"
+   },
+   {
+    "text": "One more thing worth knowing before you touch the remote: your plan decides how many screens can use those credentials at once. Premium costs $19.99 for one month, $49.99 for three months, $79.99 for six months and $99.99 for twelve months, with multi-device twelve-month options at $159.99 for two devices, $224.99 for three and $269.99 for four. Basic costs $14.99 for one month, $24.99 for three months, $39.99 for six months and $59.99 for twelve months, with two-device at $109.99, three-device at $159.99 and four-device at $199.99 for twelve months. A single-device plan signed in on two TVs at the same time will kick one of them out or refuse the second login. That looks exactly like a wrong password. It is not. It is the plan limit doing its job, and the fix is a multi-device plan, not a new password.",
+    "type": "p"
+   },
+   {
+    "level": 2,
+    "text": "Where to Find Your CatchON TV Login Details",
+    "type": "h"
+   },
+   {
+    "text": "Start with the activation message. On WhatsApp, open the chat with the CatchON TV number and search inside the chat for the word login or username. The activation message normally lists the username on one line and the password on the next, sometimes with the expiry date and the number of devices underneath. On email, search for CatchON and open the newest message from the seller rather than the oldest — renewal messages can carry fresh credentials, and an old message may hold details from a plan that has already expired. If you paid and never received anything, check the phone number and email address you gave at checkout first. A single wrong digit in a WhatsApp number sends your login details to a stranger, and that happens more than people like to think.",
+    "type": "p"
+   },
+   {
+    "text": "If the message is gone for good, the only honest route is to ask for the details to be sent again. Have your order information ready: the name on the order, the email or WhatsApp number used to pay, the date of payment and the plan you bought. Support can match that to the subscription and resend the credentials. What support cannot do is guess your password from a first name, and no legitimate reseller will ever ask you to send them a photo of your bank card or a full payment screenshot with the card number visible. Order date and plan are enough. If someone asks for more than that, stop and double-check you are talking to the real seller.",
+    "type": "p"
+   },
+   {
+    "level": 2,
+    "text": "How to Log In on Firestick",
+    "type": "h"
+   },
+   {
+    "text": "The Firestick is where most CatchON TV viewing happens, and it is also the most forgiving device to log in on, because the app was built for a remote. Open the CatchON TV app from Your Apps & Channels on the Fire TV home screen. If this is the first run, the app shows the login form: a username field at the top, a password field below it, and a sign-in button. Move down to the username field, press the centre button to open the on-screen keyboard, and type the username exactly as it appears in your activation message. Letter case matters. The username catchon4821 is not the same as Catchon4821, and the app will not tell you that case was the problem — it will just say the login failed.",
+    "type": "p"
+   },
+   {
+    "text": "Do the same for the password, and watch out for the characters that look alike on a TV keyboard: the lowercase letter l, the capital letter I and the number 1; the letter O and the number 0. If your password has any of those, type slowly and check each character on screen before you press sign in. When the details are right, the app loads the channel list, the electronic programme guide fills in over a few seconds, and you are in. If you are setting the app up for the first time and want the full walkthrough with screenshots of each menu, the [Firestick setup walkthrough](/blog/catchon-tv-firestick-setup) covers the install from the Amazon Appstore search to the first channel opening, including what to do when the app is missing from search results.",
+    "type": "p"
+   },
+   {
+    "level": 2,
+    "text": "How to Log In on Samsung and LG Smart TVs",
+    "type": "h"
+   },
+   {
+    "text": "Samsung Tizen and LG webOS televisions are the two places where the login causes the most confusion, because the screen you see first is often not a login form at all. Many smart TV IPTV apps open on an activation page showing the TV's MAC address and a device key, with a message saying the device needs to be activated. That is normal. The MAC address is the TV's hardware identifier — on Samsung you can find it under Settings, then General, then Network, then Network Status; on LG it sits under Settings, then General, then About This TV, or under Network, then Wi-Fi Connection, depending on the webOS version. Send that MAC address to support, wait for the confirmation that the device is activated, then restart the app. The login form appears after activation, not before it.",
+    "type": "p"
+   },
+   {
+    "text": "Once the app is activated, the login itself is the same username and password as everywhere else. The awkward part is typing on a smart TV. Samsung's on-screen keyboard and LG's Magic Remote pointer both make long passwords a chore, and the password field hides each character behind a dot, so a single mistyped character is invisible. My honest advice: type the password into a note on your phone first, where you can see it, then copy it character by character onto the TV. If the TV app keeps rejecting details that work fine on your Firestick, the problem is almost never the password — it is a device that has not been activated yet, or a second screen fighting a single-device plan. Restart the app after activation, and if the channel list still will not load, delete the app, reinstall it from the Samsung or LG app store, and sign in fresh.",
+    "type": "p"
+   },
+   {
+    "level": 2,
+    "text": "How to Log In on Android TV, Apple TV and Mobile",
+    "type": "h"
+   },
+   {
+    "text": "Android TV boxes, the Nvidia Shield and Google TV devices behave much like the Firestick: open the app, type the username and password, and the guide loads. The one difference is the keyboard. Android TV's on-screen keyboard is slow with a remote, so if your box supports it, pair your phone as a keyboard through the Google TV app, or plug in a cheap USB keyboard for the thirty seconds the login takes. Apple TV is a different case again. There is no official CatchON TV app in the tvOS App Store, so Apple TV owners usually sign in through a third-party player such as IPTV Smarters or TiviMate, using the Xtream Codes login: server URL, username and password, all three from the activation message. The server URL is the part people forget. Without it, the username and password have nowhere to go.",
+    "type": "p"
+   },
+   {
+    "text": "On a phone or tablet, the same rule applies. The CatchON TV app on Android asks for the username and password directly, while iPhone users go through a player app with Xtream Codes details. Typing on a phone is easier than typing on a TV, so the phone is a good place to test whether your credentials actually work. If the phone signs in and the TV does not, the credentials are fine and the TV needs attention — activation, an app update, or a plan limit. If the phone fails too, with the exact same details, the credentials themselves are the problem, and a reset is the next step. Households that mix a Firestick in the living room, a Samsung in the bedroom and a phone for travel should read the [multi-device setup guide](/blog/catchon-tv-multi-device) before adding a third screen, because the plan you are on decides whether that third screen signs in or gets refused.",
+    "type": "p"
+   },
+   {
+    "level": 2,
+    "text": "CatchON TV Login vs MAC Activation: Don't Mix Them Up",
+    "type": "h"
+   },
+   {
+    "text": "This is the mix-up behind at least half of all login complaints, so it deserves a plain explanation. An account login proves who you are: username plus password, tied to your subscription and its expiry date. MAC activation proves which device you are on: the TV's hardware address, registered against your subscription so the service knows that screen is allowed. Some devices need both. Some need only the login. None of them accept a MAC address typed into a password field, and none accept a password typed into a MAC address field — yet that is exactly what frustrated people try at midnight when the football is about to start. If the screen in front of you shows a MAC address and a device key, stop typing your password. Send the MAC address to support and wait for activation.",
+    "type": "p"
+   },
+   {
+    "rows": [
+     [
+      "Device",
+      "What you sign in with",
+      "Activation needed?"
+     ],
+     [
+      "Amazon Firestick",
+      "Username and password in the CatchON TV app",
+      "No, sign in directly"
+     ],
+     [
+      "Samsung Tizen TV",
+      "Username and password after activation",
+      "Yes, send the TV MAC address first"
+     ],
+     [
+      "LG webOS TV",
+      "Username and password after activation",
+      "Yes, send the TV MAC address first"
+     ],
+     [
+      "Android TV and Shield",
+      "Username and password in the app",
+      "No, sign in directly"
+     ],
+     [
+      "Apple TV",
+      "Xtream Codes server URL, username and password in a player app",
+      "No, player login only"
+     ],
+     [
+      "Android phone or tablet",
+      "Username and password in the app",
+      "No, sign in directly"
+     ],
+     [
+      "iPhone or iPad",
+      "Xtream Codes server URL, username and password in a player app",
+      "No, player login only"
+     ],
+     [
+      "TiviMate or IPTV Smarters",
+      "Xtream Codes server URL, username and password",
+      "No, playlist login only"
+     ]
+    ],
+    "type": "table"
+   },
+   {
+    "text": "One practical consequence follows from that table. When you replace a TV, the new set has a new MAC address, and the old activation does not travel with you. Tell support the old TV is gone and give them the new MAC address, or the new TV will sit on the activation screen while your login details work perfectly on every other device in the house. The same applies after a factory reset: some TVs generate a fresh device key, and the app can ask for activation again. Keep the MAC address written down with your login details so a replacement or a reset costs you one message instead of an evening of trial and error.",
+    "type": "p"
+   },
+   {
+    "level": 2,
+    "text": "Fixing a CatchON TV Login That Keeps Failing",
+    "type": "h"
+   },
+   {
+    "text": "A rejected login with details you are sure are right has a short list of usual suspects, and they are worth working through in order before you conclude the account is broken. Start with the boring ones, because the boring ones are the most common. A space at the start or end of the username, copied accidentally from a message, will fail every time. Autocorrect on a phone keyboard can capitalise the first letter of a username. A VPN running on the Firestick or the TV can route the login request through a country that the server refuses. And a plan that expired yesterday will reject a login today with the same message as a wrong password, which sends people down entirely the wrong path. Check the expiry date in your activation message before anything else.",
+    "type": "p"
+   },
+   {
+    "items": [
+     "Retype the username and password by hand instead of pasting them, and check each character on screen, watching for the letter O against the number 0 and the lowercase l against the number 1.",
+     "Confirm the plan has not expired by checking the expiry date in the activation message, and check whether another device in the house is already signed in on a single-device plan.",
+     "Turn off any VPN on the device and try again on the home Wi-Fi, then restart the app, and if it still fails, restart the TV or Firestick itself.",
+     "Clear the app cache — on Firestick go to Settings, then Applications, then Manage Installed Applications, then the CatchON TV app, then Clear Cache — and sign in again.",
+     "Try the same details on your phone. If the phone signs in, the TV app or its activation is at fault; if the phone fails too, the credentials need a reset.",
+     "Update the app to the latest version from the app store, because an old build can fail against a server that has moved on, then sign in fresh after the update."
+    ],
+    "type": "list"
+   },
+   {
+    "text": "If every step on that list still ends in the same error, the credentials themselves are the likeliest fault — either they were changed at renewal, or the copy you have is from an older message and the current details are different. Renewals sometimes come with fresh login details, and the old ones stop working on the renewal date. That catches people who saved the first password a year ago and never updated the note. Ask support to confirm the current username and password for your subscription and to check the expiry date on their side at the same time. One message with your order details gets both answers, and it beats another evening of retyping the same wrong string into a TV keyboard.",
+    "type": "p"
+   },
+   {
+    "level": 2,
+    "text": "How to Reset a Forgotten CatchON TV Password",
+    "type": "h"
+   },
+   {
+    "text": "There is no self-service password reset page for CatchON TV in the way a big streaming service has one. You cannot click a forgotten-password link inside the app and get a reset email, because the app is a player, not an account website. The reset goes through support. Send a message from the WhatsApp number or email address on the order, say you need a password reset, and give the username if you still have it plus the order details: name, plan and date of payment. Support will verify the subscription belongs to you and send fresh login details, usually a new password for the same username. Change nothing else, sign in with the new details on one device first, and confirm the channel list loads before you sign in everywhere else.",
+    "type": "p"
+   },
+   {
+    "text": "Be careful about the messages that arrive after a reset request. A genuine reset comes from the same number or email you originally dealt with, and it asks for nothing except the order details needed to find your subscription. Anyone who replies asking for a payment to reset a password, or for a photo of your card, is not the seller. Real password resets are part of the subscription and cost nothing. If you are unsure who you are talking to, go back to the original chat or email thread instead of continuing with a new number that messaged you first. The [customer support guide](/blog/catchon-tv-customer-support) lists the right contact routes and what to include in a message so a reset or a resend gets answered on the first exchange instead of dragging over three.",
+    "type": "p"
+   },
+   {
+    "level": 2,
+    "text": "Plans, Devices and What Happens After You Sign In",
+    "type": "h"
+   },
+   {
+    "text": "A successful login opens the full CatchON TV service: live channels, the programme guide, movies and series, and catch-up where the plan includes it. The guide takes a few seconds to fill on the first sign-in, which is normal — the app is pulling several days of listings. If the channels load but the guide stays empty, wait a couple of minutes, then restart the app once. If whole channel groups are missing, check the plan: Basic at $14.99 for one month, $24.99 for three, $39.99 for six and $59.99 for twelve months covers the core service, while Premium at $19.99, $49.99, $79.99 and $99.99 for the same lengths adds the wider channel range and the extra streams. A missing group is usually a plan difference, not a login failure, and signing in again will not bring it back.",
+    "type": "p"
+   },
+   {
+    "text": "Before you buy or renew, the 24-hour free trial is the sensible way to test the login on your own devices instead of trusting a review. The trial carries no card and no obligation — you get the same username and password format as a paid plan, sign in on the TV you actually watch on, and see whether the app, the guide and the channels behave. If the trial signs in cleanly on your Firestick and your Samsung, the paid plan will too, because the login is the same. To start one, send a message on WhatsApp to +212 604 034 330: [start your 24-hour free trial](https://wa.me/212604034330?text=hello%20catchon-tv-iptv.com%2C%20I%20want%20to%20start%20my%2024-hour%20free%20trial.). The message is already written for you — hello catchon-tv-iptv.com, I want to start my 24-hour free trial. — and the trial details arrive the same way the paid ones do, ready to type into the app.",
+    "type": "p"
+   },
+   {
+    "level": 2,
+    "text": "When to Ask for Help Instead of Guessing Again",
+    "type": "h"
+   },
+   {
+    "text": "Three failed sign-ins with details you typed carefully is the point to stop and ask. Past that point, the guesses get worse, not better, and some apps add a temporary lock after repeated failures that makes the next correct attempt fail as well — which convinces people their password is wrong when it was right all along. Wait a few minutes, try once more with the details copied straight from the activation message, and if it fails again, send support the username, the device you are on, the exact error on screen and a photo of the error if you can take one. The error wording matters. Invalid credentials, device not activated, account expired and too many devices are four different problems with four different fixes, and support can only pick the right one if you tell them which message you are seeing.",
+    "type": "p"
+   },
+   {
+    "text": "Keep a small note of the working details once you are in: username, password, server URL if you use a player app, the MAC address of each TV, the plan and its expiry date. That note turns every future login — a new TV, a factory reset, a renewal, a second screen — into a one-minute job instead of a search through old messages. The login itself was never the hard part. Knowing which credentials your device wants, where they live, and whether the screen in front of you is a login or an activation — that is the whole skill, and once you have it, CatchON TV signs in the same way every time.",
+    "type": "p"
+   }
+  ],
+  "date": "2026-12-02",
+  "faq": [
+   {
+    "a": "Your username and password were sent in the activation message when your subscription started, usually by WhatsApp or email. The username is a short string tied to your order and the password is a separate mix of letters and numbers. Your email address alone is not the login. If the message is lost, ask support to resend the details using the name, email or WhatsApp number from your order.",
+    "q": "What is my CatchON TV login username and password?"
+   },
+   {
+    "a": "The most common causes are a typing error on the TV keyboard, an expired plan, another device already signed in on a single-device plan, or a TV that needs MAC activation before the login appears. Check the expiry date, retype the details by hand, turn off any VPN, and test the same details on your phone. If the phone signs in, the TV is the problem; if the phone fails too, the credentials need a reset.",
+    "q": "Why does CatchON TV say my login is wrong when the password is correct?"
+   },
+   {
+    "a": "There is no self-service reset link inside the app. Contact support from the WhatsApp number or email address on your order, say you need a password reset, and give your username if you have it plus the plan and payment date. Support will verify the subscription and send fresh login details. A genuine reset costs nothing and never asks for a photo of your bank card.",
+    "q": "How do I reset my CatchON TV password?"
+   },
+   {
+    "a": "Only if your plan allows it. A single-device plan will refuse or disconnect a second simultaneous sign-in, which looks like a wrong password. Premium multi-device twelve-month plans cost $159.99 for two devices, $224.99 for three and $269.99 for four, while Basic multi-device plans cost $109.99, $159.99 and $199.99. Check your plan before adding a second screen.",
+    "q": "Can I use the same CatchON TV login on two TVs at the same time?"
+   },
+   {
+    "a": "The login proves who you are with a username and password tied to your subscription. MAC activation proves which device you are on, using the TV's hardware address, and it is required on Samsung Tizen and LG webOS TVs before the login form appears. If your screen shows a MAC address and a device key, send the MAC address to support for activation instead of typing your password there.",
+    "q": "What is the difference between CatchON TV login and MAC activation?"
+   }
+  ],
+  "full": true,
+  "image": "/blog-catchon-21.jpg",
+  "intent": "informational",
+  "keyword": "catchon tv login",
+  "metaDescription": "CatchON TV login explained: sign in on Firestick, Samsung, LG, Apple TV and Android, find your login details, reset a password and fix rejected logins.",
+  "metaTitle": "CatchON TV Login: Sign In on Firestick, TV & Phone",
+  "quick": "A catchon tv login uses the username and password sent to you when your subscription was activated, not the email and password you might use on a website. Open the CatchON TV app on your Firestick, Samsung TV, LG TV, Apple TV, Android TV or phone, choose the login screen, type the username and password exactly as they appear in your activation message, and the channel list should load. If the app asks for a MAC address or a device key instead, that is activation, a different step from the account login. Check caps lock, extra spaces and the difference between the number zero and the letter O before trying again, and reset the password through support if the details still fail.",
+  "slug": "catchon-tv-login",
+  "source": "catchon-tv-iptv.com",
+  "title": "CatchON TV Login: How to Sign In on Every Device Without the Headache"
+ },
+ {
+  "blocks": [
+   {
+    "text": "Most people expect installing an IPTV service to feel like setting up a satellite box, with cables, a dish and a technician visit. CatchON TV works nothing like that. There is no box to wait for and no engineer to book. The service runs inside a player app that already exists for almost every television, stick and phone on the market, and the whole job is really two smaller jobs: getting that player app onto your screen, then typing in the login details that came with your subscription. Get those two parts right and the channels load. Get one of them wrong and you end up staring at a login error that tells you very little about what went wrong, which is where most of the frustration around this topic comes from.",
+    "type": "p"
+   },
+   {
+    "text": "One thing worth clearing up early is that CatchON TV is not a single app you download from one store. It is a subscription service, and the app on your television is a player. TiviMate, IPTV Smarters Pro, Smart IPTV and a handful of others all do the same basic job: they take the playlist and login details from your subscription and turn them into a channel list, a programme guide and a video player. That distinction matters because the fix for a failed install depends on which side is broken. If the player app will not install, the problem sits with your device settings or its app store. If the app installs but no channels appear, the problem sits with the login details, the playlist link or the activation of your device.",
+    "type": "p"
+   },
+   {
+    "level": 2,
+    "text": "Before You Start: What You Need",
+    "type": "h"
+   },
+   {
+    "text": "A rushed install is the usual reason people end up repeating the same steps three times. Ten minutes of preparation saves most of that. You need an active CatchON TV subscription first, because the player app on its own shows nothing without login details. After you subscribe, those details arrive by WhatsApp or email: usually a server address, a username, a password, and sometimes an M3U playlist link. Keep that message open on your phone while you work, because you will be typing a long server address with a remote control, and guessing it from memory is a reliable way to waste an evening.",
+    "type": "p"
+   },
+   {
+    "items": [
+     "An active CatchON TV subscription, with the Xtream Codes login or M3U playlist link saved on your phone",
+     "A stable internet connection of at least 15 Mbps for HD and 25 Mbps for 4K, tested on the same device you will watch on",
+     "Your television, Firestick, Android TV box or Apple TV connected to Wi-Fi or an ethernet cable, with any pending system update installed",
+     "A player app picked in advance: TiviMate or IPTV Smarters for Firestick and Android TV, Smart IPTV for Samsung and LG, IPTV Smarters for Apple TV",
+     "Your device MAC address and device key written down, because activation needs both and they are buried in settings menus",
+     "The WhatsApp number for activation saved in your phone: +212 604 034 330"
+    ],
+    "type": "list"
+   },
+   {
+    "text": "Internet speed deserves more attention than it usually gets. A connection that handles browsing and YouTube without complaint can still stutter on a live 4K sports channel, because live television has no buffer to hide behind in the way an on-demand video does. Run a speed test on the television itself, not on your phone standing next to the router, and test at the time of day you normally watch. If the number comes back under 15 Mbps, move the router closer, switch the television to a 5 GHz Wi-Fi network, or plug in an ethernet cable before blaming the service. A wired connection beats a strong Wi-Fi signal for live channels almost every time, and it costs nothing to try.",
+    "type": "p"
+   },
+   {
+    "level": 2,
+    "text": "How to Install CatchON TV on Firestick",
+    "type": "h"
+   },
+   {
+    "text": "The Firestick is the most common device people use with CatchON TV, and also the one with the most steps, because Amazon does not carry TiviMate or IPTV Smarters in its own Appstore. That sounds like a drawback until you have done it once. The whole process takes about ten minutes, and the Firestick is forgiving about it. Start from the home screen, open Settings, then My Fire TV, then Developer Options. Turn on ADB debugging and Install unknown apps. On newer Firestick software the second option appears per app rather than as one global switch, so open it, find Downloader in the list and set it to On. If Developer Options does not appear at all, go to Settings, then My Fire TV, then About, and press the select button on your remote seven times on the first item in the list until the television tells you that you are a developer. Amazon hid the menu on purpose, and that is the way back in.",
+    "type": "p"
+   },
+   {
+    "text": "With unknown apps allowed, open the Appstore from the home screen, search for Downloader, and install the orange app with the downward arrow icon. Open it, allow it to access files on the device when asked, and use it to fetch the player app you picked. The honest advice here is to install the player app from your device's app store or via Downloader using the official download page of the player itself, and to skip any download link you found in a random video comment or forum post. Those links are the main way people end up with a fake version of a player that asks for strange permissions. Once the player is installed, open it, pick Xtream Codes login, and type in the server address, username and password from your subscription message. Pick a playlist name you will recognise, such as CatchON TV, and let the app load the channels. The first load takes a while because the app is pulling in thousands of channels and a full programme guide, so leave it alone until the channel list appears.",
+    "type": "p"
+   },
+   {
+    "level": 3,
+    "text": "TiviMate or IPTV Smarters on Firestick: Which One to Pick",
+    "type": "h"
+   },
+   {
+    "text": "New users ask this constantly, and the fair answer is that both players show the same channels, because both read the same subscription. TiviMate has the cleaner channel list and the better programme guide, with a layout that feels like a proper television menu, and its favourites and catch-up handling are a step ahead. IPTV Smarters Pro is the easier first install: its login screen is simpler, it accepts both Xtream Codes and M3U links without fuss, and its multi-screen view suits people who watch two matches at once. If you watch mostly live sport and want the fastest channel switching, start with TiviMate. If you want the simplest setup and a player that also works well on a phone, start with IPTV Smarters. You can install both and keep the one you reach for, since the subscription allows it and neither player charges you for the channels themselves.",
+    "type": "p"
+   },
+   {
+    "level": 2,
+    "text": "How to Install CatchON TV on Android TV and Google TV",
+    "type": "h"
+   },
+   {
+    "text": "Android TV and Google TV are the easiest devices in this whole guide, because Google Play carries the player apps directly and there is nothing to sideload. Open Google Play on the television, search for TiviMate or IPTV Smarters Pro, install it, and open it. Pick Xtream Codes login, enter the server address, username and password from your subscription message, and wait for the channel list to load. The steps are almost identical on a Sony, TCL, Hisense or Philips television running Android TV, and on a Chromecast with Google TV plugged into any screen. If your television runs the newer Google TV home screen, the Play Store sits under the Apps tab at the top, and a voice search from the remote works fine for finding the player by name.",
+    "type": "p"
+   },
+   {
+    "text": "Two small settings make a real difference once the player is running. First, open the player settings and set the programme guide to update automatically, so the guide for tonight's matches is there when you open the app rather than half an hour later. Second, if your television has limited storage, check how much space is left before installing a second player, because Android TV boxes with 8 GB of storage fill up fast once a player starts caching guide data and thumbnails. For the full device-by-device breakdown, including which player suits each Android TV model, the [Android TV setup guide](/blog/catchon-tv-on-android-tv) walks through the same steps with screenshots of each menu. That guide also covers the Nvidia Shield, which handles CatchON TV better than any other Android TV box thanks to its stronger processor and ethernet port.",
+    "type": "p"
+   },
+   {
+    "level": 2,
+    "text": "Samsung and LG Smart TV: What Actually Works",
+    "type": "h"
+   },
+   {
+    "text": "Samsung televisions run Tizen and LG televisions run webOS, and neither operating system carries TiviMate or IPTV Smarters in its app store. That single fact causes more confusion than anything else about smart TV installs, because people search the Samsung store for TiviMate, find nothing, and conclude that CatchON TV does not work on their television. It does work, just with a different player. On Samsung, open the Apps section, search for Smart IPTV or IPTV Smarters, install it, and open it. The app shows a MAC address on its first screen. Send that MAC address to CatchON TV on WhatsApp, wait for the confirmation reply, restart the app, and the channel list loads. On LG, the steps match, except the player to search for in the LG Content Store is Smart IPTV or SS IPTV, and the MAC address appears in the same place on first launch.",
+    "type": "p"
+   },
+   {
+    "text": "The honest trade-off is that Smart IPTV and SS IPTV are simpler players than TiviMate. Their channel lists work fine and the picture quality is identical, because the stream itself is the same, but the programme guide is plainer and the menus feel older. Some people are happy with that and never think about it again. Others plug a Firestick or a Chromecast with Google TV into an HDMI port and run TiviMate from that instead, keeping the Samsung or LG smart features for Netflix and YouTube. A streaming stick costs less than a month of most television subscriptions and turns a television with a limited app store into a full Android device, so for heavy daily watching it is usually the better spend. The [smart TV setup guide](/blog/catchon-tv-on-smart-tv) compares both routes in detail, including which Samsung and LG models accept each player and where the MAC address sits on each one.",
+    "type": "p"
+   },
+   {
+    "level": 2,
+    "text": "Apple TV, iPhone and iPad",
+    "type": "h"
+   },
+   {
+    "text": "Apple TV owners get the cleanest install of all, because the App Store carries IPTV Smarters Pro and several other players with no settings to change first. Open the App Store on the Apple TV, search for IPTV Smarters Pro, install it, and open it. Pick Xtream Codes login, enter the server address, username and password, and the channels load. The same player works on iPhone and iPad from the same App Store listing, and the login details are the same across every device, so a subscription set up on the living room television also works on a phone on the train. TiviMate is not available on Apple TV, which surprises Android users switching over, but IPTV Smarters on Apple TV is a strong player in its own right, with a tidy guide and a favourites system that syncs sensibly.",
+    "type": "p"
+   },
+   {
+    "text": "One Apple-specific quirk is worth knowing before you start typing. The Apple TV remote makes long server addresses painful to enter letter by letter, and a single wrong character in the server address produces a login failure that looks like a subscription problem. The faster route is to set the player up on your iPhone first, where the keyboard is normal, then use the same login on the Apple TV, or to use the Apple TV Remote app on your phone as a keyboard. Also note that some player apps on the App Store show a paid premium version inside the app. The free version handles CatchON TV channels and the guide without paying anything extra, and the premium upgrade only adds features like recording and multiple playlists, so there is no need to buy it during setup.",
+    "type": "p"
+   },
+   {
+    "level": 2,
+    "text": "Device Install Methods at a Glance",
+    "type": "h"
+   },
+   {
+    "rows": [
+     [
+      "Device",
+      "Player app to install",
+      "How you install it"
+     ],
+     [
+      "Amazon Firestick",
+      "TiviMate or IPTV Smarters Pro",
+      "Allow unknown apps in Developer Options, fetch the player via Downloader, log in with Xtream Codes"
+     ],
+     [
+      "Android TV / Google TV",
+      "TiviMate or IPTV Smarters Pro",
+      "Install straight from Google Play, log in with Xtream Codes or M3U link"
+     ],
+     [
+      "Samsung Tizen TV",
+      "Smart IPTV or IPTV Smarters",
+      "Install from the Samsung Apps store, send the on-screen MAC address for activation"
+     ],
+     [
+      "LG webOS TV",
+      "Smart IPTV or SS IPTV",
+      "Install from the LG Content Store, send the on-screen MAC address for activation"
+     ],
+     [
+      "Apple TV",
+      "IPTV Smarters Pro",
+      "Install from the App Store, log in with Xtream Codes, no extra settings needed"
+     ],
+     [
+      "iPhone / iPad",
+      "IPTV Smarters Pro",
+      "Install from the App Store, same login details as the television"
+     ]
+    ],
+    "type": "table"
+   },
+   {
+    "level": 2,
+    "text": "Activating Your Subscription After Install",
+    "type": "h"
+   },
+   {
+    "text": "Installing the player is only half the job on some devices, because the subscription itself needs your device to be activated before channels will play. Smart IPTV on Samsung and LG is the clearest example: the app shows a MAC address on its first screen, and nothing loads until that address is registered to your subscription. Open WhatsApp, message +212 604 034 330, and send the MAC address exactly as it appears on screen, together with the device key if the app shows one, and the name on your order. A typical message reads: hello catchon-tv-iptv.com, please activate my Smart IPTV, MAC address 00:1A:2B:3C:4D:5E. The team confirms once the address is registered, and a restart of the app brings the channels in. The same step applies to any player that shows a MAC address or device key on its first screen, and it is the step people skip most often before reporting that the app shows no channels.",
+    "type": "p"
+   },
+   {
+    "text": "For Xtream Codes players such as TiviMate and IPTV Smarters, activation works differently and is usually automatic: the username and password themselves are the activation, and channels load as soon as the login succeeds. If they do not, check the obvious culprits first. A password with a capital letter typed as lower case fails every time. A server address copied with a missing character fails every time. A subscription that has expired fails with the same blank screen as a wrong password, so check the date on your order before assuming the app is broken. If you have not subscribed yet and want to test the service on your own television before paying, the [free trial guide](/blog/catchon-tv-free-trial) explains how the 24-hour free trial works and what you get during it. You can also start a trial straight from WhatsApp: [message CatchON TV on WhatsApp](https://wa.me/212604034330?text=hello%20catchon-tv-iptv.com%2C%20I%20want%20to%20start%20my%2024-hour%20free%20trial.) and say hello catchon-tv-iptv.com, I want to start my 24-hour free trial.",
+    "type": "p"
+   },
+   {
+    "level": 2,
+    "text": "Common Install Errors and Fixes",
+    "type": "h"
+   },
+   {
+    "text": "App not available in your region is the first error people meet, usually on a Firestick or a Samsung television bought in one country and used in another. The fix is rarely a setting on the television. Check that the app store country matches where the device is used, and if the player still does not appear, install it through the other route for your device: Downloader on Firestick, or a streaming stick on a Samsung or LG television. A parse error on Firestick almost always means the player file did not download fully, often because the Wi-Fi dropped halfway through. Delete the half-downloaded file, check the connection, and download it again. If the Firestick itself says there is not enough storage, remove one or two apps you never open before trying again, because a player that installs with no room left for guide data will crash on first launch.",
+    "type": "p"
+   },
+   {
+    "text": "Login failed or invalid username is the most common error after a successful install, and it is almost never a broken app. Re-type the server address slowly, character by character, and compare it against the original message rather than a copy you typed earlier. Server addresses often end in a port number such as :8080, and leaving that off breaks the login even when the username and password are right. If the login works but the channel list is empty, the playlist has not finished loading, so wait a full minute, then restart the player and check again. If channels load but the picture freezes every few seconds, the install is fine and the connection is the problem: drop the stream quality in the player settings from 4K to Full HD, switch to a wired connection, or restart the router. A black screen with sound points at the player settings rather than the service, so open the player settings, change the decoder from hardware to software, and try the channel again.",
+    "type": "p"
+   },
+   {
+    "level": 2,
+    "text": "CatchON TV Plans and Prices",
+    "type": "h"
+   },
+   {
+    "text": "Prices are worth settling before you install, because the plan you pick decides how many devices can watch at once, and installing on a second television later means nothing if the plan only covers one screen. The Premium plan costs $19.99 for 1 month, $49.99 for 3 months, $79.99 for 6 months and $99.99 for 12 months, with multi-device options at $159.99 for 12 months on 2 devices, $224.99 for 12 months on 3 devices and $269.99 for 12 months on 4 devices. Premium carries the full channel list in 4K, the complete films and series library, and catch-up on the channels that support it. The Basic plan costs $14.99 for 1 month, $24.99 for 3 months, $39.99 for 6 months and $59.99 for 12 months, with multi-device options at $109.99 for 12 months on 2 devices, $159.99 for 12 months on 3 devices and $199.99 for 12 months on 4 devices. Basic covers the same core channels in HD and Full HD, with a smaller on-demand library.",
+    "type": "p"
+   },
+   {
+    "text": "The practical choice is simple. A single person watching one television is well served by Basic, and the 12-month price of $59.99 works out at about $5 a month, which is hard to argue with. A household with two or three televisions, or one person who wants 4K sport on the main screen and a phone stream on the move, should take the Premium 12-month plan for the number of devices that will actually watch at the same time. Paying for four devices when only two ever watch together is money left on the table, and buying a one-month plan four times costs far more than a single 12-month plan. Whichever plan you pick, install the player on each device with the same login details, send each MAC address for activation where the player asks for it, and test every screen on the first evening rather than discovering a dead television on match night.",
+    "type": "p"
+   }
+  ],
+  "date": "2026-12-02",
+  "faq": [
+   {
+    "a": "Open Settings, then My Fire TV, then Developer Options, and turn on Install unknown apps for Downloader. Install Downloader from the Amazon Appstore, use it to fetch TiviMate or IPTV Smarters Pro from the player's official download page, then open the player and log in with the Xtream Codes server address, username and password from your subscription message. The channel list loads after a minute or so on first launch. If Developer Options is hidden, open Settings, My Fire TV, About, and press select seven times on the first item to reveal it.",
+    "q": "How do I install CatchON TV on a Firestick?"
+   },
+   {
+    "a": "Yes, but not with TiviMate, because neither Samsung's Tizen store nor LG's webOS store carries it. On Samsung, install Smart IPTV or IPTV Smarters from the Apps section. On LG, install Smart IPTV or SS IPTV from the LG Content Store. Both apps show a MAC address on first launch, which you send to CatchON TV on WhatsApp at +212 604 034 330 for activation. After the confirmation reply, restart the app and the channels load. A Firestick or Chromecast with Google TV in an HDMI port is a good alternative if you prefer TiviMate.",
+    "q": "Can I install CatchON TV on a Samsung or LG smart TV?"
+   },
+   {
+    "a": "Yes. The player app on its own shows no channels, because the channels come from your subscription login. You need the Xtream Codes server address, username and password, or an M3U playlist link, which arrive by WhatsApp or email after you subscribe. If you want to test the service first, a 24-hour free trial gives you the same login details for a day, so you can install the player and check the channels on your own television before choosing a paid plan.",
+    "q": "Do I need a subscription before installing CatchON TV?"
+   },
+   {
+    "a": "The usual cause is a typing mistake in the server address, username or password, and the server address is the one people get wrong most often. Check the full address against the original subscription message, including the port number at the end, and watch for capital letters in the password. Also check that your subscription is still active, because an expired plan shows the same error as a wrong password. If the details are correct and the login still fails, restart the player and try again, since a half-loaded first login can leave the app in a confused state.",
+    "q": "Why does CatchON TV say login failed after I installed the player?"
+   },
+   {
+    "a": "Yes. Open the App Store on your Apple TV, search for IPTV Smarters Pro, install it and log in with your Xtream Codes details. No extra settings need changing, and the same login works on iPhone and iPad from the same App Store listing. TiviMate is not available on Apple TV, so IPTV Smarters is the player to use on Apple devices. Use the Apple TV Remote app on your phone as a keyboard when typing the long server address, because entering it letter by letter with the Siri Remote is slow and error-prone.",
+    "q": "Is CatchON TV available on Apple TV?"
+   }
+  ],
+  "full": true,
+  "image": "/blog-catchon-22.jpg",
+  "intent": "informational",
+  "keyword": "how to install catchon tv",
+  "metaDescription": "Learn how to install CatchON TV on Firestick, Android TV, Samsung, LG and Apple TV. Step-by-step setup, activation, prices and fixes for common install errors.",
+  "metaTitle": "How to Install CatchON TV: Firestick & Smart TV Guide",
+  "quick": "Figuring out how to install CatchON TV is simpler than most people expect: pick a player app that matches your device, install it from the official app store, then enter the login details that come with your subscription. On a Firestick, turn on Apps from Unknown Sources under Settings > My Fire TV > Developer Options, install a player such as TiviMate or IPTV Smarters, and type in the Xtream Codes login or M3U playlist link sent after you subscribe. Android TV and Apple TV owners can install a player straight from Google Play or the App Store. Samsung and LG televisions need a player from their own app stores, or a Firestick plugged into an HDMI port.",
+  "slug": "catchon-tv-installation-guide",
+  "source": "catchon-tv-iptv.com",
+  "title": "How to Install CatchON TV on Firestick, Android TV, Smart TV and Apple TV"
+ },
+ {
+  "blocks": [
+   {
+    "level": 2,
+    "text": "What a CatchON TV renewal actually is",
+    "type": "h"
+   },
+   {
+    "text": "A CatchON TV renewal is just buying another stretch of the same service. Nothing gets reinstalled, nothing gets reconfigured, and you do not get a new account. You pay for a fresh period — 1 month, 3 months, 6 months or 12 months — and your existing subscription keeps going with the same login details, the same playlist and the same settings on your TV, Firestick or phone. Think of it the way you would think of topping up a mobile plan: the service is continuous, the date moves forward, and everything else stays put.",
+    "type": "p"
+   },
+   {
+    "text": "That matters because a lot of people assume renewal means starting over. It does not. The team links the new payment to your existing account, so the channels you watch every night — the Premier League games on a Saturday, the news channels in the morning, the movie library on a Friday night — are still there in the same order when the renewal lands. The only thing that changes is the expiry date. If you renew on the 12-month Premium plan at $99.99, your next renewal date is a full year away. If you renew monthly at $19.99 for Premium or $14.99 for Basic, you will be doing this again in four weeks, so the longer plans are worth a look if you know you will keep watching.",
+    "type": "p"
+   },
+   {
+    "level": 2,
+    "text": "When should you renew — before expiry or after?",
+    "type": "h"
+   },
+   {
+    "text": "Renew before expiry. That is the short answer, and it is the answer most long-term subscribers settle on after one bad experience with a lapsed plan. Renewing a day or two early means there is no gap at all: the new period is added on, the old one runs out, and you never notice the changeover. Your family keeps watching, the favourites stay untouched, and there is no evening where the screen goes dark in the middle of a match because the date rolled over while you were out.",
+    "type": "p"
+   },
+   {
+    "text": "Renewing after expiry is possible, and it is not a disaster, but it is messier. The moment a plan expires, the streams stop. Your playlist may still sit in the app, but the channels will not load. You then have to message the team, wait for a reply, pay, and wait for the activation to come through — and that whole loop can take hours if you message late in the evening or on a busy weekend. A renewal that would have taken five minutes on a Tuesday turns into a Saturday night without football. People who renew late usually do it once and then set a reminder for next time.",
+    "type": "p"
+   },
+   {
+    "items": [
+     "Renew 1–2 days before expiry for zero interruption — the new period starts as the old one ends.",
+     "Renew on the expiry day only if you can message and pay in the morning, before your evening viewing.",
+     "Renew after expiry if you have to, but expect a gap of several hours while payment and activation are handled.",
+     "Set a calendar reminder two days before every expiry date, and renew the moment it pops up.",
+     "If you are going on holiday, renew early so the plan does not run out while you are away from your TV."
+    ],
+    "type": "list"
+   },
+   {
+    "level": 2,
+    "text": "What happens when your CatchON TV subscription expires",
+    "type": "h"
+   },
+   {
+    "text": "The first thing that happens is simple and immediate: the channels stop working. You open the app, pick a channel, and it either refuses to load or shows an error. The programme guide may still display for a while, and your favourites list may still be visible, but the streams themselves are dead. This is not a fault with your internet or your Firestick. The account has reached its end date, and the server will not serve streams to it until a new payment is linked.",
+    "type": "p"
+   },
+   {
+    "text": "What happens to your settings depends on how long the plan has been expired. In the first days after expiry, your account details, playlist and preferences are generally still on file, so a renewal brings everything straight back — same login, same channel order, same favourites. That is the grace period, and it is the reason a renewal a few days late usually feels painless once the payment clears. But that grace period is not open-ended. Leave an account expired for weeks or months and the details can be cleared out, which means a fresh setup: new login details, a new playlist to load, and favourites to rebuild from scratch. Nobody can promise exactly how long the window lasts, so treat a few days as safe and anything longer as a gamble.",
+    "type": "p"
+   },
+   {
+    "level": 2,
+    "text": "How to renew CatchON TV over WhatsApp",
+    "type": "h"
+   },
+   {
+    "text": "Renewal runs through WhatsApp, on +212 604 034 330, and the process is a short conversation rather than a form. You send a message saying you want to renew, and you include the details that let the team find your account: the email or username you signed up with, and ideally the plan you are on. A message like \"hello catchon-tv-iptv.com, I want to renew my 12-month Premium plan\" gives them everything they need in one line. The clearer your first message, the faster the reply, because the team does not have to ask three follow-up questions before they can help you.",
+    "type": "p"
+   },
+   {
+    "text": "Once they have found your account, they confirm the plan and the price, and you pay using one of the accepted payment methods. After payment, they link the new period to your existing account and confirm it is active. In most cases that is the end of it: you open the app, the channels load, and the new expiry date is a month, three months, six months or a year away depending on what you picked. If the channels do not come back straight away, close the app fully and reopen it, or restart the playlist — nine times out of ten that clears a stale connection and the streams return.",
+    "type": "p"
+   },
+   {
+    "text": "New to CatchON TV and not sure whether to commit to a year? Start with the 24-hour free trial first, then decide. You can try it free before paying anything: [start your 24-hour free trial](https://wa.me/212604034330?text=hello%20catchon-tv-iptv.com%2C%20I%20want%20to%20start%20my%2024-hour%20free%20trial.) and see the channels, the picture quality and the sports coverage for yourself. A trial costs nothing and it answers the only question that matters — whether the service is good enough to pay for. If it is, renewing onto a paid plan after the trial is the same WhatsApp conversation.",
+    "type": "p"
+   },
+   {
+    "level": 2,
+    "text": "Renewing early vs renewing late: what changes",
+    "type": "h"
+   },
+   {
+    "text": "Timing is the one part of renewal that people overthink, so here it is in plain terms. Renewing early costs you nothing: the new period is added on top of the time you have left, so you do not lose the days you already paid for. Renewing late costs you viewing time and, if you wait too long, possibly your saved settings. The table below lays out the difference so you can see why early renewal is the default advice.",
+    "type": "p"
+   },
+   {
+    "rows": [
+     [
+      "Timing",
+      "What happens",
+      "Best for"
+     ],
+     [
+      "2–3 days before expiry",
+      "New period added on, no interruption, settings untouched",
+      "Everyone — the safest option"
+     ],
+     [
+      "On the expiry day",
+      "Usually fine if you message and pay in the morning",
+      "People who like to use every paid day"
+     ],
+     [
+      "1–3 days after expiry",
+      "Streams stopped, renewal restores them, settings normally kept",
+      "Anyone who forgot the date"
+     ],
+     [
+      "A week or more after expiry",
+      "Streams stopped, account details may be cleared, fresh setup possible",
+      "Nobody — avoid this if you can"
+     ],
+     [
+      "Months after expiry",
+      "Account treated as lapsed, full new setup needed",
+      "Returning customers starting over"
+     ]
+    ],
+    "type": "table"
+   },
+   {
+    "level": 2,
+    "text": "Switching plans at renewal: Basic to Premium and adding devices",
+    "type": "h"
+   },
+   {
+    "text": "Renewal is the natural moment to change plans, because the old plan is ending anyway and there is no mid-plan upgrade fee or complicated pro-rata maths to deal with. The most common switch is Basic to Premium. Basic runs $14.99 for 1 month, $24.99 for 3 months, $39.99 for 6 months and $59.99 for 12 months, and it covers the essentials in HD and Full HD. Premium runs $19.99 for 1 month, $49.99 for 3 months, $79.99 for 6 months and $99.99 for 12 months, and adds the wider channel list, the bigger movie and series library, and 4K streams where they are available. If you spent your Basic months wishing the picture were sharper on the big TV in the living room, the renewal conversation is where you fix that — just ask for Premium instead.",
+    "type": "p"
+   },
+   {
+    "text": "Before you settle on a plan, it helps to compare the current prices side by side. The full [CatchON TV price list](/blog/catchon-tv-price) sets out every Basic and Premium option, and the [Premium plans breakdown](/blog/catchon-tv-premium-plans) goes into what the extra money actually buys — the channel count, the 4K streams and the VOD library. Reading those two pages takes five minutes and stops you renewing onto a plan that does not match how your household watches. The reverse switch is just as valid: if you took Premium for the sports season and the season is over, dropping to Basic at renewal saves $40 over a year on the 12-month plans, and the core channels you watch every day are still there.",
+    "type": "p"
+   },
+   {
+    "text": "Adding devices is the other change people make at renewal. A single-device plan covers one TV, but a house with a living-room TV, a bedroom TV and a phone on the go needs more. The multi-device options are priced per 12-month plan: 2 devices at $159.99 for Premium or $109.99 for Basic, 3 devices at $224.99 for Premium or $159.99 for Basic, and 4 devices at $269.99 for Premium or $199.99 for Basic. The maths is friendly — a 2-device Premium plan at $159.99 is cheaper than two separate 12-month Premium plans at $99.99 each, and the saving grows with each extra screen. If you have been passing one login between two TVs and getting kicked off when the other one starts streaming, renewal is the moment to stop doing that. The [multi-device guide](/blog/catchon-tv-multi-device) explains how the extra connections work and how many screens each option covers.",
+    "type": "p"
+   },
+   {
+    "level": 2,
+    "text": "Payment methods and what a renewal costs",
+    "type": "h"
+   },
+   {
+    "text": "The cost of a renewal is the cost of the plan you pick — there is no separate renewal fee, no admin charge and no penalty for renewing late. A 1-month Premium renewal is $19.99, a 3-month renewal is $49.99, a 6-month renewal is $79.99 and a 12-month renewal is $99.99. On Basic the same lengths are $14.99, $24.99, $39.99 and $59.99. Multi-device 12-month renewals run from $109.99 for Basic with 2 devices up to $269.99 for Premium with 4 devices. The price you are quoted on WhatsApp should match these figures exactly; if it does not, ask before you pay.",
+    "type": "p"
+   },
+   {
+    "text": "Payment itself is arranged over WhatsApp, and the team will tell you which methods they accept when you message them. Keep the payment receipt — a screenshot of the confirmation is enough — because it is your proof if the activation is ever questioned. Do not send payment to a random number that messages you first claiming to be CatchON TV. The real contact is the WhatsApp number on this site, +212 604 034 330. Renewal time is exactly when scammers target IPTV customers, because they know you are expecting a payment request and you are in a hurry to get the channels back. The genuine renewal always starts with you messaging the official number — never the other way round.",
+    "type": "p"
+   },
+   {
+    "level": 2,
+    "text": "What to check after you renew",
+    "type": "h"
+   },
+   {
+    "text": "Once the team confirms your renewal, spend five minutes checking that everything actually works before you settle in for the evening. Open the app and try a live channel first — a news channel is a good test because it is always broadcasting. Then try a sports channel and a movie from the VOD library, because those use different parts of the service and a problem with one does not always show up on the other. If all three load, the renewal has landed properly.",
+    "type": "p"
+   },
+   {
+    "text": "Next, check the details that people forget. Make sure your favourites are still there and that the programme guide is showing listings rather than blanks. If the guide is empty, refresh it inside the app or reload the playlist — a stale guide after a renewal is common and it fixes itself with a reload. Check that every device on a multi-device plan can stream at the same time: start a channel on the living-room TV and another on the bedroom TV and confirm both play. Finally, write down the new expiry date and set the next reminder. Two minutes now saves a frustrated evening later.",
+    "type": "p"
+   },
+   {
+    "level": 2,
+    "text": "The bottom line on CatchON TV renewal",
+    "type": "h"
+   },
+   {
+    "text": "Renewal is not complicated, and it should not be stressful. Message the team on WhatsApp a couple of days before your plan ends, pick the plan that matches how you actually watch, pay, and check the channels work. The people who have trouble with renewal are almost always the people who left it until after expiry, or who waited so long that their account details were cleared. A calendar reminder and a two-day head start solve both problems for free. If you are still deciding whether CatchON TV is worth renewing at all, look at the last twelve months honestly: how many nights did you watch, did the sports hold up during the big games, and did the price feel fair for what you got? If the answers are yes, renewing onto the 12-month Premium plan at $99.99 is the cheapest way to keep watching. If the answers are no, the 24-hour free trial is still there to test whether anything has changed — [try it free for 24 hours](https://wa.me/212604034330?text=hello%20catchon-tv-iptv.com%2C%20I%20want%20to%20start%20my%2024-hour%20free%20trial.) and judge the service on what it does today, not what it did six months ago.",
+    "type": "p"
+   }
+  ],
+  "date": "2026-12-02",
+  "faq": [
+   {
+    "a": "Renew 1–2 days before your expiry date. The new period is added on without any interruption, and your channels, favourites and playlist stay exactly as they are. Renewing on the expiry day can work if you message and pay in the morning, but renewing late means the streams stop until the payment and activation are done, which can take hours.",
+    "q": "When should I renew my CatchON TV subscription?"
+   },
+   {
+    "a": "The channels stop working straight away, even though the app and your favourites may still be visible on your device. In the first few days after expiry your account details are usually still on file, so renewing over WhatsApp brings everything back with the same login. Leave it expired for weeks or months and the account details can be cleared, which means a fresh setup with new login details and a playlist to load again.",
+    "q": "What happens if my CatchON TV plan expires before I renew?"
+   },
+   {
+    "a": "Message +212 604 034 330 on WhatsApp and say you want to renew, including the email or username you signed up with and the plan you want. The team confirms the plan and price, you pay, and they link the new period to your existing account. Then open the app and check a live channel, a sports channel and a movie to confirm everything is working.",
+    "q": "How do I renew CatchON TV over WhatsApp?"
+   },
+   {
+    "a": "Yes, renewal is the easiest time to switch. Basic costs $14.99 for 1 month, $24.99 for 3 months, $39.99 for 6 months and $59.99 for 12 months, while Premium costs $19.99, $49.99, $79.99 and $99.99 for the same lengths. Just tell the team the exact plan you want in your first message, for example 12-month Premium, and they will set the renewal up on that plan instead of your old one.",
+    "q": "Can I switch from Basic to Premium when I renew?"
+   },
+   {
+    "a": "Yes. Multi-device 12-month plans cover 2, 3 or 4 screens: Premium is $159.99 for 2 devices, $224.99 for 3 and $269.99 for 4, while Basic is $109.99, $159.99 and $199.99. A 2-device plan is cheaper than two separate single-device plans, so if your household watches on more than one TV, ask for the multi-device option in your renewal message and install the app on the extra device before the renewal is confirmed.",
+    "q": "Can I add an extra device when I renew CatchON TV?"
+   }
+  ],
+  "full": true,
+  "image": "/blog-catchon-23.jpg",
+  "intent": "informational",
+  "keyword": "catchon tv renewal",
+  "metaDescription": "CatchON TV renewal explained: when to renew, what happens at expiry, how to renew over WhatsApp, and how to switch plans or add devices at renewal in 2026.",
+  "metaTitle": "CatchON TV Renewal: When to Renew and What to Expect",
+  "quick": "A catchon tv renewal is simple: you message the team on WhatsApp before your plan ends, pick the same plan or a different one, pay, and your service keeps running without a break. Renewing a day or two before expiry is the safest move, because your channels, playlists and favourites stay exactly as they are. If your plan does lapse, the streams stop straight away, but your account details are usually still on file for a short while, so a renewal brings everything back. You can also use the renewal moment to switch from Basic to Premium, move to a longer plan, or add a second device, and the new plan starts from the day you pay.",
+  "slug": "catchon-tv-renewal",
+  "source": "catchon-tv-iptv.com",
+  "title": "CatchON TV Renewal: When to Renew, What Happens at Expiry, and How to Switch Plans"
  }
 ]
