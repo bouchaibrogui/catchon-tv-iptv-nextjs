@@ -32,6 +32,12 @@ export const metadata: Metadata = {
     images: ['/hero-catchon.jpg'],
   },
   icons: { icon: [{ url: '/favicon.ico' }, { url: '/logo-catchon.svg', type: 'image/svg+xml' }], apple: '/logo-catchon.svg' },
+  verification: {
+    other: {
+      'msvalidate.01': 'E37583D7AAC066138F23618DBD2D9E87',
+      'google-site-verification': '_uErGAY1DAGA_vT9FhPULCVVH4ggBU5SaEtUuM18dnI',
+    },
+  },
   robots: { index: true, follow: true },
 };
 
