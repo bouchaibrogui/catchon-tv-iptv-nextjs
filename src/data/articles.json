@@ -6802,7 +6802,8 @@
    },
    {
     "text": "The honest truth first: there is no native CatchON Windows app",
-    "type": "h2"
+    "type": "h",
+    "level": 2
    },
    {
     "text": "Search the Microsoft Store for CatchON and you will find nothing from the company itself. That is normal for IPTV services. Most of them build apps for Android TV, Fire TV and phones, where the audience is, and leave Windows to third-party players. It does not mean the service is broken on a PC, and it does not mean you need some shady download from a random website. Quite the opposite: the safest way to watch CatchON on Windows is to use a well-known, legitimate player and your own CatchON login. If a site offers you a file called something like CatchON-for-Windows.exe, close the tab. You do not need it, and a random executable from the internet is exactly how people end up with malware on a machine that also holds their banking and email. The routes below use software millions of people already run: a web browser, VLC, IPTV Smarters Pro, or the BlueStacks emulator for Android apps. All of them are free to download, and none of them asks you to turn off Windows Defender or run anything as an administrator.",
@@ -6814,7 +6815,8 @@
    },
    {
     "text": "CatchON TV on Windows PC with IPTV Smarters Pro",
-    "type": "h2"
+    "type": "h",
+    "level": 2
    },
    {
     "text": "IPTV Smarters Pro is the route most Windows users end up liking best, and it is the one I would start with. It has a real Windows version, it looks like a proper TV app instead of a file player, and it handles the electronic program guide, favourites, catch-up and multi-screen viewing without extra setup. Download it from the official IPTV Smarters website, not from a mirror, and install it the same way you install any Windows program: run the installer, accept the defaults, and let it finish. When it opens, pick the Xtream Codes API login option. That is the important choice. Do not pick the M3U file option here, because the Xtream route gives you the guide and the video-on-demand library as well, while the plain M3U route often shows channels only. Type any name you like in the first box, then paste the server URL, username and password from your CatchON welcome message. Hit add user, wait a few seconds while it loads your channels, and the home screen appears with Live TV, Movies and Series laid out like a streaming service.",
@@ -6826,7 +6828,8 @@
    },
    {
     "text": "Watch CatchON TV in your browser: the web player route",
-    "type": "h2"
+    "type": "h",
+    "level": 2
    },
    {
     "text": "If you do not want to install anything at all, the web player is the fastest way to start watching. CatchON provides a web portal address that opens in Chrome, Edge or Firefox. You log in with the same username and password, and the channels play right in the browser tab. There is nothing to download, nothing to update, and it works on a work laptop where you cannot install software. The trade-off is that a browser player is simpler than a dedicated app. The guide is usually a basic grid, favourites may not sync with your TV app, and recording is not part of the deal. For a quick match, a news channel while you work, or a test of your subscription, it is perfect. For a full evening of watching, most people prefer IPTV Smarters or VLC.",
@@ -6838,7 +6841,8 @@
    },
    {
     "text": "CatchON TV on Windows PC with VLC and your M3U link",
-    "type": "h2"
+    "type": "h",
+    "level": 2
    },
    {
     "text": "VLC is the old reliable. It plays almost anything, it is free, it has been around for decades, and it turns your M3U playlist link into a channel list in about thirty seconds. Open VLC, go to Media, then Open Network Stream, paste your M3U link, and press Play. The playlist loads and the channels appear under the Playlist view. Double-click a channel to watch it. VLC also lets you save the playlist, so you only paste the link once, and it has the best keyboard shortcuts of any player here: space to pause, F for fullscreen, M for mute, and the arrow keys to jump forward or back. Where VLC falls short is the TV experience. There is no pretty guide, no movie posters, and no series view. It is a list of channel names, which is fine if you know what you want to watch and less fun if you like to browse. It also does not do catch-up television the way IPTV Smarters does. Even so, VLC is the best troubleshooting tool you own. If a channel plays in VLC but not in another player, the problem is the player, not your subscription. If it fails in VLC too, the problem is the link, the login or the connection.",
@@ -6846,7 +6850,8 @@
    },
    {
     "text": "Using BlueStacks to run the Android app on Windows",
-    "type": "h2"
+    "type": "h",
+    "level": 2
    },
    {
     "text": "Some people would rather run the same Android app they use on their phone or TV stick. BlueStacks is an Android emulator for Windows: it creates a virtual Android device inside your PC, and you install apps from the Google Play Store inside it. Download BlueStacks from its official site, install it, sign in with a Google account, then install your IPTV player of choice from the Play Store and log in with your CatchON details. It works, and the interface looks exactly like the one on your phone, which some people find comforting. The cost is performance. An emulator uses a lot of memory and processor power, so a laptop with 8 GB of RAM will feel it, and a 4K stream inside an emulator can stutter on hardware that would play it smoothly in VLC. BlueStacks also shows ads in its free version and takes up several gigabytes of disk space. My honest take: try this route only if you specifically want an Android-only app that has no Windows version. For CatchON, the Windows-native options above are lighter and faster.",
@@ -6854,18 +6859,19 @@
    },
    {
     "text": "Which route should you pick?",
-    "type": "h2"
+    "type": "h",
+    "level": 2
    },
    {
-    "headers": [
-     "Route",
-     "Setup effort",
-     "4K quality",
-     "TV guide (EPG)",
-     "Recording",
-     "Cost"
-    ],
     "rows": [
+     [
+      "Route",
+      "Setup effort",
+      "4K quality",
+      "TV guide (EPG)",
+      "Recording",
+      "Cost"
+     ],
      [
       "Web player in browser",
       "None, just log in",
@@ -6907,7 +6913,8 @@
    },
    {
     "text": "System requirements for smooth 4K on a PC",
-    "type": "h2"
+    "type": "h",
+    "level": 2
    },
    {
     "text": "A modern laptop handles CatchON without breaking a sweat, but 4K is where the details matter. For 1080p channels, almost any Windows 10 or 11 machine from the last eight years is enough: a dual-core processor, 4 GB of RAM and a basic internet connection. For 4K channels you want a bit more. A processor from the last five years, 8 GB of RAM, and a graphics chip that supports hardware decoding of H.265 video make a real difference. Most Intel chips from the 8th generation onward and most AMD Ryzen chips handle this in hardware, and so does any laptop with a separate Nvidia or AMD graphics card. If your machine is older and 4K stutters, try the 1080p version of the same channel first; many channels carry both, and on a 15-inch laptop screen the difference is smaller than the marketing suggests. Internet speed matters more than processor speed for most people. A single 4K stream wants a steady 25 Mbps, and a household where someone else is on a video call or downloading a game wants more. A wired ethernet cable beats Wi-Fi for live television every time, because live streams punish the tiny dropouts that Wi-Fi hides well in normal browsing. If you must use Wi-Fi, sit reasonably close to the router and use the 5 GHz network rather than the crowded 2.4 GHz one.",
@@ -6915,7 +6922,8 @@
    },
    {
     "text": "Step by step: IPTV Smarters Pro setup",
-    "type": "h2"
+    "type": "h",
+    "level": 2
    },
    {
     "items": [
@@ -6935,7 +6943,8 @@
    },
    {
     "text": "Keyboard shortcuts and multi-monitor tips",
-    "type": "h2"
+    "type": "h",
+    "level": 2
    },
    {
     "text": "One of the genuine pleasures of watching on a PC is the keyboard. In VLC, space pauses, F switches fullscreen, M mutes, the up and down arrows change volume, and Ctrl plus the arrows jumps through a recording or a catch-up stream. In IPTV Smarters, the arrow keys move around the guide and Enter selects, which is close enough to a remote control that you stop missing one. A cheap wireless keyboard with a touchpad, the kind sold for home theatre PCs, turns a laptop into a proper living room setup for very little money. Multi-monitor is another quiet advantage. You can put a football match on the second screen while you work on the first, or drag the player to the bigger monitor and keep your chat and email on the laptop screen. In VLC, dragging the window to the second monitor and pressing F gives you fullscreen there while the main screen stays usable. In a browser, the same trick works with a separate window rather than a tab. Just remember that a stream playing on a second screen still counts as one of your devices, and that some laptops drop the Wi-Fi speed when the lid closes, so keep the lid open or change the power setting for what closing the lid does.",
@@ -6943,7 +6952,8 @@
    },
    {
     "text": "Picture quality: does CatchON look good on a PC monitor?",
-    "type": "h2"
+    "type": "h",
+    "level": 2
    },
    {
     "text": "Yes, and often better than on a television, because a good monitor is sharper at close range than a TV viewed from a sofa. A 1080p channel on a 24-inch monitor looks crisp, and a real 4K channel on a 4K monitor looks as good as the source allows. Two things decide the result: the quality of the channel itself and your connection. Not every channel broadcasts in 4K, whatever the marketing says, and a channel that is really 720p will look soft on a big screen no matter what player you use. Sports and movies usually get the best feeds, and news channels are often lower resolution because nobody watches the news for picture quality. If a channel looks blurry, check whether the same channel has a second version in the list, often marked FHD, and try that one. Also check your monitor settings. A monitor stuck at 30 Hz or running through an old VGA cable will never look as smooth as the same panel fed by HDMI or DisplayPort at 60 Hz. And turn off any motion smoothing or sharpness filter the monitor ships with, because those filters were designed for films and tend to make live sport look strange.",
@@ -6951,7 +6961,8 @@
    },
    {
     "text": "Recording and catch-up on Windows",
-    "type": "h2"
+    "type": "h",
+    "level": 2
    },
    {
     "text": "Recording is the one area where Windows is weaker than a dedicated box. IPTV Smarters Pro on Windows does not have the one-button record feature that some Android versions offer, and the web player does not record at all. VLC can record the stream you are watching: press the red record button, or Shift plus R, and it saves the stream to your Videos folder until you press it again. It works, but it only records what you are watching right now, and your computer has to stay on with VLC open. Catch-up television is the better answer for most people. Where CatchON offers catch-up on a channel, you can open the guide in IPTV Smarters, pick a programme from earlier in the day and play it, no recording needed. Not every channel carries catch-up, and the window is usually a day or two rather than a week, so check the guide for the catch icon before assuming a programme is available. If recording really matters to you, a dedicated recording setup on a separate device, or a TV stick with a USB stick attached, does the job better than a laptop that you also use for work.",
@@ -6959,7 +6970,8 @@
    },
    {
     "text": "Troubleshooting: buffering, playlist errors and audio sync",
-    "type": "h2"
+    "type": "h",
+    "level": 2
    },
    {
     "text": "Buffering is the complaint people report most, and it has a short list of causes. First, test your speed at the machine itself, not on your phone, and run the test while the stream is playing. A connection that shows 100 Mbps on a speed test can still drop packets on a congested Wi-Fi channel. Second, plug in the ethernet cable if you can. Third, close the obvious bandwidth hogs: cloud backups, game downloads and video calls all fight a live stream for the same connection. Fourth, restart the player and the router before changing anything else. It sounds too simple, and it fixes the problem more often than any setting. If only one channel buffers while the rest play fine, the problem is that channel's feed, and switching to its backup version or waiting an hour is the fix, not a new player.",
@@ -6971,7 +6983,8 @@
    },
    {
     "text": "When a Firestick or smart TV beats a PC",
-    "type": "h2"
+    "type": "h",
+    "level": 2
    },
    {
     "text": "A PC is a fine way to watch CatchON, but it is not the best way for every room. If the television is the main screen and several people watch together, a Firestick or an Android TV keeps things simple: one remote, one app, no keyboard, no windows to manage, and no laptop fan spinning up during a quiet scene. A smart TV also handles the television side of life better, with a proper remote and an interface designed to be read from three metres away. The PC wins when you are alone, when you travel, when you want a second screen, or when you want to watch while you work. Many households end up with both, and that is the sensible answer. Set CatchON up on the living room TV for the family, and keep IPTV Smarters on the laptop for yourself. The [CatchON TV on Android TV](/blog/catchon-tv-on-android-tv) article covers the TV side in the same detail, so you can get both screens working from the same subscription.",
@@ -6979,7 +6992,8 @@
    },
    {
     "text": "Plans and prices",
-    "type": "h2"
+    "type": "h",
+    "level": 2
    },
    {
     "text": "CatchON keeps the same prices across every device, so nothing changes when you move from a TV to a PC. Premium costs $19.99 for one month, $49.99 for three months, $79.99 for six months and $99.99 for twelve months. Multi-device Premium plans cost $159.99 for two devices, $224.99 for three devices and $269.99 for four devices over twelve months. Basic costs $14.99 for one month, $24.99 for three months, $39.99 for six months and $59.99 for twelve months, with multi-device Basic at $109.99 for two devices, $159.99 for three devices and $199.99 for four devices. A two-device plan is the natural fit if you watch on a laptop and a TV, because the laptop counts as one device and the TV as the other. The 24-hour free trial is the sensible first step if you have not tried the service: one WhatsApp message to +212 604 034 330 saying 'hello catchon-tv-iptv.com, I want to start my 24-hour free trial.' gets you a login to test on your PC before you pay anything.",
@@ -6987,7 +7001,8 @@
    },
    {
     "text": "Is a Windows PC a good way to watch CatchON?",
-    "type": "h2"
+    "type": "h",
+    "level": 2
    },
    {
     "text": "Yes, with one honest caveat. There is no official CatchON app for Windows, and that will disappoint anyone who expects a download-and-done experience like a phone app. Once you accept that, the reality is good. IPTV Smarters Pro gives you a proper TV interface with a guide, favourites and catch-up. VLC gives you a fast, dependable player with the best keyboard controls. The web player gives you instant viewing on any machine, including one you do not own. A laptop with a wired connection and a decent screen plays 4K cleanly, and a second monitor turns a match into background viewing while you get on with your day. Set it up once, star your channels, and the PC becomes one of the easiest screens in the house to watch on. And if the living room TV is free after all, the same login works there too.",
@@ -7036,7 +7051,8 @@
    },
    {
     "text": "The honest answer first: no Cast button, no native app",
-    "type": "h2"
+    "type": "h",
+    "level": 2
    },
    {
     "text": "Let us get the awkward part out of the way. There is no Cast button inside a CatchON app, and there is no official CatchON app for Chromecast. That is not a bug, and it is not something a settings change will fix. A plain Chromecast dongle, the little round disc Google sold for years, cannot install apps at all. It has no app store, no home screen, and no remote control. It waits for another device, a phone or a laptop, to send it something to play. An IPTV service hands you a playlist and login details rather than a finished app with a cast icon, so the two sides never meet in the middle. People waste hours on this. They reinstall the player app on their phone, they reset the Chromecast, they buy a new HDMI cable, and nothing changes, because the missing button was never meant to exist. The good news is that the workarounds are solid. Three of them use the Chromecast you may already own, and the fourth, Chromecast with Google TV, turns the dongle into a full smart TV stick that runs a player app directly. Pick the route that matches the hardware in your hand and you will be watching within half an hour.",
@@ -7044,7 +7060,8 @@
    },
    {
     "text": "CatchON TV Chromecast with Google TV",
-    "type": "h2"
+    "type": "h",
+    "level": 2
    },
    {
     "text": "This is the route to pick if you are buying new hardware, and the one I would point a friend toward first. Chromecast with Google TV looks like a Chromecast, plugs in like a Chromecast, and costs about the same as one, but it runs Google TV, which is Android TV with a friendlier home screen. That changes everything. It has a Play Store, it installs apps, and it comes with a small voice remote, so the television stops depending on your phone entirely. You install a player app such as TiviMate or IPTV Smarters Pro from the Play Store on the device itself, type in the M3U link or the Xtream Codes username, password and portal address that CatchON sends after signup, and the channels, the programme guide and the catch-up rows appear on the television. From then on it behaves like any other television app. You switch channels with the remote, you browse the guide with the arrow keys, and you can set favourites. The phone stays in your pocket. Picture quality is the best of the four routes too, because the stream goes straight from your router to the dongle instead of taking a detour through a phone or a laptop. If your television is 4K, buy the 4K model of Chromecast with Google TV rather than the HD one. The price gap is small and the 4K model also has a faster chip, which shows up as quicker menus and less lag when you scroll a long channel list.",
@@ -7052,7 +7069,8 @@
    },
    {
     "text": "Step by step: the Google TV route",
-    "type": "h3"
+    "type": "h",
+    "level": 3
    },
    {
     "text": "Start by plugging the Chromecast with Google TV into a spare HDMI port and connecting its power cable to the wall socket, not to the USB port on the back of the television, which often delivers too little power and causes random restarts. Pair the remote when the screen asks, connect the dongle to your home Wi-Fi, and sign in with a Google account. Then open the Play Store from the home screen, search for TiviMate or IPTV Smarters Pro, and install one of them. Open the player, choose to add a playlist, and pick Xtream Codes login if CatchON sent you a username, password and portal URL, or M3U playlist if you were sent a link. Type the details carefully, one wrong character in a long playlist link will fail, and wait while the player loads the channels and the programme guide. That first load can take a few minutes on a big channel list, so give it time. When the guide fills in, open a channel and check the picture. If it plays cleanly, add your favourite channels to a favourites group so you are not scrolling through thousands of entries every evening. The whole job takes about fifteen to twenty minutes, and you only do it once.",
@@ -7060,7 +7078,8 @@
    },
    {
     "text": "Which Chromecast do you actually have?",
-    "type": "h2"
+    "type": "h",
+    "level": 2
    },
    {
     "text": "Google has sold several devices under the Chromecast name and they are not interchangeable for this job. The two that matter now are Chromecast with Google TV HD and Chromecast with Google TV 4K. Both run apps, both take a remote, and either one will run a player app with your CatchON login. The older models, the first, second and third generation dongles and the Chromecast Ultra, are receivers only. They cannot install a player app, so the Google TV route is closed to them and you are left with casting from a laptop or mirroring from a phone. You can tell them apart by looking at the device. If it came with a remote in the box, it is a Google TV model. If it is a bare disc or puck with no remote, it is an older receiver. The Ultra is the odd one out: it supports 4K, but it still cannot run apps, so it takes the casting routes, not the direct route. If you are unsure which one you own, open the Google Home app on your phone, tap the device, and check its model name in the settings. Knowing the model before you start saves you from following setup steps for a device that cannot run them.",
@@ -7068,7 +7087,8 @@
    },
    {
     "text": "What you need before you start",
-    "type": "h2"
+    "type": "h",
+    "level": 2
    },
    {
     "items": [
@@ -7087,7 +7107,8 @@
    },
    {
     "text": "Casting a Chrome tab from your laptop",
-    "type": "h2"
+    "type": "h",
+    "level": 2
    },
    {
     "text": "If you own an older Chromecast with no apps, casting a browser tab from a laptop is the most reliable way to get CatchON on the big screen. Open Chrome on the laptop, sign in to the CatchON web player, and start the channel you want. Click the three-dot menu in the top right of Chrome, choose Cast, and pick your Chromecast from the list. Choose the option to cast the tab rather than the whole desktop, and the tab appears on the television. Your laptop is doing the playing and the Chromecast is showing a copy of it, which has two consequences worth knowing. First, the picture usually tops out at 1080p, because tab casting is a screen share, not a direct stream, so a 4K channel will not look 4K on the television. Second, the laptop has to stay awake with Chrome open for as long as you watch. Close the lid and the picture dies. The sound comes through the television, and you control volume and channel changes from the laptop, not from a remote. It is not elegant, but it works on any Chromecast ever made, it needs no new hardware, and it is the fastest route if friends are already on the sofa and the match starts in five minutes. A laptop plugged into its charger, with its screen set not to sleep, will carry an evening of football without complaint. For a longer-term setup, the Google TV route is the better spend, and a full rundown of television options sits in the guide to [CatchON TV on smart TV](/blog/catchon-tv-on-smart-tv).",
@@ -7095,7 +7116,8 @@
    },
    {
     "text": "Casting from an Android phone",
-    "type": "h2"
+    "type": "h",
+    "level": 2
    },
    {
     "text": "Android phones can mirror their whole screen to a Chromecast through the Google Home app, and that gives you a third route. Open Google Home, tap the Chromecast device, tap Cast my screen, and everything on the phone appears on the television. Open your player app, start a channel, and it shows on the big screen. The catch is in the name: it mirrors the screen, so every notification, every incoming message preview, and every accidental swipe shows up in front of whoever is watching. The picture also depends entirely on the phone. If the phone locks, if a call comes in, if the battery saver kicks in, the stream stutters or stops. Battery drain is real too, since the phone is decoding video and sending it over Wi-Fi at the same time, so keep it on a charger. And the phone has to stay on the same Wi-Fi network as the Chromecast for the whole session. Screen mirroring is a decent fallback for a quick look at a channel, and it is the only option on an iPhone-free household with an old Chromecast and no laptop nearby, but it is the weakest of the working routes for a full evening. The direct app route on Google TV, or the same player on [CatchON TV on Android TV](/blog/catchon-tv-on-android-tv), gives a steadier picture and leaves your phone free.",
@@ -7103,7 +7125,8 @@
    },
    {
     "text": "Firestick: the simpler alternative",
-    "type": "h2"
+    "type": "h",
+    "level": 2
    },
    {
     "text": "It is worth saying plainly that a Firestick is often the easier buy than a new Chromecast if you are starting from nothing. The Firestick plugs into the same HDMI port, runs apps directly, and ships with a remote, which is exactly the setup the Google TV route gives you. TiviMate and IPTV Smarters Pro both install on it, and your CatchON login works the same way. The Firestick also tends to be on sale more often, and its app store is a little more forgiving about sideloading a player that is missing from the official store. None of that makes Chromecast with Google TV a bad choice. If your household already runs on Google, if you use Google Photos or YouTube TV, the Google TV home screen will feel familiar, and its voice search is genuinely good. But if the shop has a Firestick on offer and no Google TV model on the shelf, take the Firestick and do not look back. The service is the same, the channels are the same, and the remote in your hand matters more than the logo on the stick. What you should not do is buy another plain receiver dongle, old or new, hoping the next one will run apps. It will not.",
@@ -7111,17 +7134,18 @@
    },
    {
     "text": "The four routes, compared side by side",
-    "type": "h2"
+    "type": "h",
+    "level": 2
    },
    {
-    "headers": [
-     "Route",
-     "Setup effort",
-     "Best picture",
-     "Programme guide and remote",
-     "Extra cost"
-    ],
     "rows": [
+     [
+      "Route",
+      "Setup effort",
+      "Best picture",
+      "Programme guide and remote",
+      "Extra cost"
+     ],
      [
       "Chromecast with Google TV + player app",
       "About 20 minutes, once",
@@ -7155,7 +7179,8 @@
    },
    {
     "text": "Picture quality and sound: what to expect",
-    "type": "h2"
+    "type": "h",
+    "level": 2
    },
    {
     "text": "Picture quality on a Chromecast setup follows the weakest link in the chain, and it is usually the network or the casting method, not the service. On Chromecast with Google TV, a 4K channel on the 4K model with a 25 Mbps connection looks sharp, with clean edges on fast sport and no smearing on camera pans. Drop to the HD model or a 10 Mbps connection and the same channel still looks fine, just softer. Tab casting and phone mirroring cap the picture at 1080p no matter what the channel offers, and fast movement can show compression blocks, because the picture is being re-encoded on the way to the television. Sound follows the same pattern. The direct app route passes stereo and surround sound to the television or soundbar as the channel provides it. Tab casting sends the laptop audio, which is usually stereo, and phone mirroring sends the phone audio, which is also usually stereo. If your soundbar stays silent on the direct route, check the player app audio settings first, then the Chromecast audio settings, and make sure the HDMI port supports the format you are asking for. If the picture keeps breaking up on any route, the fix is almost always network, not settings, and the steps in the [CatchON TV buffering fix](/blog/catchon-tv-buffering-fix) guide cover the checks in order, from router position to the wired adapter.",
@@ -7163,7 +7188,8 @@
    },
    {
     "text": "Chromecast not found? Start here",
-    "type": "h2"
+    "type": "h",
+    "level": 2
    },
    {
     "text": "The most common complaint in this whole setup is a Chromecast that does not appear in the cast list, and it has a short list of usual causes. Work through them in order and you will find it. First, check that the phone or laptop and the Chromecast are on the same Wi-Fi network, with the same name, and that neither one is on a guest network or a VPN. A VPN on the phone hides it from the local network, and a guest network often blocks devices from seeing each other. Second, restart the Chromecast by unplugging it for ten seconds, and restart the router if the Chromecast has been missing for a while. Third, look for a setting in the router called AP isolation, client isolation, or device isolation, and switch it off. It is designed for cafes and offices, and it stops a phone from finding a Chromecast in a home. Fourth, if your router splits 2.4 GHz and 5 GHz into separate names, move both devices onto the same band for the test. One of these four fixes the problem in most homes, and the router restart alone fixes a surprising share of them.",
@@ -7171,7 +7197,8 @@
    },
    {
     "text": "The picture keeps stopping or buffering",
-    "type": "h3"
+    "type": "h",
+    "level": 3
    },
    {
     "text": "Buffering on a Chromecast is nearly always a network problem, and the quickest test is to move the phone or laptop next to the router and see if the picture steadies. If it does, the signal at the television is the problem. Move the router closer if you can, switch the Chromecast to the 5 GHz band if it sits near the router, or to 2.4 GHz if it sits far away, and keep the Chromecast away from the back of a metal television stand. Lowering the stream quality in the player app for one evening will also tell you whether the connection is the limit: if a lower quality plays without stopping, the network cannot carry the higher one at that spot. A wired Ethernet adapter is the permanent fix for a television far from the router, and it costs less than most people expect. The full set of checks, including router settings and peak-hour congestion, is covered in the buffering guide linked above.",
@@ -7179,7 +7206,8 @@
    },
    {
     "text": "Black screen, or sound with no picture",
-    "type": "h3"
+    "type": "h",
+    "level": 3
    },
    {
     "text": "A black screen with sound, or a picture that never appears after casting starts, usually points at the HDMI connection or the video format rather than the stream. Unplug the Chromecast and plug it into a different HDMI port, then restart the television. If the picture returns, the first port or its settings were the problem. On the Google TV route, open the display settings and drop the resolution one step, from 4K to 1080p, and see if the picture appears. Some older televisions report 4K support they cannot deliver, and the handshake fails silently. Also check that the Chromecast power cable is in a wall socket. Power from a television USB port can dip during a demanding stream, and the symptom is a picture that drops at random moments. If the black screen only happens on one channel, try another channel before changing anything. One faulty channel does not mean the setup is broken.",
@@ -7187,7 +7215,8 @@
    },
    {
     "text": "Audio is out of sync",
-    "type": "h3"
+    "type": "h",
+    "level": 3
    },
    {
     "text": "Lip sync drift, where the sound arrives a fraction of a second before or after the picture, is annoying and usually easy to fix. Restart the stream first, then restart the Chromecast, because the drift often builds up over a long session and a restart clears it. If it stays, open the player app settings and look for an audio delay or audio offset option, and nudge it in small steps until the voices match the mouths. A soundbar connected through HDMI ARC or optical can add its own delay, so try the television speakers for one minute to see if the problem follows the soundbar or stays with the stream. Bluetooth headphones or speakers add delay of their own, and there is no fix for that beyond using a wired connection or the television speakers. If only one channel is out of sync and the rest are fine, the channel feed itself is the cause, and switching channels is the only answer.",
@@ -7195,7 +7224,8 @@
    },
    {
     "text": "The stream dies when the phone locks",
-    "type": "h3"
+    "type": "h",
+    "level": 3
    },
    {
     "text": "This one only affects the casting and mirroring routes, and it catches people every week. When you mirror from a phone, the phone is the player, so anything that interrupts the phone interrupts the stream: the screen locking, a phone call, the battery saver switching on, or the phone drifting onto mobile data because the Wi-Fi dropped for a second. The fix is to keep the phone awake, plugged in, and on the same Wi-Fi for the whole session, and to turn off battery optimisation for the Google Home app and the player app so the system does not put them to sleep. A better fix is to stop depending on the phone at all. That is the real argument for the Google TV route or a Firestick: once the player runs on the television device, the phone can lock, ring, or run out of battery, and the match carries on without noticing.",
@@ -7203,7 +7233,8 @@
    },
    {
     "text": "What CatchON TV costs on Chromecast",
-    "type": "h2"
+    "type": "h",
+    "level": 2
    },
    {
     "text": "The price is the same no matter which route you take, because you are paying for the service, not the device. Premium costs $19.99 for one month, $49.99 for three months, $79.99 for six months, and $99.99 for twelve months. A twelve-month Premium plan for two devices is $159.99, for three devices $224.99, and for four devices $269.99. Basic costs $14.99 for one month, $24.99 for three months, $39.99 for six months, and $59.99 for twelve months, with twelve-month multi-device prices of $109.99 for two devices, $159.99 for three, and $199.99 for four. One device in these plans means one stream at a time, so a household that wants the living-room Chromecast and a bedroom television playing different channels at once needs a plan that covers both. The price difference between Premium and Basic is the channel count and the picture quality on offer, so if the television is 4K and the household watches a lot of sport, Premium is the one that makes the Chromecast with Google TV 4K worth buying. There is no extra charge from CatchON for using a Chromecast, and no separate casting fee hiding anywhere in the signup.",
@@ -7211,7 +7242,8 @@
    },
    {
     "text": "Try it on your Chromecast free for 24 hours",
-    "type": "h2"
+    "type": "h",
+    "level": 2
    },
    {
     "text": "The honest way to settle this is to try it on your own television before paying anything. CatchON offers a 24-hour free trial, and that is enough time to install the player on a Google TV device, load the login, watch a match in full, and see whether the picture holds up on your Wi-Fi. If the trial stutters, you learn something useful about your network before spending money, and the buffering checks above will tell you whether a band change or a wired adapter sorts it. To start the trial, send a WhatsApp message to +212 604 034 330 saying hello catchon-tv-iptv.com, I want to start my 24-hour free trial. You will get the login details back, and the setup steps above take it from there. Set the player up once, watch something you actually care about, and judge the service on that evening, not on a list of features.",
@@ -7260,7 +7292,8 @@
    },
    {
     "text": "What catchon tv on iphone really means: no native app",
-    "type": "h2"
+    "type": "h",
+    "level": 2
    },
    {
     "text": "There is no official CatchON app for iOS, and there is no CatchON listing to find in the App Store. That is normal for services built around playlists rather than a closed app of their own. The subscription gives you access; the player gives you the interface. Two people with the same CatchON login can use two different players and see two different home screens, because the layout, favourites, guide view and remote-style controls all belong to the player, not to CatchON. This split has a real upside. If a player annoys you, or an update breaks something you relied on, you can install a different one and sign in again with the same details. Nothing about your subscription changes. The downside is that the first setup takes ten careful minutes instead of two taps, and the quality of the experience depends on choosing a decent player. It also means anyone promising a downloadable CatchON iOS app with its own login screen is describing something else. Stick to well-known player apps, enter the details CatchON sent you, and ignore lookalike apps that ask for payment before they show a single channel.",
@@ -7268,7 +7301,8 @@
    },
    {
     "text": "What you need before you start",
-    "type": "h2"
+    "type": "h",
+    "level": 2
    },
    {
     "items": [
@@ -7287,7 +7321,8 @@
    },
    {
     "text": "Choosing a player app from the App Store",
-    "type": "h2"
+    "type": "h",
+    "level": 2
    },
    {
     "text": "Two names come up again and again for iPhone owners. IPTV Smarters Player, also listed in some regions as Smarters Player Lite, is the one most people try first. It accepts both Xtream Codes logins and M3U links, sorts channels into categories, and shows a programme guide where the service provides one. GSE Smart IPTV is the older, more technical option. Its menus feel dated, but it handles playlists flexibly and gives patient users a lot of control over how channels are organised. Availability varies by country, and App Store listings change without much warning, so search the exact name, check the developer, and read recent reviews before installing. A player that vanished from your regional store is not a sign your subscription stopped working. It just means you need the other player, or another established one your fellow subscribers use. Avoid apps with copied names, a handful of reviews, or a paywall before you can even add a playlist. A legitimate player lets you enter your own details and watch; it does not sell you channels of its own.",
@@ -7295,7 +7330,8 @@
    },
    {
     "text": "Free versions, paid extras and what is worth paying for",
-    "type": "h3"
+    "type": "h",
+    "level": 3
    },
    {
     "text": "Most iOS players are free to download and free to use for basic watching. The paid tiers usually remove adverts, add themes, or open extras such as recording features where the service and the app both support them. For a first evening, the free version is enough. Sign in, find the channels you actually watch, check the guide loads, and see how the app feels in your hand. If adverts interrupt channel changes or the layout drives you mad, then a small upgrade or a different player is worth considering. Paying inside a player never extends your CatchON subscription, and paying CatchON never removes adverts from a player. They are separate purchases from separate companies, and keeping that straight saves a lot of confusion when renewal time comes. The same goes for support. A frozen menu or a missing favourites button is a player question. A login that the server rejects, or channels missing from the playlist itself, is a CatchON question. Knowing which side owns the problem gets you help faster.",
@@ -7303,7 +7339,8 @@
    },
    {
     "text": "Adding your CatchON login with Xtream Codes",
-    "type": "h2"
+    "type": "h",
+    "level": 2
    },
    {
     "text": "Xtream Codes is the tidier of the two login methods, and the one to try first if CatchON sent you a username, password and server address. Open the player and look for an option worded along the lines of Login with Xtream Codes API, Add User, or Add Playlist. The exact wording differs between apps and versions, but the fields are always the same three: username, password and server URL, sometimes labelled portal or host. Paste each one exactly as sent. Watch for stray spaces at the start or end, which copy and paste loves to add, and make sure the server address keeps its http or https beginning and any port number at the end. Give the profile a name you will recognise, such as CatchON or Home, then tap Add User or Login. The player contacts the server, checks the details, and downloads your channel categories. If it sits on a loading screen, give it a full minute on Wi-Fi before backing out. Once the categories appear, open a familiar channel and let it play for a few minutes. A channel that starts, holds its picture and keeps audio in step tells you the login, the playlist and the connection are all doing their jobs.",
@@ -7311,7 +7348,8 @@
    },
    {
     "text": "Adding your playlist with an M3U link",
-    "type": "h2"
+    "type": "h",
+    "level": 2
    },
    {
     "text": "An M3U link is a single long web address that points to your playlist. In the player, choose the option for adding a playlist by URL or M3U link, give it a name, and paste the whole address in one go. Typing it by hand is asking for trouble, because one swapped letter breaks the link and the error message rarely says which character is wrong. Some players ask for a separate guide address, often called an EPG URL. If CatchON sent one, paste it into that field. If not, leave it empty rather than inventing an address from a forum post. After saving, the player downloads the playlist and builds the channel list. M3U setups can feel a touch slower to refresh than Xtream Codes, because the player re-reads the file instead of asking the server for tidy categories. For watching, though, the picture is the same. Pick whichever method CatchON sent you, and if both were sent, Xtream Codes usually gives the cleaner guide and category layout. Keep the original message somewhere safe either way. You will need those details again if you change phones, reinstall the player, or add a television later.",
@@ -7319,7 +7357,8 @@
    },
    {
     "text": "Finding channels and making the guide yours",
-    "type": "h2"
+    "type": "h",
+    "level": 2
    },
    {
     "text": "The first channel list can look overwhelming, with hundreds of entries sorted into categories for countries, sports, films and general entertainment. Spend five minutes narrowing it down and the app becomes pleasant instead of noisy. Most players let you mark favourites with a star or a long press, and a favourites list with your ten regular channels beats scrolling the full list every evening. Search is your friend for one-off events. Type part of a channel name rather than the whole thing, because naming varies and a short search catches more matches. The programme guide, where available, shows what is on now and next, and tapping a future programme sometimes offers a reminder. Guide data comes from the service, so gaps or wrong times on a single channel are usually a data issue rather than a phone fault. Picture settings matter too. If a channel offers several quality levels, the player may pick the highest by default. On a phone screen, a solid HD stream looks sharp and is far kinder to data and battery than chasing the maximum setting. Save the biggest streams for the television.",
@@ -7327,7 +7366,8 @@
    },
    {
     "text": "Watching at home on Wi-Fi",
-    "type": "h2"
+    "type": "h",
+    "level": 2
    },
    {
     "text": "At home, your router decides most of the experience. A phone on a strong 5 GHz signal in the same room as the router will hold a steady picture that a phone two floors away on a crowded 2.4 GHz band cannot match. If your router offers both bands under separate names, join the 5 GHz one for watching, and check the connection under Settings, then Wi-Fi, where the tick shows which network you are on. Walls, metal doors and a router hidden inside a cabinet all weaken the signal, so a channel that buffers in the bedroom but plays perfectly in the lounge is telling you about coverage, not about your subscription. Restarting the router sounds like a cliche because it works. Unplug it for thirty seconds, plug it back in, and give it a few minutes to settle. While you are there, notice what else the household is doing. A games console downloading a huge update, or someone backing up photos, can squeeze the same connection. None of this needs new hardware in most homes. It needs the phone reasonably close to a decent signal and a stream quality the connection can actually sustain.",
@@ -7335,7 +7375,8 @@
    },
    {
     "text": "Watching on mobile data without burning your allowance",
-    "type": "h2"
+    "type": "h",
+    "level": 2
    },
    {
     "text": "Out of the house, live television is hungry. A high-quality stream can use a large chunk of a monthly allowance in a single football match, so treat mobile viewing as something to manage rather than ignore. Start by checking what the player is using. Open Settings, then Cellular, or Mobile Data depending on your region, and scroll to the player app to see its usage for the current period. You can reset those statistics at the start of your billing cycle, at the bottom of the same screen, which makes the numbers mean something. Lower the stream quality inside the player when you are away from Wi-Fi. On a phone-sized screen, a mid-level setting still looks good and stretches an allowance a long way. iOS also offers Low Data Mode, under Settings, then Cellular, then Cellular Data Options, then Data Mode, which tells apps to be more frugal in the background. Signal strength matters as much as the plan. A weak 4G signal in a train carriage will buffer no matter what you pay for, and the player may keep retrying and using data while the picture stutters. Downloading is not an option for live channels, so save long sessions for Wi-Fi and use mobile data for checking a score or catching the last twenty minutes.",
@@ -7343,7 +7384,8 @@
    },
    {
     "text": "Battery, heat and a long match",
-    "type": "h2"
+    "type": "h",
+    "level": 2
    },
    {
     "text": "Streaming video works a phone hard. The screen stays bright, the radio stays busy, and the processor decodes every frame, so a long match can take a noticeable bite out of the battery and leave the back of the phone warm. Warm is normal. Hot enough to be uncomfortable, or a warning that charging has paused, means the phone needs a break and some air. A few habits help. Lower the brightness a notch, because the display is usually the biggest drain. Take the case off if the phone gets hot, and keep it out of direct sun on a windowsill or car dashboard. If you watch plugged in, use a decent cable and charger rather than a frayed spare from a drawer. Under Settings, then Battery, iOS shows which apps used the most power, which settles arguments about whether the player or something else drained the phone. Background App Refresh, under Settings, then General, can be switched off for the player, since it does not need to wake up when you are not watching. None of this turns an iPhone into a television, but it does get you through extra time and penalties without hunting for a socket.",
@@ -7351,7 +7393,8 @@
    },
    {
     "text": "AirPlay from iPhone to Apple TV or an AirPlay 2 television",
-    "type": "h2"
+    "type": "h",
+    "level": 2
    },
    {
     "text": "The phone is a fine screen for one person and a poor one for a roomful of people, which is where AirPlay earns its keep. If you have an Apple TV, or a television with AirPlay 2 built in, the iPhone can send the picture over your home Wi-Fi. Start the channel in the player first and let it settle. Then open Control Centre by swiping down from the top right corner, tap the AirPlay icon, the triangle with circles above it, and choose your Apple TV or television from the list. Some players also show an AirPlay button inside their own playback controls. Give it a few seconds to connect, and the television takes over the picture while the phone becomes the remote. The phone and the television must be on the same Wi-Fi network, and guest networks often block devices from seeing each other, so join the main network if the television does not appear. For a setup that does not tie up your phone at all, installing a player directly on the box is better, and our [CatchON TV on Apple TV](/blog/catchon-tv-on-apple-tv) page walks through that route. AirPlay is the quick option for tonight. A player on the television is the comfortable option for every night.",
@@ -7359,7 +7402,8 @@
    },
    {
     "text": "AirPlay video versus screen mirroring",
-    "type": "h3"
+    "type": "h",
+    "level": 3
    },
    {
     "text": "Control Centre offers two different things that people often confuse. AirPlay video sends the stream itself to the television, which plays it full screen while your phone stays free for messages. Screen Mirroring copies everything on the phone display, including notifications, the player's menus, and the black bars that appear because a phone screen and a television have different shapes. Mirroring is a useful fallback when a player offers no AirPlay button, and it shows exactly what you see, which helps when someone is guiding you through a menu. For actually watching a match, it is the weaker choice. The picture is scaled, the phone must stay awake and nearby, and an incoming call or a banner across the top ends up on the big screen in front of everyone. If mirroring is your only route, turn on a Focus mode first so notifications stay quiet, rotate the phone sideways, and plug it in, because mirroring and streaming together drain the battery at a fair pace. Then, when you have a spare half hour, set up the television properly and retire the workaround.",
@@ -7367,7 +7411,8 @@
    },
    {
     "text": "Using an iPad instead",
-    "type": "h2"
+    "type": "h",
+    "level": 2
    },
    {
     "text": "Everything above works on an iPad in exactly the same way, because the player apps and the login details are identical. The bigger screen changes the feel of it. Channel lists are easier to browse, the guide shows more hours at once, and a tablet propped on a kitchen counter makes a convincing small television while you cook. Some players offer an iPad layout that uses the extra width properly, while others stretch the phone layout, so check the App Store screenshots if the tablet is your main screen. Split View can put the player beside a browser or a messaging app, though live video may pause or shrink depending on the player, so test it before relying on it during a match. A cellular iPad follows the same data rules as the phone, and the same settings apply under Settings, then Cellular Data. Battery life is generally kinder thanks to the larger battery, but brightness still rules the drain. If the household has both devices, sign in on each with the same details and remember that simultaneous watching on several screens depends on the device count in your plan, which the pricing section below spells out.",
@@ -7375,16 +7420,17 @@
    },
    {
     "text": "The routes compared",
-    "type": "h2"
+    "type": "h",
+    "level": 2
    },
    {
-    "headers": [
-     "Route",
-     "What you watch on",
-     "Phone tied up",
-     "Best for"
-    ],
     "rows": [
+     [
+      "Route",
+      "What you watch on",
+      "Phone tied up",
+      "Best for"
+     ],
      [
       "Player app on the iPhone",
       "Phone screen",
@@ -7418,7 +7464,8 @@
    },
    {
     "text": "Prices, device counts and the free trial",
-    "type": "h2"
+    "type": "h",
+    "level": 2
    },
    {
     "text": "CatchON pricing follows the same structure across devices, so the phone costs no extra beyond the plan you choose. On Premium, one month is $19.99, three months $49.99, six months $79.99, and a full year $99.99. Premium for 12 months on 2 devices costs $159.99, on 3 devices $224.99, and on 4 devices $269.99. Basic costs $14.99 for 1 month, $24.99 for 3 months, $39.99 for 6 months and $59.99 for 12 months. Basic for 12 months on 2 devices costs $109.99, on 3 devices $159.99, and on 4 devices $199.99. The device count is the part phone owners should think about. One device suits a single screen watched at a time. If the iPhone, the living-room television and a tablet might all be playing at once, a multi-device plan avoids the argument about who gets kicked off. Before paying anything, use the trial. Message on WhatsApp at +212 604 034 330 and say: hello catchon-tv-iptv.com, I want to start my 24-hour free trial. Then install the player, sign in with the trial details, and test the channels you care about on your own Wi-Fi and your own phone. Our [CatchON TV free trial](/blog/catchon-tv-free-trial) page explains what to check during those hours so the test actually tells you something.",
@@ -7426,7 +7473,8 @@
    },
    {
     "text": "Troubleshooting the problems people actually hit",
-    "type": "h2"
+    "type": "h",
+    "level": 2
    },
    {
     "text": "Most iPhone problems fall into a small set, and each has a boring fix. Start with the dull checks before reinstalling anything. Confirm the phone is online by loading a web page. Confirm the login details match the message CatchON sent, character for character. Then work through the specific symptoms below, changing one thing at a time so you know what fixed it. Reinstalling the player is a last resort, not a first step, because it wipes your favourites and forces a fresh setup while rarely changing the underlying cause.",
@@ -7434,7 +7482,8 @@
    },
    {
     "text": "Login errors and rejected passwords",
-    "type": "h3"
+    "type": "h",
+    "level": 3
    },
    {
     "text": "A login error usually means the server received something different from what it expected. Copy and paste each field again rather than retyping, and look for trailing spaces, a missing port number on the server address, or a password where a capital letter became lowercase. Check whether the subscription or trial has expired, because an expired login fails in exactly the same way as a wrong one. Turn off any VPN and try again on home Wi-Fi. If the same details work in a second player app, the first player has a corrupted profile, so delete that profile inside the app and add it fresh. If the details fail everywhere, send CatchON a WhatsApp message at +212 604 034 330 with a screenshot of the error and the exact username you entered. That saves a round of guessing on both sides.",
@@ -7442,7 +7491,8 @@
    },
    {
     "text": "Playlist not loading or an empty channel list",
-    "type": "h3"
+    "type": "h",
+    "level": 3
    },
    {
     "text": "An empty list after a successful login points at the download rather than the account. The playlist and guide are sizeable, and a weak connection can stall halfway while the app reports success. Stay on Wi-Fi, keep the app in the foreground, and look for a refresh option in the player's settings, often labelled Update Playlist or Refresh EPG. Force-closing the app and reopening it also helps. Swipe up from the bottom of the screen, pause to show the app cards, swipe the player away, then launch it again. Check storage under Settings, then General, then iPhone Storage, because a phone with almost no free space can fail to save guide data and behave strangely. If categories load but individual channels refuse to start, try a few different channels before concluding anything. One dead channel is a channel problem. Every channel failing is a connection or account problem, and that distinction tells you where to look next.",
@@ -7450,7 +7500,8 @@
    },
    {
     "text": "Buffering on mobile data",
-    "type": "h3"
+    "type": "h",
+    "level": 3
    },
    {
     "text": "Buffering away from home is usually the network, not the service. Move to a spot with a stronger signal, because one extra bar makes a real difference to a live stream. Lower the quality inside the player and see whether the picture holds. A stream that plays smoothly at a mid-level setting and stutters at the highest one is telling you the connection cannot carry the bigger feed. Check whether you have hit a data cap or a fair-use slowdown on your mobile plan, which can throttle video long before the allowance formally ends. Turn off Low Data Mode while testing, in case it is squeezing the player. Then run the same channel on Wi-Fi at home. If it plays cleanly there, your login and the service are fine, and the fix is signal, quality setting or plan. Chasing server settings for a mobile coverage problem wastes an evening.",
@@ -7458,7 +7509,8 @@
    },
    {
     "text": "AirPlay gives audio only, or a black screen",
-    "type": "h3"
+    "type": "h",
+    "level": 3
    },
    {
     "text": "Audio through the television with no picture is a classic AirPlay hiccup. Stop playback, disconnect AirPlay in Control Centre, start the channel again on the phone, let it play for half a minute, then reconnect. Restarting the Apple TV or television clears a surprising share of these cases, as does restarting the router when several devices are involved. Make sure the phone and television share the same Wi-Fi network and that neither is sitting on a guest network. Update iOS under Settings, then General, then Software Update, and update the television or Apple TV software too, because AirPlay fixes often ride along with those releases. Some players handle AirPlay better than others, so test with a second player before blaming the television. If AirPlay video keeps failing, screen mirroring will at least get the picture up tonight, and a player installed directly on the Apple TV removes the phone from the chain for good.",
@@ -7466,7 +7518,8 @@
    },
    {
     "text": "Calls, notifications and watching in peace",
-    "type": "h2"
+    "type": "h",
+    "level": 2
    },
    {
     "text": "A phone is a phone first, and it will interrupt. An incoming call pauses or covers the picture, and notification banners slide over the top of a match at the worst moment. A Focus mode solves most of it. Under Settings, then Focus, set up Do Not Disturb or a custom mode for watching, allow calls from the people who genuinely need to reach you, and switch it on before kick-off. Focus can also turn itself on automatically when a particular app opens, which is worth setting for your player. Under Settings, then Notifications, you can quiet the chattiest apps individually. Headphones help in shared spaces, and AirPods or any Bluetooth pair connect under Settings, then Bluetooth. Remember the audio follows the output you chose, so if sound vanishes after an AirPlay session, check Control Centre and confirm where the phone thinks it is sending audio. Small settings, but they are the difference between watching on a phone and fighting one.",
@@ -7474,7 +7527,8 @@
    },
    {
     "text": "Which route should you pick?",
-    "type": "h2"
+    "type": "h",
+    "level": 2
    },
    {
     "text": "For most iPhone owners the answer is simple. Install Smarters Player Lite or GSE Smart IPTV, whichever your App Store offers, sign in with the Xtream Codes details CatchON sent, and watch on Wi-Fi at home or carefully on mobile data when you are out. Add AirPlay for the evenings when the match belongs on the television, and consider a player on an Apple TV when the phone-as-remote routine starts to grate. Test the whole thing during the free trial before choosing a plan, and pick a device count that matches how many screens your household really runs at once. The missing native app turns out to matter very little. The login is the subscription, the player is the screen, and your iPhone handles both jobs well once the first ten minutes of setup are behind you.",
@@ -7523,7 +7577,8 @@
    },
    {
     "text": "What catchon tv internet speed means in practice",
-    "type": "h2"
+    "type": "h",
+    "level": 2
    },
    {
     "text": "Speed here means download speed, measured in megabits per second, written as Mbps. That is the direction that matters for television, because the channel is travelling from the server to your screen. Upload speed matters for video calls and sending files, but a modest upload figure will not stop a match from playing. Providers love to advertise the biggest download number on the package, yet that number describes the line coming into the house under good conditions. It says little about what reaches a Firestick tucked behind a large television, three rooms away from the router, with a brick wall and a fish tank in between. That last stretch inside the home is where most viewing problems are born.",
@@ -7535,20 +7590,21 @@
    },
    {
     "text": "Speed by picture quality: practical ranges",
-    "type": "h2"
+    "type": "h",
+    "level": 2
    },
    {
     "text": "Channels arrive at different bitrates, so treat the ranges below as practical planning figures rather than promises. Standard definition is forgiving. High definition needs a bit of room. Full HD asks for more, and 4K is where a marginal connection shows itself first, usually as buffering during fast movement, a picture that drops to a softer version, or a stream that starts well and falls apart after ten minutes. Sport is the hardest test because the whole image changes every second: grass, crowd, shirts, advertising boards. A news studio with a presenter sitting still can look fine on a line that struggles badly with a live match.",
     "type": "p"
    },
    {
-    "headers": [
-     "Picture quality",
-     "Practical speed at the TV",
-     "Comfortable household speed",
-     "Notes"
-    ],
     "rows": [
+     [
+      "Picture quality",
+      "Practical speed at the TV",
+      "Comfortable household speed",
+      "Notes"
+     ],
      [
       "SD (standard definition)",
       "3-5 Mbps",
@@ -7594,7 +7650,8 @@
    },
    {
     "text": "Bitrate is the real appetite, headline speed is the menu",
-    "type": "h2"
+    "type": "h",
+    "level": 2
    },
    {
     "text": "Every channel has a bitrate: the amount of data it uses each second to build the picture. A lean HD channel might sip data, while a rich 4K sports feed drinks it. Two channels both labelled HD can behave quite differently on the same line because one carries more detail, faster motion or a higher frame rate. That is why one channel can run for hours without a hiccup and another, at the same advertised quality, pauses every few minutes. The label on the guide is a rough guide to resolution. The bitrate is what your connection actually has to carry, second after second, without falling behind.",
@@ -7606,7 +7663,8 @@
    },
    {
     "text": "Why averages hide the drops that freeze a match",
-    "type": "h3"
+    "type": "h",
+    "level": 3
    },
    {
     "text": "Imagine a channel needing a steady 18 Mbps. Your connection delivers 30 Mbps, then 8 Mbps, then 28 Mbps, then 9 Mbps as neighbours, walls and other devices fight over the airwaves. The average looks fine on paper. The television still stutters, because during the low moments it spends its small reserve and then has nothing left to show. A wired connection that holds a boring, steady 25 Mbps will usually beat wireless that swings between 10 and 80 Mbps. Boring is good here. When you test, run the test a few times and look at the lowest results, not the best one you can screenshot.",
@@ -7614,7 +7672,8 @@
    },
    {
     "text": "How to test your speed properly, at the television",
-    "type": "h2"
+    "type": "h",
+    "level": 2
    },
    {
     "text": "Test where you watch, on the device you watch with, at the time you normally watch. That sounds obvious, yet most people test on a phone standing next to the router at midday and then wonder why the evening match buffers. Use a speed test app or browser on the TV, Firestick, Android box or computer that runs CatchON. If the television browser is too clumsy, test on a phone held right beside the TV, at the same height, with the TV switched on. The metal back of a large screen can shield a small streaming stick, so testing in the open middle of the room flatters the result.",
@@ -7637,7 +7696,8 @@
    },
    {
     "text": "Peak evening hours change everything",
-    "type": "h2"
+    "type": "h",
+    "level": 2
    },
    {
     "text": "Evenings are when broadband earns its keep. People come home, televisions go on, children start games, phones upload the day's photos and half the street opens a streaming app at roughly the same moment. A line that feels generous at eleven in the morning can feel tight at half past eight. Providers also shape traffic differently at busy times on some packages, and older copper lines can suffer when the whole cabinet is busy. None of this shows up in a lunchtime test. If your viewing is mostly live sport at night, judge your connection by its evening behaviour and ignore the flattering daytime numbers.",
@@ -7649,7 +7709,8 @@
    },
    {
     "text": "Headroom: the spare speed nobody talks about",
-    "type": "h2"
+    "type": "h",
+    "level": 2
    },
    {
     "text": "Headroom is the gap between what a channel needs and what your connection can steadily give. A channel needing 20 Mbps on a line delivering exactly 20 Mbps at the TV has no room for a dip, a phone joining the network, or a neighbour's router waking up on the same channel. It will work until it does not, usually at the worst moment. Aim for the connection at the TV to be at least one and a half times the channel's appetite, and twice is better for 4K sport. That spare capacity is not waste. It is what absorbs the small accidents of a real home network without turning them into frozen pictures.",
@@ -7657,7 +7718,8 @@
    },
    {
     "text": "Multiple screens add up, plain and simple",
-    "type": "h3"
+    "type": "h",
+    "level": 3
    },
    {
     "text": "Streams do not share politely by magic; they add together. One Full HD screen using around 18 Mbps and a second using around 15 Mbps need roughly 33 Mbps at the same moment, before phones and laptops take their share. A 4K screen in the living room and an HD screen in a bedroom can push a 50 Mbps line hard on a busy night. This catches families out because each screen works perfectly on its own. The test that matters is both screens running together during the evening, with the house doing whatever it normally does. If that holds steady for half an hour, your setup is honest.",
@@ -7665,7 +7727,8 @@
    },
    {
     "text": "Wired beats Wi-Fi, and it is not close",
-    "type": "h2"
+    "type": "h",
+    "level": 2
    },
    {
     "text": "An ethernet cable from the router to the television or streaming box removes the most common cause of buffering in one move. No walls, no neighbour interference, no signal fading with distance. Many televisions have an ethernet port, although some older models cap that port at 100 Mbps, which is still plenty for a single 4K stream. Firesticks and similar sticks need a small ethernet adapter, which costs little and pays for itself the first time a big match runs clean. If you can run a cable neatly along a skirting board, do it before buying anything else. It is the least glamorous fix and usually the most effective.",
@@ -7677,7 +7740,8 @@
    },
    {
     "text": "Ethernet adapters and powerline, honestly assessed",
-    "type": "h3"
+    "type": "h",
+    "level": 3
    },
    {
     "text": "A cheap ethernet adapter for a streaming stick is a fair test: if wired playback is clean and wireless playback stutters, you have found your culprit and it was never the broadband package. Powerline kits are more of a lottery. In one house they deliver a rock-steady link to a back bedroom; in the next, an old fuse box or noisy appliance ruins them. Buy from somewhere with easy returns, test on a busy evening, and keep the receipt until a full match has played without drama. The same goes for mesh systems: one well-placed node near the TV beats three nodes scattered without thought.",
@@ -7685,7 +7749,8 @@
    },
    {
     "text": "Router placement is free speed",
-    "type": "h2"
+    "type": "h",
+    "level": 2
    },
    {
     "text": "Routers often end up wherever the line enters the house: a hallway floor, a cupboard under the stairs, behind a sofa, next to a radiator. Radio signals dislike all of that. Raise the router onto a shelf, keep it in the open, and move it away from thick walls, mirrors, fish tanks and large metal objects where you can. The television end matters too. A streaming stick hidden behind a big metal-backed screen, pressed against the wall, lives in a radio shadow. A short HDMI extension lead that lets the stick hang clear of the TV back can improve the signal more than people expect, for the price of a coffee.",
@@ -7697,7 +7762,8 @@
    },
    {
     "text": "2.4 GHz versus 5 GHz: pick the right band",
-    "type": "h2"
+    "type": "h",
+    "level": 2
    },
    {
     "text": "Most routers broadcast two bands. The 2.4 GHz band travels further and passes through walls better, but it is crowded, slower, and shared with everything from baby monitors to microwave ovens. The 5 GHz band is faster and cleaner, yet its signal fades sooner with distance and obstacles. Near the router, 5 GHz is the obvious choice for a television. Far from the router, a strong 2.4 GHz signal can beat a weak 5 GHz one that keeps dropping. If your router merges both bands under one name, the device chooses, and it does not always choose wisely. Splitting the names lets you test each band at the TV and keep the winner.",
@@ -7709,7 +7775,8 @@
    },
    {
     "text": "Mobile data and hotspots: workable, with eyes open",
-    "type": "h2"
+    "type": "h",
+    "level": 2
    },
    {
     "text": "A phone hotspot can run CatchON for an evening, a holiday apartment, or a house waiting for broadband to be installed. Modern mobile networks often deliver plenty of speed in towns, and an HD channel is a modest load. The catches are consistency and data. Mobile speed swings with signal strength, weather, and how many people share the mast, so a hotspot that flies at noon can crawl during a Saturday match. Place the phone near a window, keep it plugged in, and expect the battery to warm up. For a one-off event it is a fine backup. As a permanent living-room connection, it asks a lot of a phone.",
@@ -7721,7 +7788,8 @@
    },
    {
     "text": "Watching on a capped plan without burning it",
-    "type": "h3"
+    "type": "h",
+    "level": 3
    },
    {
     "text": "If data is limited, choose HD versions of channels rather than 4K, keep the television on the home connection whenever one exists, and turn off automatic updates on the streaming device while travelling. Downloading is not an option for live channels, so every minute watched is a minute streamed. A quick look at the phone's data counter before and after one match tells you your real usage better than any estimate. Do that once, multiply by your normal viewing, and you will know whether the plan can carry the habit or whether it is an emergency option only.",
@@ -7729,7 +7797,8 @@
    },
    {
     "text": "When your speed is genuinely low",
-    "type": "h2"
+    "type": "h",
+    "level": 2
    },
    {
     "text": "Start with the cheap moves. Pick the HD or SD version of the channel instead of the 4K one; the same match at a lower bitrate often plays cleanly on a line that chokes on the flagship feed. Pause downloads and cloud backups. Restart the router properly: unplug it, wait thirty seconds, plug it back in, and give it a few minutes to settle. Restart the television or stick as well, because a device that has been asleep for weeks can behave oddly. Then test again at the TV. If the picture still breaks up, work through the steps in [our buffering fix guide](/blog/catchon-tv-buffering-fix) before spending money.",
@@ -7741,7 +7810,8 @@
    },
    {
     "text": "4K channels ask the most of your connection",
-    "type": "h2"
+    "type": "h",
+    "level": 2
    },
    {
     "text": "A 4K picture on a large screen is a genuine pleasure, and it is also the first thing to suffer when the connection tightens. If you plan to live on the 4K channels, build the setup around them: wired if possible, strong 5 GHz signal if not, and enough headroom that the rest of the house can carry on. The range of [CatchON TV 4K channels](/blog/catchon-tv-4k-channels) is worth testing during your free trial on the exact screen and network you will use every week. A trial evening with a live match tells you more than a week of speed tests, because it tests the whole chain at once.",
@@ -7753,7 +7823,8 @@
    },
    {
     "text": "A brief word on throttling and VPNs",
-    "type": "h2"
+    "type": "h",
+    "level": 2
    },
    {
     "text": "Some providers slow certain kinds of traffic at busy times, and a few viewers find that a VPN changes how their connection behaves. Others find a VPN makes things worse, because it adds distance and processing between the server and the screen. There is no universal verdict. If you already use a VPN, test a match with it on and with it off, on the same channel, at the same time of evening, and believe the result rather than the theory. Choose a nearby VPN server if you keep it on. And if wired tests at the router are consistently far below the speed you pay for, raise it with the provider with dates and numbers in hand.",
@@ -7761,7 +7832,8 @@
    },
    {
     "text": "What CatchON TV costs, whatever your line speed",
-    "type": "h2"
+    "type": "h",
+    "level": 2
    },
    {
     "text": "The subscription price does not change with your broadband package, so here are the full figures. Premium pricing runs $19.99 monthly, $49.99 for a quarter, $79.99 for half a year and $99.99 for twelve months. Premium for 12 months on 2 devices is $159.99, on 3 devices $224.99, and on 4 devices $269.99. Basic costs $14.99 for 1 month, $24.99 for 3 months, $39.99 for 6 months and $59.99 for 12 months. Basic for 12 months on 2 devices is $109.99, on 3 devices $159.99, and on 4 devices $199.99. Multi-device plans suit households where two screens really do run at once, which is exactly the situation your speed test should cover.",
@@ -7773,7 +7845,8 @@
    },
    {
     "text": "Test it free on your own connection first",
-    "type": "h2"
+    "type": "h",
+    "level": 2
    },
    {
     "text": "The sensible order is test, then pay. Run the speed checks at the television during the evening, fix the obvious Wi-Fi problems, and then use the 24-hour free trial to watch real channels on your real setup. Message us on WhatsApp at +212 604 034 330 and say: hello catchon-tv-iptv.com, I want to start my 24-hour free trial. Try an HD channel, a Full HD channel and a 4K channel if your screen supports it. Watch while the house does its normal evening things. If the picture holds, your connection is ready. If it struggles, you have learned that for free, and you know whether the fix is a cable, a router move, or a different quality setting.",
@@ -7822,7 +7895,8 @@
    },
    {
     "text": "What catchon tv activation actually means",
-    "type": "h2"
+    "type": "h",
+    "level": 2
    },
    {
     "text": "Activation is the moment your subscription, trial or paid, is tied to the device or login you will watch with. Until that link exists, a player app has nothing to open: no channel list, no films, no guide. After it exists, the same app should load your package and remember it the next time you switch the television on. That is the whole job. There is no separate account to build on a website first, and no card is asked for when you start with the free trial.",
@@ -7834,7 +7908,8 @@
    },
    {
     "text": "Start with the free trial or a paid plan",
-    "type": "h2"
+    "type": "h",
+    "level": 2
    },
    {
     "text": "The sensible first step is the trial. You get 24 hours to watch on your own television, on your own connection, at the hour you normally watch, before any money changes hands. If you already know the service suits your house, you can go straight to a paid plan instead, and the activation steps after that point are much the same. The difference is the clock: a trial is measured in hours, a subscription in months. Our page on the [CatchON TV free trial](/blog/catchon-tv-free-trial) explains what the trial includes and how to get the most from that first day.",
@@ -7846,7 +7921,8 @@
    },
    {
     "text": "Message on WhatsApp with the right opening line",
-    "type": "h2"
+    "type": "h",
+    "level": 2
    },
    {
     "text": "Everything begins on WhatsApp at +212 604 034 330. For the trial, send this exact opening so the request is clear from the first line: hello catchon-tv-iptv.com, I want to start my 24-hour free trial. Then add two short facts in the same message or the next one: the device you will watch on, such as a Google TV, a Samsung or LG smart TV, a Firestick, an Android box, a phone or a computer, and whether you want the trial or a particular paid plan.",
@@ -7858,7 +7934,8 @@
    },
    {
     "text": "Send the device details exactly as they appear",
-    "type": "h2"
+    "type": "h",
+    "level": 2
    },
    {
     "text": "Once support knows your device, you will be told which details are needed for that setup. Send them exactly as they appear on screen, character for character. Capital letters, hyphens and colons are part of the string, not decoration. The classic traps are the letter O against the number 0, the letter I against the number 1, and a lowercase L hiding among digits. If the app lets you copy the text, copy it. If it does not, a clear photo of the screen is the next best thing.",
@@ -7866,7 +7943,8 @@
    },
    {
     "text": "MAC address and device key screens",
-    "type": "h3"
+    "type": "h",
+    "level": 3
    },
    {
     "text": "Many player apps for Google TV and smart TVs display a MAC address and a device key when you first open them, sometimes on the opening screen and sometimes inside a settings or account section. Those two values together point at that one installation of that one app. Read them from the television you actually plan to watch on. A second television in the house will show different values, and sending the wrong pair activates the wrong screen while the one in front of you stays dark.",
@@ -7878,7 +7956,8 @@
    },
    {
     "text": "Username and password style logins",
-    "type": "h3"
+    "type": "h",
+    "level": 3
    },
    {
     "text": "On other devices the flow runs the other way round: you receive login details and type them into the player app. Treat those details like a house key. Type them slowly, check each field before pressing connect, and watch out for a phone keyboard quietly adding a space at the end or capitalising the first letter. Televisions are worse still, because hunting letters with a remote control invites mistakes, so read the finished field back before you submit it.",
@@ -7890,7 +7969,8 @@
    },
    {
     "text": "Check one device before touching the rest",
-    "type": "h2"
+    "type": "h",
+    "level": 2
    },
    {
     "text": "When activation is confirmed, test one device and only one. Open the player app, let the channel list and guide load fully, then play a few channels: a news channel, a sports channel, and something in the quality you actually plan to watch. Give each one a minute. If the list loads and channels play, activation has done its job, and any later problem on a second screen is a setup problem on that screen, not a mystery about your subscription.",
@@ -7902,7 +7982,8 @@
    },
    {
     "text": "Activation on Google TV and smart TVs",
-    "type": "h2"
+    "type": "h",
+    "level": 2
    },
    {
     "text": "Google TV sets and boxes, along with most recent Samsung, LG and Android-based smart TVs, usually run a player app from the television's own app store. Install the app first, open it, and find the screen showing the MAC address and device key before you message on WhatsApp. That order matters. Messaging first and installing later means the details support asked for do not exist yet, and the conversation stalls while you hunt through menus.",
@@ -7914,7 +7995,8 @@
    },
    {
     "text": "Activation on sticks, boxes, phones and computers",
-    "type": "h2"
+    "type": "h",
+    "level": 2
    },
    {
     "text": "Firestick and Android box setups tend to follow the login-details route: install the player app, enter the details you are given, and let the list load. Phones, tablets and computers work in a similar way through their own player apps. In every case the discipline is identical. Correct app, correct details, one device tested properly before the next one joins. The device changes; the habits that make activation painless do not.",
@@ -7926,7 +8008,8 @@
    },
    {
     "text": "The mistakes that stop activation cold",
-    "type": "h2"
+    "type": "h",
+    "level": 2
    },
    {
     "text": "Almost every failed activation falls into a small set of causes, and every one of them is fixable. Work down this list before assuming anything deeper is wrong. Check the characters. Check the device. Check the clock on your trial. Check how many screens are already watching. That short sequence solves the great majority of cases people write in about, and it takes less time than reinstalling apps at random.",
@@ -7934,7 +8017,8 @@
    },
    {
     "text": "Typos: the silent favourite",
-    "type": "h3"
+    "type": "h",
+    "level": 3
    },
    {
     "text": "A single wrong character makes correct-looking details useless. The app cannot know you meant a zero instead of the letter O; it simply reports that the login failed or that nothing was found. Re-read the MAC address, device key or login fields against the original, slowly, out loud if that helps. Pay attention to the ends of strings, where a trailing space copied from a message can hide. Then try once more before changing anything else.",
@@ -7942,7 +8026,8 @@
    },
    {
     "text": "Right details, wrong device",
-    "type": "h3"
+    "type": "h",
+    "level": 3
    },
    {
     "text": "Houses with two televisions produce this one constantly. The details are sent from the spare-room TV, activation is applied there, and the living-room screen shows nothing. The fix is simply to identify which screen was activated and either watch there or send the correct details for the screen you meant. Naming your devices in the WhatsApp message, living room and bedroom for example, prevents the mix-up from the start.",
@@ -7950,7 +8035,8 @@
    },
    {
     "text": "Expired trials and too many screens at once",
-    "type": "h3"
+    "type": "h",
+    "level": 3
    },
    {
     "text": "A trial lasts 24 hours, and those hours keep moving while you sleep, work and eat. If you request a trial late at night and first sit down the following evening, the window may already have closed, and the app will behave as if activation never happened. Request the trial when you are actually ready to watch. The other clock-related trap is the device limit: if your plan covers one device and a second screen starts watching, one of the two will be refused or cut off. That is the limit doing its job, not a fault.",
@@ -7958,7 +8044,8 @@
    },
    {
     "text": "What to send support when activation fails",
-    "type": "h2"
+    "type": "h",
+    "level": 2
    },
    {
     "text": "If activation still refuses to work after the checks above, message WhatsApp again with facts rather than frustration. Support can act on specifics. A screenshot or photo of the exact error message is worth more than a paragraph describing it, because error wording separates a wrong-details problem from an expired-trial problem from a connection problem. Send the details below together, in one message where you can, and resist reinstalling or resetting anything until you get a reply, since resets can change the very details being checked.",
@@ -7982,7 +8069,8 @@
    },
    {
     "text": "Renewal is not a fresh activation",
-    "type": "h2"
+    "type": "h",
+    "level": 2
    },
    {
     "text": "When a paid plan runs towards its end, renewing extends the same subscription. Your device, your app and your login details stay as they are; the date simply moves. There is no need to reinstall the player app, re-enter details or send a MAC address again, unless something else has changed in the meantime. People who treat renewal like a brand-new setup sometimes create the very problem they were trying to avoid, by typing fresh details over a working login.",
@@ -7994,7 +8082,8 @@
    },
    {
     "text": "Changing devices after activation",
-    "type": "h2"
+    "type": "h",
+    "level": 2
    },
    {
     "text": "Televisions get replaced, sticks move to other rooms, and a box that lived in a flat ends up in a house. When the device changes, activation has to follow. The new screen will show its own MAC address and device key, or need the login details entered fresh, depending on the setup. Message support with the new device details and a note about which old device it replaces, so the plan's device count stays honest and the old screen stops counting against you.",
@@ -8006,24 +8095,25 @@
    },
    {
     "text": "Plans and prices, so activation lands on the right package",
-    "type": "h2"
+    "type": "h",
+    "level": 2
    },
    {
     "text": "Activation attaches your trial or subscription to a device; the plan decides what that device can watch and how many screens can join. Basic covers the everyday viewer in HD and Full HD. Premium adds the larger channel list, 4K and 8K where available, and the full sports and pay-per-view offering. The 12-month options are where multi-device plans live, with two, three and four device versions for busier households.",
     "type": "p"
    },
    {
-    "headers": [
-     "Plan",
-     "1 month",
-     "3 months",
-     "6 months",
-     "12 months, 1 device",
-     "12 months, 2 devices",
-     "12 months, 3 devices",
-     "12 months, 4 devices"
-    ],
     "rows": [
+     [
+      "Plan",
+      "1 month",
+      "3 months",
+      "6 months",
+      "12 months, 1 device",
+      "12 months, 2 devices",
+      "12 months, 3 devices",
+      "12 months, 4 devices"
+     ],
      [
       "Premium",
       "$19.99",
@@ -8053,7 +8143,8 @@
    },
    {
     "text": "A calm order of operations, start to finish",
-    "type": "h2"
+    "type": "h",
+    "level": 2
    },
    {
     "text": "Put together, the sequence is short. Install the player app on the main device. Open it and note what it shows. Message WhatsApp at +212 604 034 330 with the trial opening line, or your chosen plan, plus the device details requested for your setup. Wait for confirmation, then test that one screen properly: list loaded, guide filled, a few channels playing. Add extra devices one at a time after that. If the installation side itself is unfamiliar, the [CatchON TV installation guide](/blog/catchon-tv-installation-guide) covers getting the app onto each device type.",
@@ -8065,7 +8156,8 @@
    },
    {
     "text": "Before you settle in for the evening",
-    "type": "h2"
+    "type": "h",
+    "level": 2
    },
    {
     "text": "Once channels are playing, do the small housekeeping that future-you will appreciate. Keep the login details or a photo of the device screen saved on your phone. Note which plan you chose and when it renews. Leave the working app installed and signed in rather than signing out for tidiness. Activation done well disappears into the background, and the television simply works when you sit down, which was the point all along.",
@@ -8122,7 +8214,8 @@
    },
    {
     "text": "What catchon tv on mac actually means",
-    "type": "h2"
+    "type": "h",
+    "level": 2
    },
    {
     "text": "CatchON TV is a subscription service, not a piece of software tied to one brand of hardware. After a free trial or a paid plan starts, you receive the login or playlist details for your account. Those details go into a player app on the device in front of you, and the player fetches the channels, films and series. On a Firestick the player might be one name, on a Samsung TV another, and on a Mac it is a general-purpose IPTV player built for macOS. The account stays the same; only the window you look through changes from screen to screen.",
@@ -8134,7 +8227,8 @@
    },
    {
     "text": "Route one: an IPTV player app on macOS",
-    "type": "h2"
+    "type": "h",
+    "level": 2
    },
    {
     "text": "The most direct route is a general IPTV player app made for macOS. Players in this category are built to accept the kinds of login or playlist details that IPTV services supply, then present live channels, a programme guide, films and series in a browsable layout. Well-known names in the wider player world include apps in the style of VLC for plain playlist playback and dedicated IPTV players that add channel categories, favourites and guide data on top. Availability in the Mac App Store changes over time, so check the current listing, read recent reviews, and prefer a player that is actively updated for recent macOS versions.",
@@ -8146,7 +8240,8 @@
    },
    {
     "text": "Choosing a player without overthinking it",
-    "type": "h3"
+    "type": "h",
+    "level": 3
    },
    {
     "text": "Judge a Mac player on four things: whether it accepts the format of details you were supplied, whether the guide loads and stays readable, whether playback holds steady on live sport, and whether the developer still ships updates. Fancy extras matter less than those basics. A player that looks plain but never drops a stream beats a glossy one that freezes at every counter-attack. Start with one reputable option, test it during the free trial on the channels you actually watch, and only shop around if something specific annoys you.",
@@ -8154,7 +8249,8 @@
    },
    {
     "text": "Route two: mirror from iPhone or iPad to the Mac",
-    "type": "h2"
+    "type": "h",
+    "level": 2
    },
    {
     "text": "Plenty of households already watch on an iPhone or iPad, and macOS can receive that picture. Recent versions of macOS include AirPlay receiving on supported Macs, which means an iPhone or iPad on the same Wi-Fi network can mirror its screen to the Mac, or send video to it where the player app supports AirPlay output. The phone does the streaming work and the Mac becomes a bigger, better-placed display. Our walkthrough for the phone side of this arrangement is covered in [CatchON TV on iPhone](/blog/catchon-tv-on-iphone), and the same account details apply there.",
@@ -8166,7 +8262,8 @@
    },
    {
     "text": "Route three: Mac to television by HDMI",
-    "type": "h2"
+    "type": "h",
+    "level": 2
    },
    {
     "text": "When the Mac is the source and the television is the screen, an HDMI cable remains the least dramatic option in home technology. Many MacBook models need a USB-C to HDMI adapter, while some larger MacBook Pro models and iMacs vary by year, so check your ports before ordering anything. Connect the cable, pick the HDMI input on the TV remote, and macOS either mirrors the desktop or treats the television as a second display. Drag the player window across, make it full screen, and the laptop becomes a quiet little set-top box for the evening.",
@@ -8178,7 +8275,8 @@
    },
    {
     "text": "Route four: AirPlay from Mac to Apple TV",
-    "type": "h2"
+    "type": "h",
+    "level": 2
    },
    {
     "text": "Homes with an Apple TV can skip the cable. From the Mac, AirPlay can mirror the whole desktop to the Apple TV or, where the player supports it, send just the video. Mirroring the desktop is the dependable fallback because it works regardless of the player, at the cost of showing your menu bar and any notification that pops up. Turn on a Focus mode before the film starts and the television stays a television instead of a billboard for your inbox.",
@@ -8190,7 +8288,8 @@
    },
    {
     "text": "The Mac as a second screen, honestly assessed",
-    "type": "h2"
+    "type": "h",
+    "level": 2
    },
    {
     "text": "For many people the Mac never becomes the main screen at all, and that is fine. The television or Firestick carries the big match for the room, while the Mac on the desk carries a second channel, the earlier kick-off, or the news while you work. This is where multi-device plans earn their keep, because a second screen in the same house should not mean a second subscription. The device-count maths is laid out in [CatchON TV on multiple devices](/blog/catchon-tv-multi-device), including how many screens each plan covers at once.",
@@ -8202,7 +8301,8 @@
    },
    {
     "text": "Wi-Fi versus wired Ethernet on a Mac",
-    "type": "h2"
+    "type": "h",
+    "level": 2
    },
    {
     "text": "Most Macs have no Ethernet socket, so a wired connection means a USB-C or Thunderbolt Ethernet adapter. That small purchase is the single most reliable upgrade for anyone who watches on the Mac every day. A cable removes walls, neighbours' routers and the microwave oven from the equation, and live sport in particular stops being a lottery. If your desk sits anywhere near the router or a network switch, run the cable once and forget about it.",
@@ -8214,7 +8314,8 @@
    },
    {
     "text": "macOS settings that matter for viewing",
-    "type": "h2"
+    "type": "h",
+    "level": 2
    },
    {
     "text": "Four settings decide most of the comfort. Sleep first: a Mac set to sleep its display after a few idle minutes can dim or blank mid-film if the player does not hold it awake, so lengthen the display sleep timer in system settings for viewing sessions, especially on a MacBook running on battery. Notifications second: a Focus mode, or Do Not Disturb during matches, keeps message banners off the picture. Full screen third: most players go full screen with a double-click or the green window button, and the menu bar hides itself once you are there.",
@@ -8226,7 +8327,8 @@
    },
    {
     "text": "Battery, heat and the closed-lid question",
-    "type": "h3"
+    "type": "h",
+    "level": 3
    },
    {
     "text": "Video playback is steady work for a laptop. On battery, a MacBook Air will give you a film or a match comfortably, but a double-header plus extra time asks for the charger. Keep vents clear, avoid soft surfaces, and expect the fan on older Intel models to make itself heard during 4K playback. Closing the lid while driving a TV by HDMI works when the Mac is on mains power and an external display is attached; with the lid closed and no power connected, the machine sleeps and the picture goes with it.",
@@ -8234,7 +8336,8 @@
    },
    {
     "text": "Picture quality on Mac screens",
-    "type": "h2"
+    "type": "h",
+    "level": 2
    },
    {
     "text": "Mac displays flatter good streams. A Retina panel at arm's length shows detail that a large television across a room hides, which cuts both ways: HD looks crisp, and a low-bitrate channel looks honestly low-bitrate. Premium plans carry the 4K and 8K catalogue where channels provide it, though a 13-inch laptop screen gains little from 4K beyond a certain point. The sensible test is your own eyes on your own screen during the trial, watching the sport and films you care about rather than a demo reel.",
@@ -8246,7 +8349,8 @@
    },
    {
     "text": "Mac compared with Windows and the television",
-    "type": "h2"
+    "type": "h",
+    "level": 2
    },
    {
     "text": "Windows households face the same basic shape of problem: no assumption of a dedicated app, a general player, and account details entered once. The details differ in menus and adapters rather than in principle, and our companion piece on [CatchON TV on a Windows PC](/blog/catchon-tv-on-windows-pc) covers that side for mixed households. The television remains the natural main screen in most homes, with a Firestick or smart TV app doing the heavy lifting and the Mac filling the gaps: the office, the kitchen, the trip away.",
@@ -8258,7 +8362,8 @@
    },
    {
     "text": "A calm setup checklist",
-    "type": "h2"
+    "type": "h",
+    "level": 2
    },
    {
     "text": "Work through this list once, in order, and the Mac side of your viewing is settled. Nothing here needs tools, and the whole job fits inside a tea break if your account details are already in hand.",
@@ -8279,24 +8384,25 @@
    },
    {
     "text": "What it costs on any screen",
-    "type": "h2"
+    "type": "h",
+    "level": 2
    },
    {
     "text": "The Mac does not change the price. Premium runs $19.99 for one month, $49.99 for three months, $79.99 for six months and $99.99 for twelve months on one device, with twelve-month multi-device options at $159.99 for two devices, $224.99 for three and $269.99 for four. Basic runs $14.99, $24.99, $39.99 and $59.99 across the same one, three, six and twelve month terms, with twelve months on two devices at $109.99, three devices at $159.99 and four devices at $199.99. A household with a television and a Mac usually looks first at the two-device twelve-month rows.",
     "type": "p"
    },
    {
-    "headers": [
-     "Plan",
-     "1 month",
-     "3 months",
-     "6 months",
-     "12 months",
-     "12 months, 2 devices",
-     "12 months, 3 devices",
-     "12 months, 4 devices"
-    ],
     "rows": [
+     [
+      "Plan",
+      "1 month",
+      "3 months",
+      "6 months",
+      "12 months",
+      "12 months, 2 devices",
+      "12 months, 3 devices",
+      "12 months, 4 devices"
+     ],
      [
       "Premium",
       "$19.99",
@@ -8326,7 +8432,8 @@
    },
    {
     "text": "Trying it on your Mac before paying",
-    "type": "h2"
+    "type": "h",
+    "level": 2
    },
    {
     "text": "The sensible order is trial first, money second. Message us on WhatsApp at +212 604 034 330 with 'hello catchon-tv-iptv.com, I want to start my 24-hour free trial.' and use those 24 hours on the Mac itself: install the player, enter the details, watch a live match in the evening, try the HDMI cable or AirPlay route if the television is part of the plan, and check the films you actually queue up. A trial spent on your real screen at your real viewing hour answers every question this article can only describe.",
@@ -8382,8 +8489,9 @@
     "text": "Think about where an iPad actually earns its keep. It props up on a kitchen worktop while breakfast news runs, sits on a train table for a film, or becomes the second screen beside a sofa when somebody else has claimed the television. The display is sharp, the speakers on recent models face the right way, and touch controls suit browsing a channel list far better than a television remote ever will. The trade-offs are equally real: no wired network port, a battery that drains during long matches, and an operating system that guards background activity closely. None of those should surprise anyone who has streamed video on a tablet before."
    },
    {
-    "type": "h2",
-    "text": "What catchon tv on ipad actually means"
+    "type": "h",
+    "text": "What catchon tv on ipad actually means",
+    "level": 2
    },
    {
     "type": "p",
@@ -8394,16 +8502,18 @@
     "text": "Honesty about that arrangement saves frustration later. CatchON does not publish an iPad program, does not send an installation file, and has no secret partnership that requires hunting down one particular player. You choose a reputable player that accepts the sort of details we supply, enter them exactly as given, and watch. Any website offering an official CatchON iPad installer, a configuration profile, or a jailbreak shortcut should be closed without a second thought. Those files do not come from us, and handing account details to a stranger's download is a poor way to begin an evening of football."
    },
    {
-    "type": "h2",
-    "text": "Choosing a general IPTV player for iPadOS"
+    "type": "h",
+    "text": "Choosing a general IPTV player for iPadOS",
+    "level": 2
    },
    {
     "type": "p",
     "text": "The App Store carries a shifting shelf of IPTV players, and listings come and go as developers update or abandon their work. Judge a candidate the way you would judge any app that will sit open for hours. Recent updates matter. So do reviews that mention guide loading, channel zapping speed and crashes during live sport, rather than vague praise written years ago. Check that the app states support for the login or playlist format you have been given, because a beautiful interface that cannot read your details is simply decoration. A modest one-off price or a clearly explained subscription is normal for polished players; vague billing is a reason to keep looking."
    },
    {
-    "type": "h3",
-    "text": "Features worth paying attention to"
+    "type": "h",
+    "text": "Features worth paying attention to",
+    "level": 3
    },
    {
     "type": "p",
@@ -8414,8 +8524,9 @@
     "text": "Avoid players stuffed with advertisements that interrupt channel changes, and be wary of apps asking for contacts, photos or location access that playback plainly does not need. In Settings, then Privacy and Security, you can review what an app requested and switch off anything unrelated. A player needs network access and little else. It also deserves a quick test during your trial rather than blind loyalty: if guide data takes forever to appear or live channels stutter on a strong connection, try a second reputable player before blaming the subscription. Different decoders behave differently, even on identical hardware."
    },
    {
-    "type": "h2",
-    "text": "Adding your login or playlist details"
+    "type": "h",
+    "text": "Adding your login or playlist details",
+    "level": 2
    },
    {
     "type": "p",
@@ -8439,8 +8550,9 @@
     ]
    },
    {
-    "type": "h2",
-    "text": "The first evening: guide, favourites and channel order"
+    "type": "h",
+    "text": "The first evening: guide, favourites and channel order",
+    "level": 2
    },
    {
     "type": "p",
@@ -8451,8 +8563,9 @@
     "text": "Guide data deserves the same patience. Programme information may populate gradually, with near-term listings appearing before later days fill in. If titles look blank at first, leave the player open on Wi-Fi for a few minutes and check again. Time zone settings inside some players can shift listings by an hour, so compare a familiar news bulletin against the clock before assuming the guide is wrong. Search is your friend for films and series, although spelling matters and older titles sometimes sit under slightly different names. None of this is glamorous, yet it decides whether the tablet gets picked up again tomorrow."
    },
    {
-    "type": "h2",
-    "text": "Wi-Fi bands, distance and the buffering question"
+    "type": "h",
+    "text": "Wi-Fi bands, distance and the buffering question",
+    "level": 2
    },
    {
     "type": "p",
@@ -8463,16 +8576,18 @@
     "text": "Test where you actually sit. A speed result beside the router tells you almost nothing about the bedroom, garden office or kitchen corner where the tablet lives. Run a check in that spot during a busy evening, with other screens doing their normal work. Steady performance matters more than a brief peak, because live television notices every dip. If buffering appears, move closer to the router for one channel change and see what happens. A picture that settles immediately points at coverage. A picture that still freezes beside the router points elsewhere, perhaps at the player, the tablet, or that single channel."
    },
    {
-    "type": "h3",
-    "text": "When a cable still helps a tablet"
+    "type": "h",
+    "text": "When a cable still helps a tablet",
+    "level": 3
    },
    {
     "type": "p",
     "text": "Desk viewing opens one wired option. Many USB-C iPads accept a USB-C to Ethernet adapter, sometimes through a hub that also passes power. Plug in, then open Settings and look for the Ethernet entry that appears when iPadOS recognises the adapter. It is not elegant on a sofa, and Lightning models need their own adapter arrangement with tighter limits, but for a home office it removes wireless guesswork entirely. Hotels rarely reward this effort. Their networks often demand a browser sign-in page, and a tablet that joins happily may still refuse to share that connection onward to other devices."
    },
    {
-    "type": "h2",
-    "text": "Which iPad models cope best"
+    "type": "h",
+    "text": "Which iPad models cope best",
+    "level": 2
    },
    {
     "type": "p",
@@ -8483,8 +8598,9 @@
     "text": "Screen size changes the experience more than raw resolution figures suggest. An 11-inch display at arm's length feels generous for sport, while the smaller mini suits trains and bedside viewing, with channel names that reward good eyesight. Brightness matters outdoors, where reflections can wash out a dark film scene no matter how fine the panel looked indoors. A matte screen protector tames glare at a slight cost to sharpness. Cases with a proper stand angle beat balancing the tablet against a mug, especially when a goal goes in and the table gets knocked."
    },
    {
-    "type": "h2",
-    "text": "Split View, Stage Manager and Picture in Picture"
+    "type": "h",
+    "text": "Split View, Stage Manager and Picture in Picture",
+    "level": 2
    },
    {
     "type": "p",
@@ -8495,8 +8611,9 @@
     "text": "Split View puts the player beside a browser, notes app or messaging thread, which suits transfer deadline day and live blogs rather well. Drag an app from the Dock to the side of the screen and adjust the divider until the video keeps a sensible shape. Stage Manager on supported models goes further, arranging overlapping windows that feel closer to a laptop. There is a cost: two busy apps share processor, memory and network attention. If a 4K stream starts dropping frames beside a heavy spreadsheet, close the second window before changing any streaming settings. The tablet is telling you where its limits sit."
    },
    {
-    "type": "h2",
-    "text": "Battery, heat and long matches"
+    "type": "h",
+    "text": "Battery, heat and long matches",
+    "level": 2
    },
    {
     "type": "p",
@@ -8507,8 +8624,9 @@
     "text": "Heat deserves respect. A warm back panel during streaming is common; a tablet that grows uncomfortable, dims sharply, or warns about temperature needs a rest and a cooler spot. Cases that insulate heavily make matters worse in summer, and charging while watching at full brightness adds its own warmth. Plug in before kick-off rather than at five percent, use a decent cable and adapter, and keep the iPad off bedding that traps heat. In Settings, then Battery, you can see whether the player dominates usage or whether some background app has been quietly helping itself all day."
    },
    {
-    "type": "h2",
-    "text": "Storage, downloads and the offline question"
+    "type": "h",
+    "text": "Storage, downloads and the offline question",
+    "level": 2
    },
    {
     "type": "p",
@@ -8519,8 +8637,9 @@
     "text": "Storage still matters even without downloads. Guide data, poster artwork and cached fragments accumulate, and a nearly full iPad becomes sluggish in ways that look like network trouble. Open Settings, then General, then iPad Storage, and see what is actually taking space before deleting anything. Offloading an unused app keeps its documents while freeing room. Clearing a player's cache, where the app offers that option, can cure odd behaviour without removing your login. Deleting and reinstalling is the heavier reset, useful after updates gone wrong, provided your account details are safely stored elsewhere first."
    },
    {
-    "type": "h2",
-    "text": "Sending the picture to a television with AirPlay"
+    "type": "h",
+    "text": "Sending the picture to a television with AirPlay",
+    "level": 2
    },
    {
     "type": "p",
@@ -8531,24 +8650,27 @@
     "text": "Results vary by player. Some send clean video while the tablet shows controls; others mirror the whole screen, notifications and all, which argues for a Focus mode before guests arrive. Audio should follow the picture to the television, although a Bluetooth speaker connected to the iPad can complicate the route. If AirPlay stutters while direct playback on the tablet stays smooth, the wireless hop between devices is the weak link. Moving the Apple TV to Ethernet, where possible, often steadies matters. For a permanent living-room setup, our guide to [CatchON TV on Apple TV](/blog/catchon-tv-on-apple-tv) explains the more direct arrangement."
    },
    {
-    "type": "h2",
-    "text": "HDMI adapters for hotels and older televisions"
+    "type": "h",
+    "text": "HDMI adapters for hotels and older televisions",
+    "level": 2
    },
    {
     "type": "p",
     "text": "A cable still wins arguments that wireless loses. USB-C iPads use a USB-C Digital AV Multiport Adapter or a reputable equivalent, connecting by HDMI to the television while a separate port can keep power flowing. Lightning models need Apple's Lightning Digital AV Adapter and top out at lower output quality, with some content behaving differently than it does on the tablet screen. Carry the adapter you have tested at home, not one bought in an airport and trusted on faith. Hotel televisions sometimes lock inputs or hide them behind a menu, so allow five unhurried minutes before a match rather than discovering the problem at kick-off."
    },
    {
-    "type": "h3",
-    "text": "Sound through speakers and AirPods"
+    "type": "h",
+    "text": "Sound through speakers and AirPods",
+    "level": 3
    },
    {
     "type": "p",
     "text": "Tablet speakers have improved enough that a news bulletin or tennis match sounds perfectly respectable across a kitchen. Films ask for more. AirPods pair through Settings, then Bluetooth, and most recent models switch between Apple devices with little fuss, although a call arriving on your iPhone can steal them at the worst moment. A Bluetooth speaker fills a room better and keeps the tablet free to move, yet cheap speakers can introduce lip-sync drift that becomes impossible to ignore during dialogue. If voices trail mouths, test the built-in speakers first; when sync returns, the speaker or its connection caused the delay."
    },
    {
-    "type": "h2",
-    "text": "Children, Screen Time and shared tablets"
+    "type": "h",
+    "text": "Children, Screen Time and shared tablets",
+    "level": 2
    },
    {
     "type": "p",
@@ -8559,8 +8681,9 @@
     "text": "Separate user accounts are not really an iPad habit in the way they are on a Mac, so habits matter. Keep the player off the Dock if small fingers explore, use a passcode, and turn off notification previews that might show account messages on the Lock Screen. Guided Access, under Settings, then Accessibility, can pin the tablet to one app for a journey, which suits a child watching an approved channel and prevents wandering into settings. None of this takes long. It simply needs doing before the tablet changes hands, not after an awkward channel appears at breakfast."
    },
    {
-    "type": "h2",
-    "text": "Troubleshooting the common iPad problems"
+    "type": "h",
+    "text": "Troubleshooting the common iPad problems",
+    "level": 2
    },
    {
     "type": "p",
@@ -8571,8 +8694,9 @@
     "text": "Login errors after weeks of smooth use usually have dull causes. A trial ended, a plan lapsed, a password was retyped with a capital letter where none belonged, or the player updated and cleared its stored details. Read the error rather than tapping through it. Black screens with sound can follow an HDMI adapter or AirPlay route that dislikes a particular stream; test the same channel directly on the tablet to separate display trouble from playback trouble. When you ask for help, the channel, time, player name and iPad model turn a vague complaint into something support can actually chase."
    },
    {
-    "type": "h2",
-    "text": "Prices, devices and where an iPad fits"
+    "type": "h",
+    "text": "Prices, devices and where an iPad fits",
+    "level": 2
    },
    {
     "type": "p",
@@ -8580,17 +8704,17 @@
    },
    {
     "type": "table",
-    "headers": [
-     "Plan",
-     "1 month",
-     "3 months",
-     "6 months",
-     "12 months",
-     "12 months, 2 devices",
-     "12 months, 3 devices",
-     "12 months, 4 devices"
-    ],
     "rows": [
+     [
+      "Plan",
+      "1 month",
+      "3 months",
+      "6 months",
+      "12 months",
+      "12 months, 2 devices",
+      "12 months, 3 devices",
+      "12 months, 4 devices"
+     ],
      [
       "Premium",
       "$19.99",
@@ -8618,8 +8742,9 @@
     "text": "Read the table with your own calendar in mind. A one-month plan suits a tournament, a house move, or a cautious first step after the trial. Twelve months brings the monthly cost down sharply, which matters if the iPad is part of daily viewing rather than a holiday extra. Multi-device pricing only makes sense when those extra screens truly get used; paying for four devices to watch one tablet is generosity nobody requested. Likewise, Premium earns its keep through the television and the channels you actually open, not through a specification list admired once and forgotten."
    },
    {
-    "type": "h2",
-    "text": "Try it on your own iPad first"
+    "type": "h",
+    "text": "Try it on your own iPad first",
+    "level": 2
    },
    {
     "type": "p",
@@ -8679,8 +8804,9 @@
     "text": "That might sound like a dodge. It is actually the better arrangement for most homes. Your Xbox stays a games machine, quick to wake, signed in, with its storage and settings left alone. The television handles live channels, films and series through a proper player app with a remote designed for browsing a guide. Switching between a game and the football becomes one button press on the TV remote. No dashboard hunting, no controller battery dying halfway through a film, no strange workaround that breaks after the next system update. Read on for the honest routes, the dead ends to skip, and the Xbox settings still worth checking."
    },
    {
-    "type": "h2",
-    "text": "What CatchON TV on Xbox actually means in practice"
+    "type": "h",
+    "text": "What CatchON TV on Xbox actually means in practice",
+    "level": 2
    },
    {
     "type": "p",
@@ -8691,32 +8817,36 @@
     "text": "An Xbox breaks that pattern because Microsoft keeps tight control over what reaches its store, and CatchON does not publish an Xbox app there. So the phrase catchon tv on xbox really describes a living-room setup, not an installation on the console. The Xbox and the TV service share a television, a soundbar perhaps, and the same home network. They do not share an app. Once that distinction is clear, the rest gets simple: pick the strongest player route your TV supports, put it on its own input, and leave the console to do the job it was bought for."
    },
    {
-    "type": "h2",
-    "text": "No native app in the Microsoft Store, and no official workaround"
+    "type": "h",
+    "text": "No native app in the Microsoft Store, and no official workaround",
+    "level": 2
    },
    {
     "type": "p",
     "text": "Search the Microsoft Store on a Series X|S or an Xbox One and you will find big-name streaming services, media players and utility apps. You will not find CatchON TV. There is no official CatchON download for Xbox, no activation code that turns a generic store app into our service, and no partner player we ask Xbox owners to install on the console. If a video or forum post claims otherwise, check the date and check who benefits from the click. Old clips get recycled for years, and some pages happily send people toward files that have no business on a games console."
    },
    {
-    "type": "h2",
-    "text": "Best route one: use the television the Xbox is plugged into"
+    "type": "h",
+    "text": "Best route one: use the television the Xbox is plugged into",
+    "level": 2
    },
    {
     "type": "p",
     "text": "Start with the TV itself. Most modern Samsung, LG, Sony, Philips, TCL and Hisense sets can run a player app directly, either from the television's own app store or because the set runs Android TV or Google TV. Install a reputable player there, enter the CatchON details exactly as supplied, and the television becomes your TV box. The Xbox stays on HDMI 1, say, and the built-in apps live one press away on the home screen. Our [smart TV setup notes](/blog/catchon-tv-on-smart-tv) walk through that side in more detail, including the first channel and guide load, which always takes longer than people expect."
    },
    {
-    "type": "h3",
-    "text": "Older televisions and slow built-in apps"
+    "type": "h",
+    "text": "Older televisions and slow built-in apps",
+    "level": 3
    },
    {
     "type": "p",
     "text": "Age is the honest caveat. A television from 2016 may still show a lovely picture from the Xbox while its own smart platform crawls. Menus lag, apps stop receiving updates, and Wi-Fi hardware from that era can struggle through walls. If channel changes feel like wading through treacle, the television is telling you something. Keep it as a display, which it still does well, and move the player job to a current streaming stick. That is cheaper than replacing a panel you like, and the Xbox picture will not change at all."
    },
    {
-    "type": "h2",
-    "text": "Best route two: a Firestick in another HDMI port"
+    "type": "h",
+    "text": "Best route two: a Firestick in another HDMI port",
+    "level": 2
    },
    {
     "type": "p",
@@ -8727,8 +8857,9 @@
     "text": "Port choice matters more than people think. Many televisions reserve their best HDMI features, such as 4K at 120 Hz, for one or two ports, and the Xbox Series X deserves one of those for games that support high frame rates. A streaming stick showing live TV and films does not need that port. Put the console on the high-bandwidth input, put the stick on a standard 4K port, and label both inputs in the TV settings if your set allows it. Future you, holding two remotes at midnight, will be grateful for names like Xbox and TV instead of HDMI 1 and HDMI 3."
    },
    {
-    "type": "h2",
-    "text": "Switching inputs without the daily faff"
+    "type": "h",
+    "text": "Switching inputs without the daily faff",
+    "level": 2
    },
    {
     "type": "p",
@@ -8739,8 +8870,9 @@
     "text": "Expect a little tuning. Some televisions switch eagerly, others need the source button every time, and a soundbar in the chain can add its own opinions. If the TV jumps inputs when the console starts a background download at 2 a.m., look for a setting about waking or switching behaviour and calm it down. Five minutes here pays off for years. The goal is boring reliability: press the Xbox button, see the dashboard; press Home on the TV remote, see the guide. Anything fancier is decoration."
    },
    {
-    "type": "h2",
-    "text": "Casting and mirroring: useful in a pinch, poor as the main plan"
+    "type": "h",
+    "text": "Casting and mirroring: useful in a pinch, poor as the main plan",
+    "level": 2
    },
    {
     "type": "p",
@@ -8751,72 +8883,81 @@
     "text": "The Xbox itself is not a general casting target for this job either. Features that stream games from the console to a phone, or show a Windows PC screen on the television, solve different problems. They do not turn the console into a tidy home for a TV subscription with a guide, favourites and a remote-friendly layout. Keep casting in the toolbox for travel and emergencies. For the sofa, a player app on the TV or a stick remains the grown-up answer, and it frees your phone to be a phone again."
    },
    {
-    "type": "h2",
-    "text": "Why Dev Mode and sideloading are not a sensible recommendation"
+    "type": "h",
+    "text": "Why Dev Mode and sideloading are not a sensible recommendation",
+    "level": 2
    },
    {
     "type": "p",
     "text": "Sooner or later someone suggests Developer Mode. On Xbox, Dev Mode exists so developers can test their own software, and switching into it is a deliberate, disruptive act: the console restarts into a different environment, retail games and apps step aside, and returning means another switch back. Sideloaded packages from unknown sources add security and stability questions on top. For a household that just wants the news and the match, that trade is absurd. You would be dismantling a working games console every evening to watch television that the TV itself can already show."
    },
    {
-    "type": "h2",
-    "text": "Controller versus remote, honestly assessed"
+    "type": "h",
+    "text": "Controller versus remote, honestly assessed",
+    "level": 2
    },
    {
     "type": "p",
     "text": "Even if a console app existed, the controller would be the weak point. A thumbstick is grand for menus in a game and clumsy for scrolling a channel guide with hundreds of entries. The controller sleeps to save battery, wakes with a delay, and rolls off the sofa arm into places remotes never reach. Typing a search with an on-screen keyboard and a stick is the sort of task that makes people abandon the search. None of this is a flaw in the Xbox; the pad was designed for games, and it is excellent at that job."
    },
    {
-    "type": "h2",
-    "text": "Xbox display settings still worth checking"
+    "type": "h",
+    "text": "Xbox display settings still worth checking",
+    "level": 2
    },
    {
     "type": "p",
     "text": "Because the Xbox and the TV service share a screen, the console's display settings affect how the whole setup feels. On the Xbox, open Settings, then General, then TV & display options. Check the resolution and refresh rate match what your television supports, and use the 4K TV details screen there to see which features the console believes the TV offers, such as HDR and 4K at 120 Hz. If a feature you paid for shows as unsupported, suspect the HDMI port or the cable before suspecting the console. Port labels on the back of the TV matter, and the manual settles arguments."
    },
    {
-    "type": "h2",
-    "text": "Audio: soundbars, passthrough and small print"
+    "type": "h",
+    "text": "Audio: soundbars, passthrough and small print",
+    "level": 2
    },
    {
     "type": "p",
     "text": "Audio routing confuses more households than picture settings. If a soundbar or receiver sits between the Xbox and the television, or hangs off the TV's ARC or eARC port, each device gets a vote on the format. On the Xbox, Settings, then General, then Volume & audio output is where speaker and headset choices live. For the TV apps and Firestick, the television's own sound settings decide what reaches the bar. When voices lag behind lips or a film sounds thin, change one setting at a time and test with the same scene, or you will chase your tail."
    },
    {
-    "type": "h3",
-    "text": "Passthrough and lip sync caveats"
+    "type": "h",
+    "text": "Passthrough and lip sync caveats",
+    "level": 3
    },
    {
     "type": "p",
     "text": "Passthrough deserves its caveat. Letting the television pass audio untouched to a soundbar can preserve formats the TV cannot decode itself, but some sets handle certain formats poorly, and lip sync can drift. If dialogue feels late on the TV apps while games sound right, look at the TV's digital audio output and any audio delay adjustment before blaming the stream. A wired connection between TV and soundbar, HDMI ARC or eARC where available, beats Bluetooth for television every time. Bluetooth delay is fine for music and maddening for a penalty shootout."
    },
    {
-    "type": "h2",
-    "text": "Wired Ethernet beats hopeful Wi-Fi"
+    "type": "h",
+    "text": "Wired Ethernet beats hopeful Wi-Fi",
+    "level": 2
    },
    {
     "type": "p",
     "text": "Live television is unforgiving about a weak network. A film can buffer ahead; a live match has nowhere to hide. If the Xbox already sits near the router, run an Ethernet cable to the console for games and, where the television or stick setup allows, give the viewing side a wired path too. Many televisions have an Ethernet port, though some are slower than their Wi-Fi on paper. In practice, a steady wired link usually beats a fast-on-paper wireless one through two walls and a fish tank. Test at match time, not at noon."
    },
    {
-    "type": "h3",
-    "text": "When a cable cannot reach the television"
+    "type": "h",
+    "text": "When a cable cannot reach the television",
+    "level": 3
    },
    {
     "type": "p",
     "text": "Where cables cannot reach, put the television and stick on the 5 GHz Wi-Fi band if the signal is strong, and keep the router out of a closed cabinet. Microwaves, baby monitors and a neighbour's network all nibble at the 2.4 GHz band. Our [internet speed notes](/blog/catchon-tv-internet-speed) explain how much bandwidth a household actually needs when a game download, a 4K film and two phones compete at once. The short version: stability matters more than the headline number on your broadband bill, and a five-minute cable run has fixed more buffering than any setting ever will."
    },
    {
-    "type": "h2",
-    "text": "One account across the house, without stepping on the console"
+    "type": "h",
+    "text": "One account across the house, without stepping on the console",
+    "level": 2
    },
    {
     "type": "p",
     "text": "A common Xbox household pattern looks like this: console and big TV in the living room, a smaller screen in the bedroom, maybe a tablet for the kitchen. CatchON plans cover that spread through device counts on the 12-month options, listed in the table below. The living-room television counts as one screen whether the player runs in the TV or on a stick. The Xbox itself does not consume a device slot, because no CatchON app runs on it. That is a small, genuine saving from the honest setup: your screens are the televisions and tablets you actually watch."
    },
    {
-    "type": "h2",
-    "text": "CatchON TV prices, in plain figures"
+    "type": "h",
+    "text": "CatchON TV prices, in plain figures",
+    "level": 2
    },
    {
     "type": "p",
@@ -8824,17 +8965,17 @@
    },
    {
     "type": "table",
-    "headers": [
-     "Plan",
-     "1 month",
-     "3 months",
-     "6 months",
-     "12 months",
-     "12 months, 2 devices",
-     "12 months, 3 devices",
-     "12 months, 4 devices"
-    ],
     "rows": [
+     [
+      "Plan",
+      "1 month",
+      "3 months",
+      "6 months",
+      "12 months",
+      "12 months, 2 devices",
+      "12 months, 3 devices",
+      "12 months, 4 devices"
+     ],
      [
       "Premium",
       "$19.99",
@@ -8862,8 +9003,9 @@
     "text": "To start, message us on WhatsApp at +212 604 034 330 with 'hello catchon-tv-iptv.com, I want to start my 24-hour free trial.' and say which television or stick will run the player. That detail saves a round of questions, because setup steps differ slightly between a Samsung set, an LG set and a Firestick. Keep the login details you receive somewhere safe and type them carefully; a stray space pasted at the end of a line has wasted more evenings than any server ever has."
    },
    {
-    "type": "h2",
-    "text": "A calm setup order that avoids most problems"
+    "type": "h",
+    "text": "A calm setup order that avoids most problems",
+    "level": 2
    },
    {
     "type": "p",
@@ -8887,8 +9029,9 @@
     "text": "Finish by switching inputs both ways twice. Wake the Xbox, return to the TV apps, wake the Xbox again. If that dance works without a settings menu, the setup is done. Anything else is decoration you can add later, such as renaming inputs or fine-tuning picture modes per source."
    },
    {
-    "type": "h2",
-    "text": "When the picture misbehaves, check the boring things first"
+    "type": "h",
+    "text": "When the picture misbehaves, check the boring things first",
+    "level": 2
    },
    {
     "type": "p",
@@ -8936,5 +9079,598 @@
   "slug": "catchon-tv-on-xbox",
   "source": "manual",
   "title": "CatchON TV on Xbox: The Honest Setup for Series X|S and Xbox One Homes"
+ },
+ {
+  "blocks": [
+   {
+    "text": "CatchON TV on PlayStation: the short, honest answer",
+    "type": "h",
+    "level": 2
+   },
+   {
+    "text": "Plenty of people search for CatchON TV on PlayStation expecting a download waiting in the store, right beside Netflix and YouTube. It is not there. Neither the PS5 nor the PS4 has a native CatchON TV app, and Sony does not allow playlist players of any kind onto either console. That sounds like a dead end, yet the living room setup most PlayStation owners already have makes the workaround almost embarrassingly simple, because the television itself usually does the heavy lifting.",
+    "type": "p"
+   },
+   {
+    "text": "Think of the console as a superb games machine that happens to share a screen with your TV channels, rather than the box that should play them. Once you separate those two jobs, everything gets easier. The PS5 keeps the best HDMI port for 4K gaming at 120 frames per second, a small streaming stick or the TV's own player app handles Sky Sports, ESPN and BBC One, and switching between a match and a game becomes one press on the remote instead of a wrestling match with settings menus.",
+    "type": "p"
+   },
+   {
+    "text": "Why the PlayStation Store has Netflix but no playlist player",
+    "type": "h",
+    "level": 2
+   },
+   {
+    "text": "Open the media section on a PS5 and you will find the familiar streaming giants: Netflix, Disney+, YouTube, Apple TV, Prime Video and a long tail of regional services. Every one of those apps arrives through a commercial deal with Sony, passes certification, and plays content from that company's own catalogue. A playlist player is a different creature entirely. It asks you to type in a server address, a username and a password supplied by somebody else, then plays whatever that server sends. Sony has never permitted that category on PlayStation hardware.",
+    "type": "p"
+   },
+   {
+    "text": "There is no sideloading route around the rule either. Unlike an Android TV box, where installing an app from a file is a normal Tuesday afternoon task, the PS5 and PS4 only run software Sony has signed. Developer mode does not exist for ordinary owners, USB sticks cannot install applications, and the handful of videos promising a secret store trick are selling clicks, not a working method. If a website claims it can put a playlist app on your console for a small fee, close the tab and keep your money.",
+    "type": "p"
+   },
+   {
+    "text": "Microsoft owners face a friendlier picture, since the Xbox store does carry a few media players that accept playlists, which is why our separate write-up on [CatchON TV on Xbox](/blog/catchon-tv-on-xbox) reads very differently. PlayStation households simply need a second, tiny device. The good news is that the second device costs less than a single new game and, once plugged in, tends to be faster and quieter than the console ever was for television duty.",
+    "type": "p"
+   },
+   {
+    "text": "PS5 and PS4: what actually differs for television",
+    "type": "h",
+    "level": 2
+   },
+   {
+    "text": "For channel watching, surprisingly little separates the two generations. A PS4 Pro can output 4K video from Netflix, a base PS4 tops out at 1080p, and the PS5 adds proper HDMI 2.1 output with 4K at 120Hz for games that support it. None of that helps with a playlist, because the missing piece is software permission, not processing power. A launch-day PS4 from 2013 and a brand-new PS5 Slim are equally unable to install the app you want.",
+    "type": "p"
+   },
+   {
+    "text": "Where the generations do differ is in the details around the workaround. The PS5 supports HDMI Device Link, Sony's name for HDMI-CEC, under Settings, then System, then HDMI, so the TV remote can wake the console and the console can switch the TV input when you pick up the DualSense. The PS4 has a similar toggle buried under System settings. Both consoles sip meaningful power in rest mode compared with a streaming stick, which matters if the box would otherwise sit awake all evening just to show the news.",
+    "type": "p"
+   },
+   {
+    "text": "The HDMI input trick that solves the whole problem",
+    "type": "h",
+    "level": 2
+   },
+   {
+    "text": "Here is the arrangement that works in real homes. Your PS5 stays exactly where it is, ideally on the television's HDMI 2.1 port, the one labelled for 4K120 or gaming. A Firestick, Chromecast with Google TV or similar Android TV stick goes into a second, ordinary 4K HDMI input. That stick runs a proper player app, you sign in with the login details supplied with your subscription, and the channel list appears the way it should, with a guide, favourites and catch-up where the service provides it.",
+    "type": "p"
+   },
+   {
+    "text": "Switching inputs sounds old-fashioned until you live with it for a week. Most modern TVs remember picture settings per input, so the console input can keep its low-latency game mode while the stick input keeps film-friendly motion settings for football. The TV remote's input button, or a voice command, hops between them in a couple of seconds. Nobody in the house needs to learn a new system, and guests can watch beIN Sports without first being handed a DualSense and a short lecture.",
+    "type": "p"
+   },
+   {
+    "text": "If you have never set up the Amazon side of this before, our step-by-step [CatchON TV Firestick setup](/blog/catchon-tv-firestick-setup) walks through the menus in order, including the Downloader app and where the login fields hide. The whole job, from opening the stick's box to watching a live channel, normally takes under fifteen minutes, and most of that is waiting for the stick to install its first software update.",
+    "type": "p"
+   },
+   {
+    "text": "Which stick suits a PlayStation living room",
+    "type": "h",
+    "level": 2
+   },
+   {
+    "text": "A Firestick 4K Max is the default recommendation for most people because it is quick, the remote is sensible, and the player apps people actually use are easy to install. A Chromecast with Google TV feels tidier if your household already lives inside Google accounts, and an Android TV box with an ethernet socket earns its keep in homes where the router sits two rooms away. Any of them will run rings around a console for channel surfing, largely because their remotes have proper guide and back buttons.",
+    "type": "p"
+   },
+   {
+    "text": "If your TV already runs a player app",
+    "type": "h",
+    "level": 2
+   },
+   {
+    "text": "Many Samsung, LG and Sony sets can skip the stick entirely. Their app stores carry player applications that accept the same supplied login, and the television then becomes the TV box while the PlayStation remains purely for games. This is the cleanest setup of all when it works: one remote, no extra hardware, and the channel guide sits beside the console input in the TV's own menu. Our guide to [CatchON TV on a smart TV](/blog/catchon-tv-on-smart-tv) covers which brands behave best and which ones make you jump through hoops.",
+    "type": "p"
+   },
+   {
+    "text": "The catch is age. A television from 2019 may still run its player app happily, while a bargain set from the same year can feel like wading through treacle, with guide pages loading slowly and channel changes taking several seconds. Test honestly during a free trial: flick between BBC One, a sports channel and a film channel, open the guide, and search for a programme. If the set keeps up, save your money. If every press feels delayed, the stick route will feel like a new television.",
+    "type": "p"
+   },
+   {
+    "text": "Setting up the stick beside your PS5",
+    "type": "h",
+    "level": 2
+   },
+   {
+    "text": "Give the console the gaming port, every time",
+    "type": "h",
+    "level": 3
+   },
+   {
+    "text": "Check the labels on the back of the TV before plugging anything in. On many sets only one or two inputs support full HDMI 2.1 bandwidth, and those belong to the PS5 and any other console. The stick only needs a standard 4K60 input, because live channels and films do not arrive at 120 frames per second. Swapping them by accident is a classic own goal: the stick looks identical, while the PS5 quietly loses its high-refresh mode and nobody notices until a racing game feels strangely heavy.",
+    "type": "p"
+   },
+   {
+    "text": "HDMI-CEC, so one remote runs the room",
+    "type": "h",
+    "level": 3
+   },
+   {
+    "text": "Turn on HDMI Device Link on the PS5 through Settings, System, then HDMI, and enable the matching feature on the TV, where it may be called Anynet+, Simplink or Bravia Sync depending on the badge. Done well, picking up the DualSense wakes the TV and jumps to the console input, while pressing the stick remote's home button brings the channels forward. Done badly, devices fight over the input like toddlers over a toy, so if switching becomes erratic, disable CEC on the stick first and keep it on the console.",
+    "type": "p"
+   },
+   {
+    "text": "Sony also sells a media remote for the PS5, and it is a pleasant thing for Netflix nights, with dedicated buttons and a proper directional pad. Just be clear about what it cannot do: it does not add any app to the store, and it cannot turn the console into a playlist player. Households that follow the stick route usually find the stick's own remote covers television, leaving the DualSense charged and ready for games rather than drained by an evening of channel hopping.",
+    "type": "p"
+   },
+   {
+    "text": "Picture settings so sport does not look smeared",
+    "type": "h",
+    "level": 2
+   },
+   {
+    "text": "Live sport exposes lazy TV settings faster than any film. If the stick input inherits the console's game mode, motion can look juddery on a panning camera following a counter-attack. If it inherits a vivid shop-demo mode, grass turns neon and faces look sunburnt. A film or standard picture preset with motion smoothing set low or off, sharpness near the middle, and colour temperature on warm usually lands close to right. Give your eyes one full match before fiddling further, because broadcast pictures vary by channel more than most people expect.",
+    "type": "p"
+   },
+   {
+    "text": "Sound through a soundbar, headphones and late nights",
+    "type": "h",
+    "level": 2
+   },
+   {
+    "text": "Audio routing confuses people because the console, stick and soundbar all want a say. The simple chain is stick into TV, TV into soundbar over HDMI ARC or eARC, with the TV set to pass through or auto. The PS5 follows the same path on its own input. Commentary then stays in sync with the picture, which matters more than any surround effect. If lips and words drift apart, look for an audio delay or lip-sync setting on the TV before blaming the stream, since that single slider fixes most cases.",
+    "type": "p"
+   },
+   {
+    "text": "Ethernet, Wi-Fi and the rest mode question",
+    "type": "h",
+    "level": 2
+   },
+   {
+    "text": "A wired connection remains the dull hero of streaming. If the router lives near the TV, run ethernet to the PS5 for downloads and, where the stick or TV allows an adapter or socket, wire that too. If wiring is impossible, put the stick on the 5GHz Wi-Fi band and keep it out from behind a metal TV stand, which can muffle the signal more than people realise. Buffering blamed on a subscription is very often a stick cooking in a dead spot behind a panel.",
+    "type": "p"
+   },
+   {
+    "text": "Power draw tells a similar story. A PS5 in rest mode, especially with USB power and network wake-up enabled, uses noticeably more electricity than a stick idling, and a PS5 fully awake for television is louder and warmer than any stick. Over a year of evenings that difference shows up on the bill and in fan noise during quiet film scenes. Let the console sleep properly, let the stick handle the channels, and both devices end up doing the job they were designed for.",
+    "type": "p"
+   },
+   {
+    "text": "The Plex bridge, for tinkerers with a spare PC",
+    "type": "h",
+    "level": 2
+   },
+   {
+    "text": "There is one advanced route worth describing honestly. Plex has a PlayStation app, and with a Plex Media Server running on a PC or NAS at home, plus the right tuner-style configuration and usually a Plex Pass subscription, some technically confident users pipe live channels into the Plex interface on the console. It can work. It also means a computer stays switched on whenever anyone wants television, updates break things at awkward moments, and guide data needs care and feeding.",
+    "type": "p"
+   },
+   {
+    "text": "For a hobbyist who already runs a home server, that project is a satisfying weekend. For everybody else, compare the effort with plugging in a stick that costs less than a takeaway for two. The Plex bridge also adds a second subscription cost on top of the channel service, which rather defeats the savings people came looking for. Mention it, respect it, then choose the simple route unless tinkering is genuinely the point of the exercise for you.",
+    "type": "p"
+   },
+   {
+    "text": "Casting from a phone: why it disappoints",
+    "type": "h",
+    "level": 2
+   },
+   {
+    "text": "Casting sounds like the free answer, so it deserves a fair hearing. The PS5 is not a Chromecast, and it does not accept AirPlay, so the phone-to-console path that works with a TV or stick simply is not offered. Screen mirroring workarounds through third-party apps tend to add delay, drain the phone battery, and turn every notification into a broadcast for the whole room. A football match with a two-second lag and a text message across the screen is nobody's idea of a good evening.",
+    "type": "p"
+   },
+   {
+    "text": "USB playback and the hidden browser myth",
+    "type": "h",
+    "level": 2
+   },
+   {
+    "text": "Both consoles play media files from a USB drive through their media player, and that feature causes real confusion. It will happily show your own videos and music stored on a stick. It will not accept a playlist address, fetch a channel guide, or behave like a television app, because it was built for local files. Loading a playlist file onto USB and hoping the console interprets it is a rite of passage many owners try once, briefly, before reading an article like this one.",
+    "type": "p"
+   },
+   {
+    "text": "The hidden web browser belongs in the same drawer. The PS5 has a limited browser that surfaces through links in messages and help pages, with no proper address bar and performance that makes video sites stutter or refuse to play. Even where a stream starts, controls are clumsy and full-screen behaviour is unreliable. It is a help-page viewer, not a television platform, and building your evening viewing around it guarantees frustration within the first week.",
+    "type": "p"
+   },
+   {
+    "text": "What the subscription costs once hardware is sorted",
+    "type": "h",
+    "level": 2
+   },
+   {
+    "text": "With the hardware question settled, the numbers are refreshingly plain. Premium, the tier most PlayStation households pick for sport in the best available quality, is $19.99 for one month, $49.99 for three, $79.99 for six and $99.99 for a full year. Basic trims the bill to $14.99, $24.99, $39.99 and $59.99 across the same periods. Longer plans are where the value hides: a year of Premium works out near eight dollars a month, which reframes the stick purchase as small change.",
+    "type": "p"
+   },
+   {
+    "rows": [
+     [
+      "Plan",
+      "1 month",
+      "3 months",
+      "6 months",
+      "12 months",
+      "12 months 2 devices",
+      "12 months 3 devices",
+      "12 months 4 devices"
+     ],
+     [
+      "Premium",
+      "$19.99",
+      "$49.99",
+      "$79.99",
+      "$99.99",
+      "$159.99",
+      "$224.99",
+      "$269.99"
+     ],
+     [
+      "Basic",
+      "$14.99",
+      "$24.99",
+      "$39.99",
+      "$59.99",
+      "$109.99",
+      "$159.99",
+      "$199.99"
+     ]
+    ],
+    "type": "table"
+   },
+   {
+    "text": "Multi-device years suit homes where the living room stick is only one screen among several. Premium for twelve months across two devices is $159.99, three devices $224.99 and four devices $269.99, while Basic equivalents come in at $109.99, $159.99 and $199.99. A typical setup might be the stick beside the PS5, a tablet in the kitchen, and a second TV upstairs, all signed in without anyone negotiating over who gets to watch the match.",
+    "type": "p"
+   },
+   {
+    "text": "A sensible order to test everything",
+    "type": "h",
+    "level": 2
+   },
+   {
+    "text": "Sequence matters because it stops you spending money in the wrong order. Start with what you own, prove the channels on your own television and your own internet connection, and only then decide whether a stick or a longer plan earns its place. The free trial exists precisely for this: message 'hello catchon-tv-iptv.com, I want to start my 24-hour free trial.' on WhatsApp to +212 604 034 330, sign in on the TV app or stick, and watch a real evening of television before paying anything.",
+    "type": "p"
+   },
+   {
+    "items": [
+     "Check whether your smart TV already offers a player app that accepts a supplied login",
+     "Keep the PS5 on the HDMI 2.1 gaming input and put any stick on a standard 4K input",
+     "Power the stick from the wall socket, not a weak TV USB port",
+     "Turn on HDMI Device Link on the console and the matching CEC feature on the TV",
+     "Test live sport, the guide and channel changes during the free 24-hour trial",
+     "Choose Premium or Basic only after the picture and sound pass your own sofa test"
+    ],
+    "type": "list"
+   },
+   {
+    "text": "Bottom line for PS5 and PS4 homes",
+    "type": "h",
+    "level": 2
+   },
+   {
+    "text": "No native app is coming to rescue the idea of watching directly on the console, and waiting for Sony to change its store policy is not a plan. The plan that works today is already sitting in most living rooms: a television with a spare HDMI socket. Add a stick or use the TV's own player, sign in with the supplied details, and the PlayStation becomes what it should have been all along, the best seat in the house for games, sharing a screen with a proper television setup.",
+    "type": "p"
+   },
+   {
+    "text": "Try it in that order and the decision makes itself. Claim the 24-hour trial on WhatsApp at +212 604 034 330 with the message 'hello catchon-tv-iptv.com, I want to start my 24-hour free trial.', watch the channels you care about on the input you will actually use, and keep the PS5 for the job it does brilliantly. If the picture, guide and channel changes feel right from your sofa, a longer Premium or Basic plan is an easy call. If they do not, you have spent nothing but an evening finding out.",
+    "type": "p"
+   },
+   {
+    "type": "p",
+    "text": "Photo: DualSense controller by Sergey Galyonkin, CC BY-SA 2.0, via Wikimedia Commons (commons.wikimedia.org/wiki/File:Playstation_Dualsense_controller.jpg), cropped with keyword overlay added."
+   }
+  ],
+  "date": "2026-12-11",
+  "faq": [
+   {
+    "a": "No. The PlayStation Store carries Netflix, Disney+, YouTube and similar catalogue services, but no CatchON TV app and no playlist player of any kind. Sony only allows signed apps from its own store, so the working route is a player app on your smart TV or on a Firestick or Android TV stick plugged into another HDMI input, signed in with the login supplied with your subscription.",
+    "q": "Is there a CatchON TV app for PS5?"
+   },
+   {
+    "a": "No, and be wary of anyone selling a method that claims otherwise. PlayStation consoles have no developer mode for ordinary owners, USB drives cannot install applications, and only Sony-signed software runs. The USB media player shows your own files, and the limited hidden browser is built for help pages, not live television. A cheap stick on a spare HDMI input achieves the goal safely and properly.",
+    "q": "Can I sideload an IPTV app onto a PS5 or PS4?"
+   },
+   {
+    "a": "Not in any way you would enjoy. The PS5 is not a Chromecast and does not support AirPlay, so normal phone casting has nowhere to land. Mirroring workarounds add delay, drain the battery and flash notifications across the screen. Cast to the smart TV or streaming stick instead, where it works smoothly, and leave the console input for games and its own store apps.",
+    "q": "Can I cast from my phone to a PS5 instead?"
+   },
+   {
+    "a": "For playlists, no: neither console can install a player app, because the limit is store policy rather than power. The PS5 simply deserves the TV's HDMI 2.1 port for 4K120 gaming, while a stick only needs a standard 4K input. Both support HDMI-CEC style input switching, and both use more power awake or in rest mode than a stick uses for an evening of television.",
+    "q": "Does the PS4 differ from the PS5 for watching channels?"
+   },
+   {
+    "a": "If your smart TV already runs a player app well, you may need to buy nothing. Otherwise a Firestick 4K Max or Chromecast with Google TV on a spare HDMI input is the standard answer. Trial first either way: message 'hello catchon-tv-iptv.com, I want to start my 24-hour free trial.' on WhatsApp to +212 604 034 330, test real channels at your normal viewing time, then choose Premium or Basic.",
+    "q": "What should I buy instead, and should I trial first?"
+   }
+  ],
+  "full": "catchon tv on playstation",
+  "image": "/blog-catchon-41-catchon-tv-on-playstation.jpg",
+  "intent": "informational",
+  "keyword": "catchon tv on playstation",
+  "metaDescription": "No native CatchON TV app exists for PS5 or PS4. See the HDMI stick and smart TV routes that work, Plex limits, prices and a free 24-hour trial first today.",
+  "metaTitle": "CatchON TV on PlayStation: PS5 and PS4, What Works",
+  "quick": "No native CatchON TV app exists for PS5 or PS4, and the PlayStation Store carries no IPTV playlist player. Watch through a player app on your smart TV, or a Firestick or Android TV stick on another HDMI input, signed in with the supplied login. The PS5 HDMI port is output only, sideloading is impossible, and the hidden browser is not a route. A Plex bridge needs a PC or NAS left on plus Plex Pass: an advanced option.",
+  "slug": "catchon-tv-on-playstation",
+  "source": "manual",
+  "title": "CatchON TV on PlayStation: PS5 and PS4 Homes, the Routes That Work"
+ },
+ {
+  "blocks": [
+   {
+    "type": "p",
+    "text": "You got home at nine, the evening news went out at six, and the first half of the match is already history. That is the exact moment catchon tv catch up tv earns its keep. Instead of hunting for a repeat or waiting for highlights, you open the programme guide, scroll back to the show that has already aired, press play, and watch it from the beginning. No recording was set. Nothing was saved on your box. The programme comes from an archive kept on the provider side, and your player simply asks for that earlier slice of the channel. The idea itself is older than most streaming apps. BBC iPlayer popularised catch-up in the UK, teaching a whole country that missing the broadcast time no longer meant missing the programme. IPTV catch-up borrows the same habit and applies it to a live channel list. The catch, and there is always one, is that replay is never automatic. Three separate pieces have to line up before that greyed-out programme in the guide turns into a playing video, and most disappointment comes from assuming only one of them matters."
+   },
+   {
+    "type": "h",
+    "text": "What catchon tv catch up tv actually means",
+    "level": 2
+   },
+   {
+    "type": "p",
+    "text": "Catch-up, sometimes labelled replay, archive or timeshift in player menus, means the service has been quietly recording certain channels on its own servers. When you select a programme that finished an hour ago, or yesterday evening, the player requests that stored segment and streams it to you as if it were a video file. You can usually pause it. You can often jump forward and back in chunks. What you cannot do is replay a channel the service never archived in the first place, no matter how good your app looks. That last point deserves emphasis because it is where expectations go wrong. Catch-up is a per-channel feature, not a blanket promise covering every logo in the list. A service may archive its main entertainment, news and sports channels while leaving smaller regional or occasional channels live-only. Two channels sitting next to each other in the same category can behave completely differently when you scroll backwards. One opens yesterday's schedule without complaint. The other shows the old programme titles, because the guide data exists, yet offers nothing to play."
+   },
+   {
+    "type": "h",
+    "text": "Catch-up versus VOD, recording and start-over",
+    "level": 2
+   },
+   {
+    "type": "p",
+    "text": "Four different features get lumped together in sales talk, and separating them saves a lot of confusion. Catch-up is an archive of broadcasts you reach through the guide. VOD is a library of films and episodes you browse by title, poster and category, closer to Netflix in spirit. Recording is your own copy, made by your box or app onto storage you control. Start-over, a close cousin of catch-up, restarts the programme that is on right now rather than one from earlier today. The table below puts the differences side by side."
+   },
+   {
+    "type": "table",
+    "rows": [
+     [
+      "Feature",
+      "Who stores it",
+      "How you reach it",
+      "Typical limit"
+     ],
+     [
+      "Catch-up / replay",
+      "The provider archive",
+      "Scroll back in the EPG guide and select the aired programme",
+      "Only archived channels, and only inside the archive window"
+     ],
+     [
+      "VOD library",
+      "The provider library",
+      "Browse films and series by title, genre or search",
+      "Only titles the library carries, added on the provider schedule"
+     ],
+     [
+      "Recording",
+      "Your box, stick or network storage",
+      "Set a timer or press record on a live channel",
+      "Your storage size and whether the device was awake to record"
+     ],
+     [
+      "Start-over / timeshift",
+      "The provider archive",
+      "Restart the programme currently on air from its beginning",
+      "Usually the current programme only, on supported channels"
+     ]
+    ]
+   },
+   {
+    "type": "p",
+    "text": "Notice where the control sits in each row. With recording, you decide in advance and the copy is yours, adverts and all. With catch-up, the provider decided long before you sat down, both about which channels to archive and how long to keep them. That trade is usually worth it. You never have to remember a timer, and a programme you forgot about entirely is still sitting there after dinner. The price of that convenience is accepting the archive as it is, gaps included."
+   },
+   {
+    "type": "h",
+    "text": "How replay works from the programme guide",
+    "level": 2
+   },
+   {
+    "type": "p",
+    "text": "In most players the routine feels almost too simple. Open the TV guide, move left into earlier hours or back a day, find the programme, and look for a small clock or restart icon beside the title. That icon is the archive flag, the player's way of saying a stored copy exists. Select the programme and playback should begin from its scheduled start, sometimes with a few seconds of the previous show attached because broadcast timings are rarely tidy. Programmes that overran, live sport especially, can end abruptly if the archive cut was made to the printed schedule."
+   },
+   {
+    "type": "list",
+    "items": [
+     "Open the EPG guide and scroll left into earlier hours, or jump back a day if your player allows it.",
+     "Look for the clock, restart or archive icon next to the programme title before pressing play.",
+     "Select the programme and give the stream a few seconds; archive playback can start slower than live TV.",
+     "Use pause and the jump-forward control to move through the programme, and note where seeking stops working.",
+     "If the wrong show opens, check the device clock and timezone before blaming the archive."
+    ]
+   },
+   {
+    "type": "p",
+    "text": "TiviMate makes this particularly visual. Its guide lets you scroll left through the schedule, and programmes with archive copies carry a marker so you can see at a glance what is replayable. IPTV Smarters and similar players handle the same job through a catch-up section or a long-press on the channel, depending on version. The buttons differ. The principle does not. If the archive flag is absent, the player has nothing to request, and pressing harder on the remote will not change that."
+   },
+   {
+    "type": "h",
+    "text": "Which channels carry an archive, and which do not",
+    "level": 2
+   },
+   {
+    "type": "p",
+    "text": "Ask any honest provider which channels have replay and the answer is a list, not a slogan. Mainstream channels that people actually miss programmes on tend to come first: national broadcasters, big entertainment channels, news channels and the sports channels carrying evening fixtures. Niche, regional and pop-up channels are far less likely to be archived, partly because storage costs money and partly because hardly anyone replays them. A channel list running into the tens of thousands was never going to be archived end to end, and any claim otherwise should raise an eyebrow. Sports deserve a special mention because they are the programmes people most want back. Missing the first half of a football match and replaying it at half-time sounds perfect, yet live sport is also where archive cuts, overruns and rights restrictions bite hardest. A replay may start late, end before the final whistle in the recording window, or appear only after the broadcast finishes. News is the opposite case. The 18:00 bulletin watched at 21:00 is exactly what catch-up handles best: fixed length, predictable timing, no overrun drama. Test both kinds during your trial rather than judging the feature on one easy programme."
+   },
+   {
+    "type": "h",
+    "text": "How far back can you replay?",
+    "level": 2
+   },
+   {
+    "type": "p",
+    "text": "Here is the honest answer: it depends, and anyone quoting you a guaranteed window for every channel is guessing. Archive depth varies by provider, by channel and sometimes by programme type. One channel may keep several days, its neighbour far less, and a special event may vanish sooner than a daily soap. We are not going to promise a specific number of days for CatchON, because a promise like that would be invented. What we can say is how to find out: scroll back in the guide on the channels you care about and see where the archive icons stop."
+   },
+   {
+    "type": "h",
+    "text": "Why archive windows vary so much",
+    "level": 3
+   },
+   {
+    "type": "p",
+    "text": "Storage is the blunt reason. Recording hundreds of channels around the clock produces an enormous pile of video, and keeping it longer multiplies the cost. Rights play a part too, since some broadcasters restrict how long their programmes can be offered after transmission. Providers respond by archiving selectively and keeping windows as long as their budget and licences allow. That is why two services with similar channel lists can feel very different at 10pm when you go looking for last Tuesday. The guide tells the truth quickly, which is another argument for testing before paying."
+   },
+   {
+    "type": "h",
+    "text": "The player matters as much as the service",
+    "level": 2
+   },
+   {
+    "type": "p",
+    "text": "A provider can archive a channel perfectly and you will still see nothing if your player does not support catch-up for that playlist format. TiviMate is the name most people land on for a reason: its guide scrolling, archive markers and jump controls were built with replay in mind. IPTV Smarters class players also expose catch-up, though the route to it may hide behind a channel long-press or a separate menu. Older or very basic players may show live channels beautifully and ignore the archive entirely, leaving you convinced the feature does not exist. Before blaming the service, check three player settings. First, that catch-up or archive support is switched on if your app has such a toggle. Second, that the playlist was added in a format that carries archive information, since some login methods expose more than a bare channel list. Third, that the app is updated, because archive handling has improved a lot in recent versions of the popular players. Five minutes in the settings menu has rescued more replay attempts than any amount of reinstalling."
+   },
+   {
+    "type": "h",
+    "text": "The EPG does half the job",
+    "level": 2
+   },
+   {
+    "type": "p",
+    "text": "Catch-up lives or dies by guide data. The EPG tells your player what aired, when it started, and which stored segment to request. If the guide is stale, shifted or missing for a channel, replay breaks in confusing ways: titles that do not match the video, programmes that open halfway through, or a whole evening that appears unplayable. Our [CatchON TV EPG guide](/blog/catchon-tv-epg-guide) walks through refreshing guide data and reading the schedule properly, and it is worth doing that housekeeping before judging the archive itself."
+   },
+   {
+    "type": "p",
+    "text": "A manual EPG refresh is the first fix to try when yesterday's programmes look wrong. Players usually fetch guide data on a schedule, and a box that was unplugged for a weekend can wake up with holes exactly where you want to replay. Force the update, wait for it to finish rather than cancelling halfway, then scroll back again. If one channel's guide is consistently wrong while its neighbours are fine, that points to a data problem on that channel rather than your setup, and it is worth raising with support by name."
+   },
+   {
+    "type": "h",
+    "text": "The timezone trap that opens the wrong show",
+    "level": 2
+   },
+   {
+    "type": "p",
+    "text": "The strangest catch-up fault is also the most common: you select the 18:00 news and get the programme that aired at 19:00, or an hour of something you never asked for. Nine times out of ten the device clock or timezone is offset from the guide's expectation. A Firestick set to the wrong region, a TV that never updated after a house move, or a box ignoring daylight saving will shift every archive request by exactly that error. Live TV hides the problem because live is live. Replay exposes it instantly."
+   },
+   {
+    "type": "p",
+    "text": "Fix it at the device level, not in the player. Set the timezone to your actual location, switch the clock to automatic network time if the option exists, then restart the player so it picks up the change. Test with a programme whose start you can verify, a news bulletin with a clock on screen is ideal. If the offset is a neat thirty minutes rather than a full hour, check whether the guide source uses a different regional feed. Either way, do not pay for a long subscription while this is unresolved, because every replay will feel broken."
+   },
+   {
+    "type": "h",
+    "text": "Why a past programme is greyed out or will not play",
+    "level": 2
+   },
+   {
+    "type": "p",
+    "text": "A greyed-out title usually means the guide knows the programme existed but no archive copy is attached to it. The channel may not be archived at all, the programme may sit outside the window, or that particular broadcast was excluded. A programme that shows an archive icon yet fails to play is a different fault: the copy is promised but the stream errors, buffers forever, or drops back to the guide. The first case is a feature limit. The second is a technical problem worth troubleshooting, and telling them apart saves you chasing fixes that cannot work."
+   },
+   {
+    "type": "h",
+    "text": "Reading the archive icon per channel",
+    "level": 3
+   },
+   {
+    "type": "p",
+    "text": "Spend two minutes scrolling the guide with fresh eyes. Channels with replay show the clock or restart marker against past programmes consistently, hour after hour. Channels without it show bare titles. Mixed behaviour on one channel, icons on some programmes and not others, suggests selective archiving or a window boundary you have just crossed. That quick visual audit tells you more about what you are buying than any feature list, and it takes less time than reading one."
+   },
+   {
+    "type": "h",
+    "text": "Troubleshooting in the right order",
+    "level": 2
+   },
+   {
+    "type": "p",
+    "text": "When replay misbehaves, work through the causes in order instead of changing everything at once. Confirm the channel carries an archive flag on other programmes. Refresh the EPG and let the update complete. Check the device clock and timezone. Try a second archived channel to see whether the fault follows the channel or the whole service. Then try the same programme in a different player if you have one. Each step rules out a layer, and within ten minutes you usually know whether you are looking at a setting, a guide problem or a genuine gap in the archive."
+   },
+   {
+    "type": "p",
+    "text": "If you reach the end of that list, ask support a precise question: which channels carry replay, and is the channel you care about one of them? A precise question gets a useful answer. Asking why catch-up does not work, in general, gets a generic reply. Name the channel, the programme and the time it aired. That detail lets support check the archive rather than recite a script, and their answer tells you a lot about the service before money changes hands. Do this during the trial, not after a twelve-month payment."
+   },
+   {
+    "type": "h",
+    "text": "Adverts, skipping and seeking in replay",
+    "level": 2
+   },
+   {
+    "type": "p",
+    "text": "Can you fast-forward through the adverts? Sometimes, partly, and it depends on the player and the archive copy. Many players allow jump-forward in fixed steps, thirty seconds at a time, which is enough to hop over a break with a few presses. Others restrict seeking on certain channels, or the archive stream itself resists scrubbing and jumps back to where you started. There is no universal rule, and it can differ between two channels on the same service. Test it on a commercial channel during the trial if advert-skipping matters to you, because that is the only answer that counts for your setup."
+   },
+   {
+    "type": "p",
+    "text": "Pause behaviour is worth testing at the same time. A replay that pauses cleanly and resumes where you left it is genuinely useful for family viewing. One that restarts from the beginning after a long pause, or loses your place when the screensaver kicks in, will irritate you every single evening. These are small things. They are also the difference between a feature you use daily and one you abandon after a week."
+   },
+   {
+    "type": "h",
+    "text": "Picture quality in the archive",
+    "level": 2
+   },
+   {
+    "type": "p",
+    "text": "Replay quality generally mirrors the live channel it came from, since the archive is a recording of that broadcast. A channel that streams in HD live will usually replay in HD, and a weaker standard-definition channel will look just as soft yesterday as it did today. Occasionally an archive copy is stored at a lower bitrate to save space, which shows up as slight softness on fast movement, football being the obvious test. Judge it on a match or an action scene rather than a news studio, where almost anything looks sharp."
+   },
+   {
+    "type": "p",
+    "text": "Buffering in replay points somewhere else entirely. An archive stream is a file being served on demand, so repeated buffering usually means your connection, your Wi-Fi signal at the TV, or a busy server rather than the recording itself. Try the same programme at a quieter hour, and try a wired connection if the television allows it. If live channels play cleanly while every replay stutters, that pattern is worth reporting, because it separates your network from the archive delivery."
+   },
+   {
+    "type": "h",
+    "text": "Catch-up and the film library are different tools",
+    "level": 2
+   },
+   {
+    "type": "p",
+    "text": "People often ask whether catch-up makes the VOD library pointless. It does not, because they answer different questions. Catch-up answers what was on. The library answers what you feel like watching, organised by title with posters and episode lists, and our look at [CatchON TV movies and series](/blog/catchon-tv-movies-and-series) covers that side of the service. A film broadcast last night might be replayable through the guide for a while, yet the same film in the library stays put and starts at the exact first frame. Use the guide for missed broadcasts and the library for chosen viewing, and each feels effortless."
+   },
+   {
+    "type": "p",
+    "text": "Series viewing shows the split clearly. Miss Tuesday's episode of a weekly drama and catch-up rescues you before Friday's instalment. Want to start a series from episode one, three seasons deep, and only the library can help. Households that understand both tools stop feeling limited by either. Households that expect one to do the other's job end up annoyed at a feature that was never designed for the task."
+   },
+   {
+    "type": "h",
+    "text": "What to test during the free trial",
+    "level": 2
+   },
+   {
+    "type": "p",
+    "text": "The trial exists for exactly this kind of checking, and catch-up should be near the top of your list. Our [CatchON TV free trial](/blog/catchon-tv-free-trial) page explains how the twenty-four hours work. Use them deliberately: replay yesterday's news, scroll back on your main sports channel, test advert skipping on a commercial channel, and check the archive icons on the five channels your household watches most. Write down what worked. That little list is worth more than any feature claim, ours included."
+   },
+   {
+    "type": "p",
+    "text": "To start, message us on WhatsApp at +212 604 034 330 with 'hello catchon-tv-iptv.com, I want to start my 24-hour free trial.' and say which device and player you use, so the login details you receive suit your setup. Then run the replay tests while the trial clock is ticking rather than saving them for the final hour. If catch-up on your key channels works, you have learned something real. If it does not, you have learned it for free, which is rather the point."
+   },
+   {
+    "type": "h",
+    "text": "Prices, once the archive has proved itself",
+    "level": 2
+   },
+   {
+    "type": "p",
+    "text": "Only after the tests should money enter the conversation. Premium costs $19.99 for one month, $49.99 for three months, $79.99 for six months and $99.99 for twelve months on one device, with twelve-month multi-device plans at $159.99 for two devices, $224.99 for three and $269.99 for four. Basic costs $14.99 for one month, $24.99 for three months, $39.99 for six months and $59.99 for twelve months, with twelve-month plans at $109.99 for two devices, $159.99 for three and $199.99 for four. Same archive questions apply on either tier, so let your channel tests, not the price gap, drive the choice."
+   },
+   {
+    "type": "p",
+    "text": "A sensible route is a shorter first plan while your household settles into the guide, then a longer one once replay habits are proven. Twelve months is the cheapest way to watch, and it is also the longest time to live with a feature gap you spotted in week one and ignored. The trial plus a month of real evenings tells you nearly everything. After that, committing is a decision based on evidence rather than hope."
+   },
+   {
+    "type": "h",
+    "text": "Sensible expectations, honestly stated",
+    "level": 2
+   },
+   {
+    "type": "p",
+    "text": "Catch-up will not turn a live channel list into a complete on-demand archive of everything ever broadcast. Some channels will not be archived. Some programmes will fall outside the window. A match may start a minute late in the recording because the previous programme overran. None of that makes the feature a gimmick. On the channels that carry it, with an accurate guide and a player that supports replay, it quietly removes the oldest frustration in television: being in the wrong place when your programme aired."
+   },
+   {
+    "type": "p",
+    "text": "Judge it the way you would judge anything in the living room, by your own evenings. If the news, the soaps, the documentaries and the fixtures you actually watch are sitting in the guide waiting for you after dinner, catch-up has done its job. Test those channels first, ask precise questions about any gaps, and let the archive earn your subscription before you pay for a year of it."
+   },
+   {
+    "type": "p",
+    "text": "Photo: TV remote control in hand by Zunter, CC BY-SA 4.0, via Wikimedia Commons (commons.wikimedia.org/wiki/File:TV_remote_control_in_hand.jpg), cropped with keyword overlay added."
+   }
+  ],
+  "date": "2026-12-11",
+  "faq": [
+   {
+    "q": "What is catch up TV?",
+    "a": "Catch up TV, also called replay or archive, lets you watch a programme after it has aired by selecting it from the programme guide. The provider records certain channels on its servers, and your player streams that stored copy when you press play. Nothing needs to be recorded on your own box, but the channel must be archived by the service and your player must support catch-up for it to work."
+   },
+   {
+    "q": "How far back can I replay a programme?",
+    "a": "It varies by provider and by channel, so be wary of anyone guaranteeing a fixed window for every channel. Some channels keep several days of archive, others far less, and individual programmes can disappear sooner. The reliable test is scrolling back in your own guide on the channels you watch and seeing where the archive icons stop, ideally during a free trial before you pay."
+   },
+   {
+    "q": "Why is a past programme greyed out or refusing to play?",
+    "a": "A greyed-out title usually means the guide knows the programme aired but no archive copy exists for it, because the channel is not archived, the programme sits outside the window, or that broadcast was excluded. If an archive icon shows yet playback fails, refresh the EPG, check your device clock and timezone, and try another archived channel to see whether the fault is specific or general."
+   },
+   {
+    "q": "Is catch-up the same as VOD?",
+    "a": "No. Catch-up is a recording of broadcasts reached by scrolling back in the guide, and it only covers archived channels inside the archive window. VOD is a library of films and series episodes browsed by title, closer to Netflix, where titles stay available on the provider schedule. Catch-up rescues programmes you missed; the library is for choosing something to watch from scratch."
+   },
+   {
+    "q": "Can I fast-forward through adverts in a replay?",
+    "a": "Sometimes, and it depends on the player and the archive copy. Many players offer jump-forward in fixed steps, which hops over an advert break with a few presses, while some channels or streams restrict seeking altogether. There is no universal rule, so test advert skipping on a commercial channel during your trial if it matters to your household."
+   }
+  ],
+  "full": "catchon tv catch up tv",
+  "image": "/blog-catchon-42-catchon-tv-catch-up-tv.jpg",
+  "intent": "informational",
+  "keyword": "catchon tv catch up tv",
+  "metaDescription": "CatchON TV catch up TV explained: replay missed shows from the EPG archive, which channels carry it, player support, timezone fixes and trial tests first.",
+  "metaTitle": "CatchON TV Catch Up TV: Replay Missed Shows From Guide",
+  "quick": "Catch-up, or replay, means picking a programme that already aired from the EPG guide and playing it from the provider archive instead of a recording you made. It depends on three things lining up: the service archiving that channel, an accurate EPG, and a player that supports catch-up, such as TiviMate or the IPTV Smarters class. Not every channel or programme is archived and windows vary, so test replay on the channels you watch during the free trial.",
+  "slug": "catchon-tv-catch-up-tv",
+  "source": "manual",
+  "title": "CatchON TV Catch Up TV: Replay Missed Shows From the Guide"
  }
 ]
