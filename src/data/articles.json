@@ -9672,5 +9672,485 @@
   "slug": "catchon-tv-catch-up-tv",
   "source": "manual",
   "title": "CatchON TV Catch Up TV: Replay Missed Shows From the Guide"
+ },
+ {
+  "slug": "catchon-tv-subtitles",
+  "title": "CatchON TV Subtitles: Turn Them On, Fix Missing Captions",
+  "keyword": "catchon tv subtitles",
+  "full": "catchon tv subtitles",
+  "intent": "informational",
+  "metaTitle": "CatchON TV Subtitles: Turn On Captions and Fix Sync",
+  "metaDescription": "CatchON TV subtitles explained: where captions exist on live TV and VOD, how to switch language in your player, fix sync problems and test before you pay.",
+  "image": "/blog-catchon-43-catchon-tv-subtitles.jpg",
+  "date": "2026-12-12",
+  "source": "manual",
+  "quick": "catchon tv subtitles are not a single switch on the subscription. A film, episode or channel has to arrive with a subtitle track inside the stream, and the player on your TV or stick has to let you select that track during playback. Movies and series in the VOD library are the likeliest place to find language choices. Live channels often carry no selectable track at all, or show text burned into the picture. Test the exact titles you watch during the free trial.",
+  "blocks": [
+   {
+    "type": "p",
+    "text": "The dialogue drops to a mumble, somebody in the kitchen starts a kettle, and the one line that explained the whole plot slides past unheard. That small, familiar irritation is why people search for catchon tv subtitles before they pay for anything. They want to know whether captions will be there for a Spanish drama watched with English text, a late film watched quietly while a baby sleeps, or a football interview in a language they only half follow. The honest answer has two halves. Subtitles can work very well on the right title in the right player. They are also patchy by nature, because no subscription button can invent a text track that the source stream never carried in the first place. Understanding where the track comes from, and where you control it, saves a lot of poking at menus that were never going to help."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "What catchon tv subtitles actually depend on"
+   },
+   {
+    "type": "p",
+    "text": "Think of a subtitle track as a separate layer travelling inside the same stream as the picture and sound. A film file might carry English, Spanish and French text tracks alongside two audio tracks. Your player reads that list, shows you the choices, and lays the selected lines over the video at the right moments. Remove that layer at the source and the player has nothing to display, however polished its menus look. That is the first dependency, and it sits outside your living room. The second dependency is the player itself. TiviMate, the IPTV Smarters family and similar apps generally include a track picker during playback, while a basic player built into a television, or a stripped-down app on an older box, may play the default audio and ignore extra text tracks entirely. Same subscription, same film, two different results, purely because the app handling the stream differs. The third dependency is the type of content. A stored movie file is a finished object with fixed tracks. A live channel is a river of video captured as it airs, and whatever text the broadcaster included, if any, is what reaches you."
+   },
+   {
+    "type": "p",
+    "text": "That split explains most of the confusion in support chats and forum threads. One viewer reports perfect English subtitles on a series and cannot see the problem. Another opens a live news channel, finds no caption option, and concludes the service has no subtitles at all. Both can be telling the truth about what appeared on their screen. They were simply watching different kinds of streams through different players. A useful rule of thumb follows from that. Judge subtitles title by title and channel by channel, never as a blanket feature covering a whole catalogue. Ask about the specific films, series and channels you actually watch, because those are the only ones that will matter on a wet Tuesday evening when the dialogue gets quiet."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Live channels: the hardest place to find selectable text"
+   },
+   {
+    "type": "p",
+    "text": "Live television was built around broadcast captions, and broadcasters handle them in ways that do not always survive the journey into an IPTV stream. A channel may carry closed captions in its home market, yet the feed that reaches an IPTV playlist may have that caption data stripped out, converted, or left in a format your player cannot read. Some channels solve the problem from the other direction by burning subtitles straight into the picture. Foreign-language news segments, dubbed documentaries and certain film channels do this often. Burned-in text always shows, needs no menu, and cannot be switched off or resized. It also cannot be translated, because the words are part of the image itself, no different from a score graphic in the corner of a match. If you can read the text but find no subtitle option in the player, burned-in captions are the likely explanation."
+   },
+   {
+    "type": "p",
+    "text": "Sports and news deserve a special mention because expectations run high there. A live match rarely offers selectable subtitles in several languages, since commentary is produced in real time and captioning it live is a specialised job. Press conferences and studio interviews may carry captions on the original broadcast while the IPTV feed carries none. None of that makes the channel broken. It reflects how live feeds are assembled. If captions on live channels are essential for hearing reasons rather than a preference, treat that as a test-first requirement, not a detail to check after paying. Open the exact news, film and sports channels you rely on during the trial, at the hours you normally watch, and see what text, if any, appears. A channel that shows nothing at trial time will not grow a subtitle track because a payment went through."
+   },
+   {
+    "type": "table",
+    "rows": [
+     [
+      "Content type",
+      "Subtitle likelihood",
+      "Where you control it",
+      "What to expect"
+     ],
+     [
+      "Live channels",
+      "Low to mixed",
+      "Player track menu, if a track exists",
+      "Often no selectable track, or text burned into the picture"
+     ],
+     [
+      "VOD movies",
+      "Highest of the three",
+      "Player audio and subtitle picker during playback",
+      "Language choices on many titles, never guaranteed on every film"
+     ],
+     [
+      "VOD series episodes",
+      "Good on many shows",
+      "Player track picker, episode by episode",
+      "Tracks can vary between seasons and even between episodes"
+     ],
+     [
+      "Catch-up or replay",
+      "Similar to the live channel",
+      "Player track menu during archive playback",
+      "Whatever the original broadcast feed carried, nothing extra added"
+     ],
+     [
+      "External .srt file",
+      "Rare on TV players",
+      "Player feature, where supported at all",
+      "Mostly a computer or advanced-player option, not a TV staple"
+     ]
+    ]
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Movies and series: where subtitles are most likely"
+   },
+   {
+    "type": "p",
+    "text": "The on-demand library is where subtitle hunting usually pays off. A stored film or episode can carry several text tracks, and popular international titles are the strongest candidates: a Korean thriller with English and Spanish options, a French series with English text, an English-language film with subtitles for viewers who prefer reading along. The library side of the service is covered in [CatchON TV movies and series](/blog/catchon-tv-movies-and-series), and the same browsing habits apply here. Search for the exact title, start playback, then open the track menu rather than trusting a poster or a category label. Posters rarely promise subtitle languages, and a title page that mentions nothing may still hide three tracks inside the stream. The reverse also happens. A film that had English subtitles in one version can be replaced by a different encode with none, because libraries refresh files over time. That is another reason to test with your own watchlist instead of a stranger's screenshot."
+   },
+   {
+    "type": "p",
+    "text": "Series add one wrinkle that films do not. Episodes are separate files, often gathered from separate sources, so subtitle availability can change mid-season. The first four episodes of a drama might offer English and Arabic text while episode five offers nothing, or offers a track labelled with the wrong language. Players sometimes remember your last subtitle choice and apply it to the next episode automatically, which feels magical when it works and baffling when the remembered track does not exist in the new file. If subtitles vanish between episodes, open the picker before assuming the show lost them. The track may simply need selecting again, or the new episode may carry its languages in a different order. A quick check takes ten seconds and settles the question properly."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Turning subtitles on inside the player"
+   },
+   {
+    "type": "p",
+    "text": "Menu layouts differ between apps and versions, so treat the steps below as the common pattern rather than a promise about one exact screen. The principle holds across TiviMate, IPTV Smarters class players and most rivals: subtitle selection lives in the playback controls, not in the channel list and not in the subscription settings. Start the film, episode or channel first. Bring up the on-screen controls with the OK button or a tap, then look for a speech-bubble, CC or audio-track icon, or a settings cog inside the player bar. Some players hide the picker behind a long press of OK, or behind the menu button on the remote while video is playing. Inside, you should see two lists, one for audio tracks and one for subtitle tracks, each showing language names or codes. Pick the language you want, back out, and give the stream a few seconds. Lines appear with the next piece of dialogue, so a silent opening scene can make a working track look broken for half a minute."
+   },
+   {
+    "type": "list",
+    "items": [
+     "Start playback of the exact film, episode or channel you want to check, and let the picture settle for a few seconds.",
+     "Open the playback controls with OK, a tap, a long press of OK, or the remote menu button, depending on your player.",
+     "Look for the CC, speech-bubble, audio-track or settings icon inside the player bar, not in the main app settings.",
+     "Open the subtitle list and note every language offered; an empty list or a lone Off entry means the stream carries no track.",
+     "Select your language, return to the video, and wait for the next line of dialogue before judging whether it worked.",
+     "Repeat the check on a live channel and a series episode, since each type of stream behaves differently."
+    ]
+   },
+   {
+    "type": "p",
+    "text": "Television hardware adds its own layer to this. A smart TV running a player app directly may handle track selection differently from a Firestick or Android box plugged into the same screen, and older sets can struggle with formats that newer ones shrug off. The setup differences are worth knowing before you blame the subscription, and [CatchON TV on Smart TV](/blog/catchon-tv-on-smart-tv) walks through that side of things. A practical approach is to test subtitles on the device you will actually watch on, in the chair you will actually sit in. A phone test proves the track exists in the stream. It does not prove your television app will show it, and the television is where the film night happens."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Changing subtitle language and audio together"
+   },
+   {
+    "type": "p",
+    "text": "Audio and subtitle choices work as a pair, and thinking about them together opens up combinations people forget to try. A film might offer original-language audio with English subtitles, English dubbed audio with no text, or dubbed audio with subtitles that follow the original script rather than the dub. That last pairing explains a classic complaint: the words on screen do not match the words being spoken. Nothing is faulty. The subtitle track was translated from the original dialogue, while the dub was rewritten to fit mouth movements and timing, so the two drift apart in wording while staying close in meaning. If the mismatch bothers you, switch to original audio with subtitles, or turn text off and keep the dub. Foreign series watched by language learners often benefit from the opposite trick, original audio plus subtitles in that same language, turning an evening episode into listening practice with a safety net."
+   },
+   {
+    "type": "p",
+    "text": "Language labels inside track lists can be sloppy, so a little detective work sometimes helps. Tracks may appear as eng, spa, fre or ara codes, as full names, or occasionally as plain numbers with no label at all. An unlabelled track is still worth selecting once to see what language appears. Forced subtitles are another quiet category: they translate only signs, letters and short foreign-language passages inside a film whose main dialogue is already in your language. A forced track can look like subtitles that barely work, showing one line every ten minutes, when in fact it is doing exactly its job. If you want every line captioned, choose the full track rather than the forced one where both are listed. Hearing-impaired tracks, often marked SDH or CC, add sound descriptions such as door slams and music cues alongside dialogue, which some viewers love and others find busy."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Text size, position and background"
+   },
+   {
+    "type": "p",
+    "text": "Readable subtitles involve more than language choice. Small white text over a bright snowy scene disappears, and large text parked over faces annoys everyone. Players vary widely here. Some offer subtitle size, colour, background opacity and vertical position in their settings, sometimes under a subtitles or appearance section, sometimes only inside the playback menu. Others fix the style and give you no say at all. If reading comfort matters, check these options while a film is playing and again in the main settings, since the two places do not always mirror each other. A dark background box behind the text helps enormously on bright scenes, even if it looks less elegant in screenshots. Position controls help when a news ticker or sports score bar occupies the bottom of the screen and the captions land right on top of it. None of these settings can create a missing track, but they decide whether an existing track is pleasant to read for two hours."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "When subtitles are missing, wrong or out of sync"
+   },
+   {
+    "type": "p",
+    "text": "Missing subtitles have a short list of usual causes, and working through it in order beats random menu diving. First, confirm the stream carries a track at all by opening the picker; an empty list ends the investigation honestly. Second, check you selected a track rather than leaving the picker on Off, which sounds obvious and catches everyone once. Third, try the same title in a different player if you have one, because a track one app ignores may appear in another. Fourth, restart playback from the beginning, since joining a stream mid-way occasionally leaves the player without the full track list. Wrong-language subtitles usually mean the picker holds several tracks and the default choice was not yours, or the label lied. Cycle through the list and watch a line or two from each before giving up on the title."
+   },
+   {
+    "type": "p",
+    "text": "Sync problems feel worse than missing text because the lines actively mislead you. Subtitles running a few seconds early or late can come from the track itself, from a player struggling to keep up, or from a stream that stuttered and never quite recovered its timing. Some players offer a subtitle delay or offset control, nudging text forward or back in small steps; where yours has one, adjust during a dialogue-heavy scene and judge by a door slam or a short sharp line. Where no offset control exists, pausing for ten seconds and resuming, or restarting the title, often resynchronises things. Repeated stutter points at the connection or the device rather than the text track, and the checks in [CatchON TV buffering fix](/blog/catchon-tv-buffering-fix) cover that side. A track that is badly out of sync from the first scene and never improves is probably a poor track baked into that file, and no setting at your end will fully rescue it."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Closed captions and subtitles are not the same thing"
+   },
+   {
+    "type": "p",
+    "text": "The terms get swapped constantly, yet they describe different jobs. Subtitles translate or transcribe dialogue, mainly for viewers who can hear but need the words in another language, or who simply read faster than actors mumble. Closed captions, the CC of broadcast television, are built for deaf and hard-of-hearing viewers: they include dialogue plus speaker identification and meaningful sounds, a phone ringing off-screen, music swelling, a crowd roaring. In North American broadcasting, captions travel as data tied to the broadcast signal and are decoded by the television. In an IPTV stream, that broadcast caption data may not be present at all, while a subtitle track inside a film file is a separate thing entirely. Pressing the CC button on a TV remote controls the television's broadcast caption decoder. It does nothing for a subtitle track inside an app, which is why that button so often appears broken during IPTV playback. The control you want lives in the player, every time."
+   },
+   {
+    "type": "p",
+    "text": "This distinction matters most for households where captions are a necessity rather than a nicety. A service can honestly offer subtitles on much of its film library while offering nothing reliable on live channels, and for a deaf viewer who watches live news and sport, that gap is the whole story. There is no shame in a service failing that test; there is only a problem if the gap is discovered after paying for a year. Put live channels at the top of the trial checklist, watch them at normal hours, and treat the result as decisive. If the text you need is not there during the trial, a longer subscription will not change the underlying feeds."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Loading your own .srt file: possible, rarely practical on TV"
+   },
+   {
+    "type": "p",
+    "text": "On a computer, pairing a video with a separate .srt subtitle file is routine, and people naturally ask whether the same trick works on the television. Occasionally it does. A few advanced players can load an external subtitle file from local storage or a network share, and then the offset controls become genuinely useful for lining the text up. On typical TV and stick players, though, external subtitle loading is rare, fiddly, or absent, and matching a downloaded file to the exact cut of a streamed film is guesswork: a different edit or frame rate throws timing off very quickly. Treat .srt support as a bonus feature of a specific player you already own, never as the plan that makes a subscription workable. If a film needs subtitles and the stream carries none, the realistic options are a different version of the title, a different title, or accepting the gap."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "Test subtitles properly during the free trial"
+   },
+   {
+    "type": "p",
+    "text": "The trial exists for exactly this kind of question, and a focused half hour settles more than a week of reading opinions. Pick three films you genuinely plan to watch, two series you follow, and the live channels your household leaves on. On your real television or stick, open each one, bring up the track picker, and write down what languages appear. Check size and background options while dialogue is on screen. Watch a scene with quiet speech and a scene with overlapping voices. If a second language matters in your home, test that track too, alongside English. This small ritual turns a vague hope into knowledge, and it costs nothing beyond the evening you were going to spend watching anyway. To start, message WhatsApp +212 604 034 330 with: hello catchon-tv-iptv.com, I want to start my 24-hour free trial. Then run the checks before the clock runs down, while the answers can still change your decision."
+   },
+   {
+    "type": "p",
+    "text": "Price only enters the picture once the subtitle test passes, and the numbers are plain enough to compare calmly. Premium runs $19.99 for one month, $49.99 for three months, $79.99 for six months and $99.99 for twelve months on one device, with twelve-month multi-device options at $159.99 for two devices, $224.99 for three devices and $269.99 for four devices. Basic sits lower: $14.99 for one month, $24.99 for three months, $39.99 for six months and $59.99 for twelve months, plus $109.99, $159.99 and $199.99 for twelve months across two, three and four devices. A household that watches films together in two languages may value the wider library enough to choose Premium, while a single viewer who mostly follows live channels may find Basic sufficient, provided the channels they need behaved during the trial. Either way, let the subtitle evidence lead and the price follow, not the reverse."
+   },
+   {
+    "type": "h",
+    "level": 2,
+    "text": "The short version before you pay"
+   },
+   {
+    "type": "p",
+    "text": "Subtitles on this kind of service are a property of individual streams and individual players, not a badge stamped across the whole catalogue. Films and series give you the best odds, live channels the weakest, and burned-in text sits outside your control entirely. The track picker inside your player is the only menu that matters, the CC button on the remote is a red herring, and sync or size controls depend on the app you chose. None of that is a reason to avoid the service. It is a reason to test it like you mean it: your titles, your channels, your television, your languages. Viewers who run that check during the free trial rarely feel misled afterwards, because they bought exactly what they had already seen working on their own screen."
+   },
+   {
+    "type": "p",
+    "text": "Featured photo: cinema screen at Kino Museum Tübingen by Dktue, CC0 1.0 via Wikimedia Commons (commons.wikimedia.org/wiki/File:Saal_1_des_Kino_Museum_in_T%C3%BCbingen.jpg), cropped with keyword overlay."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Does CatchON TV have subtitles?",
+    "a": "Often, on the right content. Movies and series in the VOD library are the most likely to carry selectable subtitle tracks in several languages, while live channels frequently carry none or show text burned into the picture. Availability depends on the individual stream and on your player supporting track selection, so check the exact titles and channels you watch during the free trial rather than assuming blanket coverage."
+   },
+   {
+    "q": "Why are there no subtitles on live channels?",
+    "a": "Live feeds are captured as they air, and broadcast caption data often does not survive into an IPTV stream, or arrives in a format players cannot read. Some channels burn subtitles into the picture instead, which always shows but cannot be switched off, resized or translated. If the player track list is empty on a live channel, that stream simply carries no selectable text track."
+   },
+   {
+    "q": "How do I change the subtitle language?",
+    "a": "Start playback, open the player controls with OK, a tap, a long press of OK or the remote menu button, then find the CC, speech-bubble or audio-track icon. Open the subtitle list, choose your language, and wait for the next line of dialogue. Audio tracks sit in the same menu, so you can pair original audio with subtitles or switch to a dubbed track instead."
+   },
+   {
+    "q": "Why are my subtitles out of sync, and how do I fix them?",
+    "a": "Sync drift can come from the track itself, a struggling player, or a stream that stuttered and lost timing. If your player offers a subtitle delay or offset control, nudge the text during a dialogue-heavy scene. Otherwise pause briefly and resume, or restart the title. A track that is badly wrong from the first scene is probably a poor file, and settings will not fully rescue it."
+   },
+   {
+    "q": "What is the difference between closed captions and subtitles?",
+    "a": "Subtitles transcribe or translate dialogue. Closed captions are broadcast text built for deaf and hard-of-hearing viewers, adding speaker names and sound descriptions, and they are decoded by the television from broadcast data. In IPTV playback the TV remote CC button usually does nothing, because subtitle tracks live inside the stream and are controlled from the player menu instead."
+   }
+  ]
+ },
+ {
+  "blocks": [
+   {
+    "text": "The match kicks off while you are still on the road, the film starts during dinner, and the one documentary you actually wanted lands on a channel you rarely open. That is the moment people start asking about catchon tv recording, usually expecting something like the record button on an old cable box or a cloud library that quietly keeps everything. IPTV does not work quite that way. There is no button on the subscription itself and no provider-side vault where your programmes pile up waiting for you. Recording happens at your end, inside the player app, on storage attached to your own device. Once that distinction sinks in, the rest becomes much easier to judge: which apps can record, how much space a football match eats, why a timer sometimes produces an empty file, and why recording one channel while watching another can suddenly demand a bigger plan. Get those pieces right and recording is genuinely useful. Assume it behaves like a satellite DVR and you will be disappointed by Friday.",
+    "type": "p"
+   },
+   {
+    "level": 2,
+    "text": "What catchon tv recording actually means",
+    "type": "h"
+   },
+   {
+    "text": "A recording is a local copy of a live stream, saved as a video file while the channel plays. Your player opens the channel, writes the incoming picture and sound to a folder you chose, and keeps writing until the timer ends or you press stop. Playback later is just a file on your box, stick, USB drive or home network share. Nobody else stores it, nobody can restore it if the drive dies, and it will not appear on your phone the next morning unless you deliberately put it somewhere shared. That local nature cuts both ways. You keep the programme for as long as you want, with no archive window expiring after a few days, and you can skip adverts with the seek bar like any other file. The price of that control is responsibility: storage, power and timers are all yours to manage.",
+    "type": "p"
+   },
+   {
+    "text": "It helps to separate recording from its two neighbours before going further. Catch-up, covered in our [CatchON TV catch up TV](/blog/catchon-tv-catch-up-tv) explainer, is an archive kept by the provider on selected channels, reached by scrolling backwards in the guide. VOD is a library of films and series you browse by title. Recording is neither. It only captures what you told it to capture, on the channel you picked, at the time it aired. If the timer was never set, there is nothing to recover afterwards unless catch-up happens to cover that channel. People who grew up with Sky+ or a TiVo sometimes expect every channel to be buffered and searchable after the fact. A basic IPTV player does none of that. It records when asked, and otherwise the broadcast simply passes by.",
+    "type": "p"
+   },
+   {
+    "level": 2,
+    "text": "Recording lives in the player, not the subscription",
+    "type": "h"
+   },
+   {
+    "text": "Your subscription supplies the channels. The player decides what you can do with them. That split explains a puzzle that catches many new users: the same login records happily on an Android TV box in the living room, then offers no record button at all on the Samsung TV in the bedroom. Nothing changed about the account. The app changed. Some players were built with recording as a headline feature, complete with timers, padding and a recordings library. Others were built to be simple channel browsers and never grew those tools. A few sit in between, offering a record button that only works while you stay on the channel, which is fine for pausing a film and useless for a match tomorrow night.",
+    "type": "p"
+   },
+   {
+    "text": "So the first question is never whether the service allows recording in some abstract sense. The practical questions are narrower. Does your player support scheduled recording? Where will the files go? Will the device still be awake at kick-off? Does your plan have a spare connection for the timer to use? Answer those four honestly and you know whether recording will work in your house. Skip them and you end up testing the feature for the first time on the one programme you cared about, which is exactly how most failed-recording stories begin.",
+    "type": "p"
+   },
+   {
+    "level": 2,
+    "text": "The usual route: TiviMate Premium on Android TV or Firestick",
+    "type": "h"
+   },
+   {
+    "text": "For most households the recording route runs through TiviMate on an Android TV box, a Google TV device or an Amazon Firestick. The free version is a capable player, but recording and scheduled timers sit behind TiviMate Premium, which is a paid upgrade bought through the app. Prices and licence terms have changed over the years and guides online disagree with each other, so check the current price inside the app itself rather than trusting a forum post from two seasons ago. What matters here is the capability, not the exact figure: Premium is the version that lets you point recordings at a folder, set timers from the guide and manage finished files without leaving the sofa.",
+    "type": "p"
+   },
+   {
+    "text": "Setup order matters more than people expect, and skipping the first step is the classic cause of a timer that fires into nothing. Work through it once, properly, before the programme you care about is anywhere near the schedule.",
+    "type": "p"
+   },
+   {
+    "items": [
+     "Open TiviMate settings and choose the recording folder first, on internal storage, a USB drive or a network share your device can actually write to.",
+     "Grant the storage permission Android asks for; without it the app may see the folder yet fail the moment it tries to save a file.",
+     "Record two minutes of any live channel as a test, stop it, and play the file back from the recordings section.",
+     "Check the finished file size so you can judge how many hours your free space really holds.",
+     "Set a short scheduled timer from the guide, leave the device alone, and confirm the recording starts and stops by itself.",
+     "Turn off any sleep or battery-saving option that puts the app or the whole device to sleep between programmes."
+    ],
+    "type": "list"
+   },
+   {
+    "text": "That ten-minute rehearsal sounds dull, and it is, right up until it saves a cup final. A test recording proves the folder is writable, the permission stuck, and playback works with your remote. A test timer proves the guide data, the clock and the wake behaviour all agree with each other. If either test fails on a random Tuesday afternoon news bulletin, you have time to fix it. If the first real attempt is a derby you planned your evening around, the same failure feels like betrayal instead of a settings problem.",
+    "type": "p"
+   },
+   {
+    "level": 2,
+    "text": "Instant record, scheduled timers and padding for live sport",
+    "type": "h"
+   },
+   {
+    "text": "Instant recording is the simple half. While a channel is playing, open the player controls and press record. TiviMate starts saving from that moment, not from the beginning of the programme, so joining a film twenty minutes late gives you a file that starts twenty minutes in. It suits the situation where you are watching something, realise you have to leave, and want the rest kept. Scheduled recording is the more valuable tool. In the programme guide, long-press the show you want and choose the record option; the timer is tied to that guide entry, with its channel, start and finish. That is where an accurate, up-to-date guide stops being a nicety and becomes load-bearing, which is why our [CatchON TV EPG guide](/blog/catchon-tv-epg-guide) is worth reading before you trust timers with anything important. An empty or shifted guide produces timers on the wrong programme, or no timer at all.",
+    "type": "p"
+   },
+   {
+    "text": "Live sport needs padding, and forgetting it is a rite of passage. Broadcasters schedule a match for two hours, then extra time, penalties, a trophy lift and twenty minutes of pundits arguing push the real finish well past the guide slot. If your timer stops at the printed end time, your recording stops with it, sometimes mid-shootout. TiviMate lets you add extra minutes before and after a scheduled recording; use them generously for football, boxing and anything weather-dependent like tennis or golf. A few minutes of padding at the start also covers channels that begin a programme slightly early. Storage is cheap compared with missing the winning goal, and you can delete the padding with the file afterwards.",
+    "type": "p"
+   },
+   {
+    "level": 2,
+    "text": "How much storage a recording really uses",
+    "type": "h"
+   },
+   {
+    "text": "File size follows bitrate, and bitrate varies by channel, by programme and sometimes by time of day. A news channel with a static studio uses far less data than a football match full of fast camera pans and crowd detail. Treat every figure below as a rough estimate for planning, not a promise about any particular channel. Standard definition is light, high definition is the middle ground most people record, and 4K sports channels are where drives fill up in a hurry. The honest way to plan is to record an hour of the kind of channel you actually watch, check the file, and do your own arithmetic from there.",
+    "type": "p"
+   },
+   {
+    "rows": [
+     [
+      "Channel quality",
+      "Rough estimate per hour",
+      "Two-hour match, approx.",
+      "What it suits"
+     ],
+     [
+      "SD",
+      "0.5 to 1 GB",
+      "1 to 2 GB",
+      "News, older series, small internal storage"
+     ],
+     [
+      "HD 720p",
+      "1.5 to 3 GB",
+      "3 to 6 GB",
+      "Everyday recording on a modest USB drive"
+     ],
+     [
+      "Full HD 1080p",
+      "3 to 6 GB",
+      "6 to 12 GB",
+      "Main sports and film channels, needs real space"
+     ],
+     [
+      "4K UHD",
+      "8 to 18 GB or more",
+      "16 to 36 GB or more",
+      "Showpiece matches only, external or network storage"
+     ]
+    ],
+    "type": "table"
+   },
+   {
+    "text": "Those ranges explain why internal storage disappears so fast. A streaming stick might show a few gigabytes free once apps and caches have taken their share, which is one HD film and then a warning message. A 128 GB USB drive, by contrast, holds a sensible library of matches and series episodes, and a network share on a home computer or NAS removes the ceiling almost entirely, provided the connection stays up during recording. Whatever you choose, leave headroom. A drive that is nearly full does not degrade gracefully; the recording simply stops, or fails to start, and the file you wanted is the one that suffers. Deleting watched programmes weekly is boring housekeeping that prevents the most predictable failure of all.",
+    "type": "p"
+   },
+   {
+    "level": 2,
+    "text": "A recording still counts as a connection",
+    "type": "h"
+   },
+   {
+    "text": "Here is the rule that surprises people most: while a timer records, it is watching that channel, as far as your plan is concerned. The stream is open, data is flowing, and one connection is occupied for the whole recording. On a single-device plan, that means the television cannot casually open a different channel at the same time. One of the two streams will lose, and it is often the recording, silently, while the live picture in front of you looks perfectly healthy. You find out at midnight when the file turns out to be eleven minutes long. Households that record sport while someone else watches a film need a plan with room for both, which is the subject of our [CatchON TV multi device](/blog/catchon-tv-multi-device) breakdown.",
+    "type": "p"
+   },
+   {
+    "text": "The current prices make that decision concrete rather than theoretical. Premium runs $19.99 for one month, $49.99 for three months, $79.99 for six months and $99.99 for twelve months on a single device, with twelve-month multi-device options at $159.99 for two devices, $224.99 for three and $269.99 for four. Basic sits lower: $14.99 monthly, $24.99 for three months, $39.99 for six and $59.99 for a year, with two devices at $109.99, three at $159.99 and four at $199.99 on the annual multi-device plans. If recording while watching something else is a weekly habit rather than a rare clash, the two-device annual option is usually the point where the maths stops hurting, because a single ruined recording of a match you cared about costs more in irritation than the difference spread across a year.",
+    "type": "p"
+   },
+   {
+    "level": 2,
+    "text": "Devices that cannot record, and the Firestick storage trap",
+    "type": "h"
+   },
+   {
+    "level": 3,
+    "text": "Smart TVs, Apple TV and phones",
+    "type": "h"
+   },
+   {
+    "text": "Plenty of perfectly good ways to watch IPTV cannot record at all, and it is better to know before buying a plan around timers. Most Smart TV player apps for Samsung, LG and similar sets focus on live channels and VOD browsing; scheduled recording to the television's own storage is generally not offered, and the set switching itself off at night would kill timers anyway. Apple TV and iOS players face platform restrictions on background activity and file handling, so recording features are rare to nonexistent there. Phone and tablet apps sometimes offer a record button, but a phone that locks, sleeps or leaves the house with you is a poor DVR. None of this makes those devices bad for watching. It simply means recording households should put an Android TV box or Firestick on the main television and treat the other screens as viewing-only.",
+    "type": "p"
+   },
+   {
+    "level": 3,
+    "text": "Firestick internal storage and USB options",
+    "type": "h"
+   },
+   {
+    "text": "The Firestick deserves its own warning because it is the device most people already own. It can run TiviMate and it can record, but its internal storage is small and shared with every app, cache and thumbnail on the stick. One long HD recording can fill what is left. The usual fixes are a USB drive through an OTG adapter that also keeps power connected, or recording to a network share elsewhere in the house. Both work, both need testing before match day, and both can introduce their own quirks: a cheap USB stick that overheats and drops off the bus, a computer that sleeps and takes its shared folder with it. An Android TV box with a proper USB port and more internal space avoids much of this fiddling, which is why dedicated recording setups tend to drift that way over time.",
+    "type": "p"
+   },
+   {
+    "text": "Power behaviour matters as much as storage. The device must stay powered and awake enough for the timer to fire and the stream to keep flowing. A stick plugged into a television USB port loses power when the TV switches off, taking your evening timer with it; use the wall adapter instead. Sleep timers, eco modes and aggressive battery savers on some boxes can suspend the app between programmes. None of these settings announce themselves as recording killers. They just quietly do their job at 19:45, fifteen minutes before kick-off, and leave you with a recordings folder that is emptier than your expectations.",
+    "type": "p"
+   },
+   {
+    "level": 2,
+    "text": "Recording versus catch-up versus VOD",
+    "type": "h"
+   },
+   {
+    "text": "Choosing the right tool saves both storage and disappointment. If a channel carries catch-up and you only missed yesterday's episode, replay from the guide is effortless: no timer, no file, no space used, as long as you watch inside the archive window. If the film or series sits in the VOD library, pressing play there beats recording a broadcast with adverts in it. Recording earns its place where those two cannot help: channels without an archive, live sport you want to keep or watch days later, programmes you suspect will vanish from catch-up before the weekend, or anything you want to pause, rewind and rewatch on your own schedule without a window ticking down. Think of catch-up as a safety net, VOD as a shelf, and recording as your own box of tapes. Each covers gaps the others leave.",
+    "type": "p"
+   },
+   {
+    "text": "There is also a quality angle people overlook. A recording is exactly as good as the stream was at the time, warts and all. If the connection stuttered during the second half, the file stutters in the same places forever. Catch-up and VOD playback, being served as stored files, can often be paused and resumed more gracefully, and a bad evening for your broadband does not permanently scar them. On the other hand, a recording never expires, never rotates out of a library, and never depends on the provider keeping an archive for that channel. For a cup final you might rewatch in five years, that permanence is the whole point. For last night's soap episode, it is effort spent for nothing.",
+    "type": "p"
+   },
+   {
+    "level": 2,
+    "text": "When a recording fails: the usual suspects",
+    "type": "h"
+   },
+   {
+    "text": "Failed recordings are rarely mysterious once you check in the right order. Start with the folder: was the USB drive still mounted, does the app still hold storage permission after an update, and is there actually free space left? Android updates and app reinstalls have a habit of resetting permissions that worked for months. Next, look at the guide. If the EPG was empty or the programme times had shifted, the timer may have recorded the wrong slot or never been created. Then count connections: did someone open the same account on another screen during the recording, pushing the timer's stream off the plan limit? Finally, interrogate the device itself. Sleep settings, a television cutting USB power, a network share on a computer that went to bed, a router reboot at the wrong moment: all of them produce the same empty folder with different fingerprints.",
+    "type": "p"
+   },
+   {
+    "text": "Work through that list before changing anything drastic, and change one thing at a time, testing with a short timer after each fix. Swapping players, reinstalling apps and reformatting drives in a single frustrated evening usually destroys the evidence and sometimes the recordings you already had. A calmer habit helps too: glance at the recordings folder the morning after an important timer, while catch-up might still rescue the programme if the file is missing. Discovering the failure three days later, after the archive window closed, turns a recoverable annoyance into a permanent loss. Five seconds of checking is cheap insurance.",
+    "type": "p"
+   },
+   {
+    "level": 2,
+    "text": "Habits that make recording boring, in a good way",
+    "type": "h"
+   },
+   {
+    "text": "Reliable recording is mostly routine. Keep the guide updated so timers land on the right programmes. Pad live events without being asked. Keep a healthy slab of free space instead of running the drive at the edge. Leave the box on its wall adapter, awake, with sleep features tamed. Delete or archive watched files before the folder becomes a junk drawer. None of that is glamorous, and all of it is the difference between a household that trusts its timers and one that treats every recording as a coin flip. The technology itself, a player writing a stream to a folder, is simple. The failures come from the edges: power, space, permissions and people opening streams on other screens.",
+    "type": "p"
+   },
+   {
+    "text": "It is also worth deciding what recording is for in your house before spending money around it. Occasional timers for a weekly match need little more than a Firestick, a USB drive and a plan that tolerates the clash with whatever else is on. A household recording several channels a night, keeping whole series and watching on multiple screens is building a small DVR and should budget like it: a proper Android TV box, generous storage and a multi-device plan. Matching the setup to the habit keeps you from overspending on the first pattern and underbuilding for the second, which are the two expensive ways to get this wrong.",
+    "type": "p"
+   },
+   {
+    "level": 2,
+    "text": "Test recording during the free trial",
+    "type": "h"
+   },
+   {
+    "text": "The sensible moment to discover whether recording works in your living room is before you have paid for a year of anything. Use the 24-hour free trial as a rehearsal: install TiviMate, set the recording folder, grant the permission, run an instant recording, set a short timer from the guide, and try recording one channel while watching another to see exactly how your plan size behaves. Check the file sizes against your free space. Leave the device alone and confirm the timer fires without you babysitting it. An evening of that tells you more than any feature list, because it tests your box, your storage, your guide data and your household's viewing clashes all at once.",
+    "type": "p"
+   },
+   {
+    "text": "To start that test, message WhatsApp on +212 604 034 330 with: hello catchon-tv-iptv.com, I want to start my 24-hour free trial. Ask for the trial, then put recording through its paces on the device you actually plan to use, not a spare phone. If timers fire, files play back and the connection limits suit your evenings, you have a setup worth paying for. If your main screen turns out to be a Smart TV app with no record button, you have learned that for free, and you can decide whether an Android TV box belongs in the budget before committing to a longer plan.",
+    "type": "p"
+   },
+   {
+    "type": "p",
+    "text": "Featured photo: external hard drives by Shixart1985 / Nenad Stojković, CC BY 2.0 via Wikimedia Commons (commons.wikimedia.org/wiki/File:Three_external_hard_drives_are_stacked_on_a_wooden_table.jpg), cropped with keyword overlay."
+   }
+  ],
+  "date": "2026-12-12",
+  "faq": [
+   {
+    "a": "Yes, but through your player rather than a built-in cloud DVR. On Android TV or Firestick, TiviMate Premium can record a live channel to internal, USB or network storage, instantly or from a timer set in the programme guide. The device must stay powered and awake, and you need to choose a recording folder and grant storage permission first. Many Smart TV, Apple TV and iOS players cannot record at all, so the app and device decide what is possible.",
+    "q": "Can I record live TV with CatchON TV?"
+   },
+   {
+    "a": "Yes. While a timer is recording, that stream counts against your plan just like a television watching live. On a single-device plan, opening a different channel elsewhere can interrupt the recording or block the second screen. If your household regularly records one programme while watching another, choose a two-device or larger plan so the timer and the live viewing each have their own connection.",
+    "q": "Does a recording use one of my connections?"
+   },
+   {
+    "a": "It depends on the channel bitrate, so treat figures as estimates. SD might use roughly 0.5 to 1 GB per hour, HD around 1.5 to 6 GB per hour depending on resolution, and 4K can reach 8 to 18 GB per hour or more. A two-hour HD match therefore needs several gigabytes. Record one hour of a channel you watch, check the file size, and plan your drive space from that.",
+    "q": "How much storage does a recording need?"
+   },
+   {
+    "a": "Only if your plan has a spare connection and your player supports it. The recording occupies one stream for its whole duration, so watching a different channel needs a second connection on a multi-device plan. On a single-device plan, one of the two streams will stop, and it may be the recording without any obvious warning. Test this clash during the free trial before relying on it for an important match.",
+    "q": "Can I record one channel and watch another at the same time?"
+   },
+   {
+    "a": "Catch-up is an archive kept by the provider on selected channels: you scroll back in the guide and play a programme that already aired, within the archive window, using no storage of your own. Recording is a file your player saves on your device from a live channel you chose in advance. Catch-up needs no timer but only covers archived channels for a limited time; a recording works on the channel you set and stays until you delete it.",
+    "q": "What is the difference between recording and catch-up?"
+   }
+  ],
+  "full": "catchon tv recording",
+  "image": "/blog-catchon-44-catchon-tv-recording.jpg",
+  "intent": "informational",
+  "keyword": "catchon tv recording",
+  "metaDescription": "CatchON TV recording explained: record live shows with TiviMate Premium, storage estimates, connection limits, device limits and fixes for failed timers.",
+  "metaTitle": "CatchON TV Recording: Record Live TV With TiviMate",
+  "quick": "catchon tv recording is not a cloud DVR built into the subscription. It is a player feature: on Android TV or Firestick, TiviMate Premium can save a live channel to storage you control, either instantly or from a timer set in the guide. The box must stay powered and awake, the recording uses one of your connections, and the file size depends on the channel quality. Many Smart TV and Apple players cannot record at all, so check your device before relying on timers.",
+  "slug": "catchon-tv-recording",
+  "source": "manual",
+  "title": "CatchON TV Recording: Record Live Shows With TiviMate"
  }
 ]
